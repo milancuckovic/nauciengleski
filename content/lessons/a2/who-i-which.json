@@ -1,0 +1,125 @@
+{
+  "id": "a2-14",
+  "slug": "who-i-which",
+  "level": "a2",
+  "order": 56,
+  "title": "Who and which",
+  "titleSr": "Who i which u opisima",
+  "description": "Dodaj kratko objašnjenje o osobi ili stvari.",
+  "prerequisites": [
+    "a2-13"
+  ],
+  "tags": [
+    "Who i which u opisima",
+    "program"
+  ],
+  "grammarTopics": [
+    "who-i-which"
+  ],
+  "sections": [
+    {
+      "type": "introduction",
+      "title": "Šta ćeš naučiti",
+      "body": [
+        "Dodaj kratko objašnjenje o osobi ili stvari."
+      ]
+    },
+    {
+      "type": "explanation",
+      "title": "Pravilo i značenje",
+      "body": [
+        "Who se odnosi na ljude, a which na stvari i životinje."
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "Obrazac",
+      "formula": "person + who ... | thing + which ..."
+    },
+    {
+      "type": "examples",
+      "title": "Primer u kontekstu",
+      "examples": [
+        {
+          "en": "A mechanic is someone who repairs cars.",
+          "sr": "Mehaničar je neko ko popravlja automobile."
+        }
+      ]
+    },
+    {
+      "type": "serbian-speaker-note",
+      "title": "Obrati pažnju",
+      "body": [
+        "Za osobu koristi odnosnu zamenicu who."
+      ]
+    },
+    {
+      "type": "common-mistakes",
+      "title": "Česta greška",
+      "mistakes": [
+        {
+          "wrong": "A mechanic is someone which repairs cars.",
+          "correct": "A mechanic is someone who repairs cars.",
+          "explanation": "Za osobu koristi odnosnu zamenicu who."
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "title": "Proveri razumevanje",
+      "questions": [
+        {
+          "id": "q1",
+          "prompt": "Izaberi pravilnu rečenicu.",
+          "options": [
+            "A mechanic is someone which repairs cars.",
+            "A mechanic is someone who repairs cars."
+          ],
+          "correctAnswer": "A mechanic is someone who repairs cars.",
+          "explanation": "Za osobu koristi odnosnu zamenicu who."
+        },
+        {
+          "id": "q2",
+          "prompt": "Koji obrazac pripada ovoj temi?",
+          "options": [
+            "person + who ... | thing + which ...",
+            "Pogrešan obrazac: A mechanic is someone which repairs cars."
+          ],
+          "correctAnswer": "person + who ... | thing + which ...",
+          "explanation": "Za temu „Who i which u opisima” koristi se obrazac: person + who ... | thing + which ..."
+        },
+        {
+          "id": "q3",
+          "prompt": "Koje objašnjenje pravila je tačno?",
+          "options": [
+            "Who se odnosi na ljude, a which na stvari i životinje.",
+            "Ova konstrukcija se ne koristi u savremenom engleskom jeziku."
+          ],
+          "correctAnswer": "Who se odnosi na ljude, a which na stvari i životinje.",
+          "explanation": "Who se odnosi na ljude, a which na stvari i životinje."
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "title": "Zapamti",
+      "items": [
+        "Who se odnosi na ljude, a which na stvari i životinje.",
+        "person + who ... | thing + which ..."
+      ]
+    }
+  ],
+  "previousLesson": "a2-13",
+  "nextLesson": "a2-15",
+  "relatedWords": [],
+  "seo": {
+    "title": "Who i which u opisima — engleski A2",
+    "description": "Dodaj kratko objašnjenje o osobi ili stvari. Jasno objašnjenje na srpskom sa prirodnim primerom, čestom greškom i kratkom proverom znanja."
+  },
+  "status": "published",
+  "review": {
+    "contentReviewed": true,
+    "reviewedBy": "Automatska sadržajna provera portala",
+    "reviewedAt": "2026-08-24"
+  }
+}

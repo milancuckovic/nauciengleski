@@ -1,0 +1,125 @@
+{
+  "id": "b2-09",
+  "slug": "causative-have",
+  "level": "b2",
+  "order": 91,
+  "title": "Have something done",
+  "titleSr": "Kauzativ have something done",
+  "description": "Kaži da je druga osoba obavila uslugu za tebe ili da ti se nešto dogodilo.",
+  "prerequisites": [
+    "b2-08"
+  ],
+  "tags": [
+    "Kauzativ have something done",
+    "program"
+  ],
+  "grammarTopics": [
+    "causative-have"
+  ],
+  "sections": [
+    {
+      "type": "introduction",
+      "title": "Šta ćeš naučiti",
+      "body": [
+        "Kaži da je druga osoba obavila uslugu za tebe ili da ti se nešto dogodilo."
+      ]
+    },
+    {
+      "type": "explanation",
+      "title": "Pravilo i značenje",
+      "body": [
+        "Have/get + objekat + V3 znači da organizujemo da neko drugi izvrši radnju; kontekst može označiti i neprijatan događaj."
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "Obrazac",
+      "formula": "have/get + object + V3"
+    },
+    {
+      "type": "examples",
+      "title": "Primer u kontekstu",
+      "examples": [
+        {
+          "en": "We're having the kitchen renovated next month.",
+          "sr": "Sledećeg meseca renoviraćemo kuhinju angažovanjem majstora."
+        }
+      ]
+    },
+    {
+      "type": "serbian-speaker-note",
+      "title": "Obrati pažnju",
+      "body": [
+        "Kauzativ prirodno pokazuje da posao obavlja angažovana osoba ili firma, ne mi lično."
+      ]
+    },
+    {
+      "type": "common-mistakes",
+      "title": "Česta greška",
+      "mistakes": [
+        {
+          "wrong": "We're renovating the kitchen by a company.",
+          "correct": "We're having the kitchen renovated.",
+          "explanation": "Kauzativ prirodno pokazuje da posao obavlja angažovana osoba ili firma, ne mi lično."
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "title": "Proveri razumevanje",
+      "questions": [
+        {
+          "id": "q1",
+          "prompt": "Izaberi pravilnu rečenicu.",
+          "options": [
+            "We're renovating the kitchen by a company.",
+            "We're having the kitchen renovated."
+          ],
+          "correctAnswer": "We're having the kitchen renovated.",
+          "explanation": "Kauzativ prirodno pokazuje da posao obavlja angažovana osoba ili firma, ne mi lično."
+        },
+        {
+          "id": "q2",
+          "prompt": "Koji obrazac pripada ovoj temi?",
+          "options": [
+            "have/get + object + V3",
+            "Pogrešan obrazac: We're renovating the kitchen by a company."
+          ],
+          "correctAnswer": "have/get + object + V3",
+          "explanation": "Za temu „Kauzativ have something done” koristi se obrazac: have/get + object + V3"
+        },
+        {
+          "id": "q3",
+          "prompt": "Koje objašnjenje pravila je tačno?",
+          "options": [
+            "Have/get + objekat + V3 znači da organizujemo da neko drugi izvrši radnju; kontekst može označiti i neprijatan događaj.",
+            "Ova konstrukcija se ne koristi u savremenom engleskom jeziku."
+          ],
+          "correctAnswer": "Have/get + objekat + V3 znači da organizujemo da neko drugi izvrši radnju; kontekst može označiti i neprijatan događaj.",
+          "explanation": "Have/get + objekat + V3 znači da organizujemo da neko drugi izvrši radnju; kontekst može označiti i neprijatan događaj."
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "title": "Zapamti",
+      "items": [
+        "Have/get + objekat + V3 znači da organizujemo da neko drugi izvrši radnju; kontekst može označiti i neprijatan događaj.",
+        "have/get + object + V3"
+      ]
+    }
+  ],
+  "previousLesson": "b2-08",
+  "nextLesson": "b2-10",
+  "relatedWords": [],
+  "seo": {
+    "title": "Kauzativ have something done — engleski B2",
+    "description": "Kaži da je druga osoba obavila uslugu za tebe ili da ti se nešto dogodilo. Jasno objašnjenje na srpskom sa prirodnim primerom, čestom greškom i kratkom proverom znan"
+  },
+  "status": "published",
+  "review": {
+    "contentReviewed": true,
+    "reviewedBy": "Automatska sadržajna provera portala",
+    "reviewedAt": "2026-08-24"
+  }
+}

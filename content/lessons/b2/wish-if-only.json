@@ -1,0 +1,125 @@
+{
+  "id": "b2-05",
+  "slug": "wish-if-only",
+  "level": "b2",
+  "order": 87,
+  "title": "Wish and if only",
+  "titleSr": "Wish i if only",
+  "description": "Izrazi žaljenje, nezadovoljstvo ili želju da stvarnost bude drugačija.",
+  "prerequisites": [
+    "b2-04"
+  ],
+  "tags": [
+    "Wish i if only",
+    "program"
+  ],
+  "grammarTopics": [
+    "wish-if-only"
+  ],
+  "sections": [
+    {
+      "type": "introduction",
+      "title": "Šta ćeš naučiti",
+      "body": [
+        "Izrazi žaljenje, nezadovoljstvo ili želju da stvarnost bude drugačija."
+      ]
+    },
+    {
+      "type": "explanation",
+      "title": "Pravilo i značenje",
+      "body": [
+        "Wish + Past Simple govori o nestvarnoj sadašnjosti; wish + Past Perfect o žaljenju zbog prošlosti; wish + would o željenoj promeni ponašanja."
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "Obrazac",
+      "formula": "wish + Past | wish + had + V3 | wish + would"
+    },
+    {
+      "type": "examples",
+      "title": "Primer u kontekstu",
+      "examples": [
+        {
+          "en": "I wish I had saved a copy of the file.",
+          "sr": "Voleo/la bih da sam sačuvao/la kopiju fajla."
+        }
+      ]
+    },
+    {
+      "type": "serbian-speaker-note",
+      "title": "Obrati pažnju",
+      "body": [
+        "Žaljenje zbog završenog prošlog događaja zahteva Past Perfect posle wish."
+      ]
+    },
+    {
+      "type": "common-mistakes",
+      "title": "Česta greška",
+      "mistakes": [
+        {
+          "wrong": "I wish I saved a copy yesterday.",
+          "correct": "I wish I had saved a copy yesterday.",
+          "explanation": "Žaljenje zbog završenog prošlog događaja zahteva Past Perfect posle wish."
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "title": "Proveri razumevanje",
+      "questions": [
+        {
+          "id": "q1",
+          "prompt": "Izaberi pravilnu rečenicu.",
+          "options": [
+            "I wish I saved a copy yesterday.",
+            "I wish I had saved a copy yesterday."
+          ],
+          "correctAnswer": "I wish I had saved a copy yesterday.",
+          "explanation": "Žaljenje zbog završenog prošlog događaja zahteva Past Perfect posle wish."
+        },
+        {
+          "id": "q2",
+          "prompt": "Koji obrazac pripada ovoj temi?",
+          "options": [
+            "wish + Past | wish + had + V3 | wish + would",
+            "Pogrešan obrazac: I wish I saved a copy yesterday."
+          ],
+          "correctAnswer": "wish + Past | wish + had + V3 | wish + would",
+          "explanation": "Za temu „Wish i if only” koristi se obrazac: wish + Past | wish + had + V3 | wish + would"
+        },
+        {
+          "id": "q3",
+          "prompt": "Koje objašnjenje pravila je tačno?",
+          "options": [
+            "Wish + Past Simple govori o nestvarnoj sadašnjosti; wish + Past Perfect o žaljenju zbog prošlosti; wish + would o željenoj promeni ponašanja.",
+            "Ova konstrukcija se ne koristi u savremenom engleskom jeziku."
+          ],
+          "correctAnswer": "Wish + Past Simple govori o nestvarnoj sadašnjosti; wish + Past Perfect o žaljenju zbog prošlosti; wish + would o željenoj promeni ponašanja.",
+          "explanation": "Wish + Past Simple govori o nestvarnoj sadašnjosti; wish + Past Perfect o žaljenju zbog prošlosti; wish + would o željenoj promeni ponašanja."
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "title": "Zapamti",
+      "items": [
+        "Wish + Past Simple govori o nestvarnoj sadašnjosti; wish + Past Perfect o žaljenju zbog prošlosti; wish + would o željenoj promeni ponašanja.",
+        "wish + Past | wish + had + V3 | wish + would"
+      ]
+    }
+  ],
+  "previousLesson": "b2-04",
+  "nextLesson": "b2-06",
+  "relatedWords": [],
+  "seo": {
+    "title": "Wish i if only — engleski B2",
+    "description": "Izrazi žaljenje, nezadovoljstvo ili želju da stvarnost bude drugačija. Jasno objašnjenje na srpskom sa prirodnim primerom, čestom greškom i kratkom proverom znanja."
+  },
+  "status": "published",
+  "review": {
+    "contentReviewed": true,
+    "reviewedBy": "Automatska sadržajna provera portala",
+    "reviewedAt": "2026-08-24"
+  }
+}

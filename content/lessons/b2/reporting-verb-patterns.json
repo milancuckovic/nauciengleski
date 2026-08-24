@@ -1,0 +1,125 @@
+{
+  "id": "b2-12",
+  "slug": "reporting-verb-patterns",
+  "level": "b2",
+  "order": 94,
+  "title": "Reporting verb patterns",
+  "titleSr": "Obrasci uz glagole izveštavanja",
+  "description": "Biraj infinitiv, gerund ili that klauzu posle advise, deny, suggest i drugih glagola.",
+  "prerequisites": [
+    "b2-11"
+  ],
+  "tags": [
+    "Obrasci uz glagole izveštavanja",
+    "program"
+  ],
+  "grammarTopics": [
+    "reporting-verb-patterns"
+  ],
+  "sections": [
+    {
+      "type": "introduction",
+      "title": "Šta ćeš naučiti",
+      "body": [
+        "Biraj infinitiv, gerund ili that klauzu posle advise, deny, suggest i drugih glagola."
+      ]
+    },
+    {
+      "type": "explanation",
+      "title": "Pravilo i značenje",
+      "body": [
+        "Svaki reporting verb traži svoj obrazac: advise someone to, deny -ing, suggest -ing/that."
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "Obrazac",
+      "formula": "verb + object + to V | verb + V-ing | verb + that-clause"
+    },
+    {
+      "type": "examples",
+      "title": "Primer u kontekstu",
+      "examples": [
+        {
+          "en": "She advised me to apply early.",
+          "sr": "Savetovala mi je da se prijavim rano."
+        }
+      ]
+    },
+    {
+      "type": "serbian-speaker-note",
+      "title": "Obrati pažnju",
+      "body": [
+        "Advise sa navedenom osobom prati object + to-infinitive."
+      ]
+    },
+    {
+      "type": "common-mistakes",
+      "title": "Česta greška",
+      "mistakes": [
+        {
+          "wrong": "She advised me applying early.",
+          "correct": "She advised me to apply early.",
+          "explanation": "Advise sa navedenom osobom prati object + to-infinitive."
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "title": "Proveri razumevanje",
+      "questions": [
+        {
+          "id": "q1",
+          "prompt": "Izaberi pravilnu rečenicu.",
+          "options": [
+            "She advised me applying early.",
+            "She advised me to apply early."
+          ],
+          "correctAnswer": "She advised me to apply early.",
+          "explanation": "Advise sa navedenom osobom prati object + to-infinitive."
+        },
+        {
+          "id": "q2",
+          "prompt": "Koji obrazac pripada ovoj temi?",
+          "options": [
+            "verb + object + to V | verb + V-ing | verb + that-clause",
+            "Pogrešan obrazac: She advised me applying early."
+          ],
+          "correctAnswer": "verb + object + to V | verb + V-ing | verb + that-clause",
+          "explanation": "Za temu „Obrasci uz glagole izveštavanja” koristi se obrazac: verb + object + to V | verb + V-ing | verb + that-clause"
+        },
+        {
+          "id": "q3",
+          "prompt": "Koje objašnjenje pravila je tačno?",
+          "options": [
+            "Svaki reporting verb traži svoj obrazac: advise someone to, deny -ing, suggest -ing/that.",
+            "Ova konstrukcija se ne koristi u savremenom engleskom jeziku."
+          ],
+          "correctAnswer": "Svaki reporting verb traži svoj obrazac: advise someone to, deny -ing, suggest -ing/that.",
+          "explanation": "Svaki reporting verb traži svoj obrazac: advise someone to, deny -ing, suggest -ing/that."
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "title": "Zapamti",
+      "items": [
+        "Svaki reporting verb traži svoj obrazac: advise someone to, deny -ing, suggest -ing/that.",
+        "verb + object + to V | verb + V-ing | verb + that-clause"
+      ]
+    }
+  ],
+  "previousLesson": "b2-11",
+  "nextLesson": "b2-13",
+  "relatedWords": [],
+  "seo": {
+    "title": "Obrasci uz glagole izveštavanja — engleski B2",
+    "description": "Biraj infinitiv, gerund ili that klauzu posle advise, deny, suggest i drugih glagola. Jasno objašnjenje na srpskom sa prirodnim primerom, čestom greškom i kratkom pr"
+  },
+  "status": "published",
+  "review": {
+    "contentReviewed": true,
+    "reviewedBy": "Automatska sadržajna provera portala",
+    "reviewedAt": "2026-08-24"
+  }
+}

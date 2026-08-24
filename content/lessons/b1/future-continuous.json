@@ -1,0 +1,125 @@
+{
+  "id": "b1-11",
+  "slug": "future-continuous",
+  "level": "b1",
+  "order": 73,
+  "title": "Future Continuous",
+  "titleSr": "Future Continuous",
+  "description": "Govori o radnji koja će trajati u određenom budućem trenutku.",
+  "prerequisites": [
+    "b1-10"
+  ],
+  "tags": [
+    "Future Continuous",
+    "program"
+  ],
+  "grammarTopics": [
+    "future-continuous"
+  ],
+  "sections": [
+    {
+      "type": "introduction",
+      "title": "Šta ćeš naučiti",
+      "body": [
+        "Govori o radnji koja će trajati u određenom budućem trenutku."
+      ]
+    },
+    {
+      "type": "explanation",
+      "title": "Pravilo i značenje",
+      "body": [
+        "Koristi will be i glagol na -ing za radnju u toku u budućnosti."
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "Obrazac",
+      "formula": "S + will be + V-ing"
+    },
+    {
+      "type": "examples",
+      "title": "Primer u kontekstu",
+      "examples": [
+        {
+          "en": "This time tomorrow, I'll be flying to Rome.",
+          "sr": "Sutra u ovo vreme leteću za Rim."
+        }
+      ]
+    },
+    {
+      "type": "serbian-speaker-note",
+      "title": "Obrati pažnju",
+      "body": [
+        "Naglašeni budući trenutak i radnja u toku traže Future Continuous."
+      ]
+    },
+    {
+      "type": "common-mistakes",
+      "title": "Česta greška",
+      "mistakes": [
+        {
+          "wrong": "This time tomorrow, I'll fly to Rome.",
+          "correct": "This time tomorrow, I'll be flying to Rome.",
+          "explanation": "Naglašeni budući trenutak i radnja u toku traže Future Continuous."
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "title": "Proveri razumevanje",
+      "questions": [
+        {
+          "id": "q1",
+          "prompt": "Izaberi pravilnu rečenicu.",
+          "options": [
+            "This time tomorrow, I'll fly to Rome.",
+            "This time tomorrow, I'll be flying to Rome."
+          ],
+          "correctAnswer": "This time tomorrow, I'll be flying to Rome.",
+          "explanation": "Naglašeni budući trenutak i radnja u toku traže Future Continuous."
+        },
+        {
+          "id": "q2",
+          "prompt": "Koji obrazac pripada ovoj temi?",
+          "options": [
+            "S + will be + V-ing",
+            "Pogrešan obrazac: This time tomorrow, I'll fly to Rome."
+          ],
+          "correctAnswer": "S + will be + V-ing",
+          "explanation": "Za temu „Future Continuous” koristi se obrazac: S + will be + V-ing"
+        },
+        {
+          "id": "q3",
+          "prompt": "Koje objašnjenje pravila je tačno?",
+          "options": [
+            "Koristi will be i glagol na -ing za radnju u toku u budućnosti.",
+            "Ova konstrukcija se ne koristi u savremenom engleskom jeziku."
+          ],
+          "correctAnswer": "Koristi will be i glagol na -ing za radnju u toku u budućnosti.",
+          "explanation": "Koristi will be i glagol na -ing za radnju u toku u budućnosti."
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "title": "Zapamti",
+      "items": [
+        "Koristi will be i glagol na -ing za radnju u toku u budućnosti.",
+        "S + will be + V-ing"
+      ]
+    }
+  ],
+  "previousLesson": "b1-10",
+  "nextLesson": "b1-12",
+  "relatedWords": [],
+  "seo": {
+    "title": "Future Continuous — engleski B1",
+    "description": "Govori o radnji koja će trajati u određenom budućem trenutku. Jasno objašnjenje na srpskom sa prirodnim primerom, čestom greškom i kratkom proverom znanja."
+  },
+  "status": "published",
+  "review": {
+    "contentReviewed": true,
+    "reviewedBy": "Automatska sadržajna provera portala",
+    "reviewedAt": "2026-08-24"
+  }
+}

@@ -1,0 +1,125 @@
+{
+  "id": "b1-12",
+  "slug": "past-perfect",
+  "level": "b1",
+  "order": 74,
+  "title": "Past Perfect",
+  "titleSr": "Past Perfect",
+  "description": "Pokaži koja se od dve prošle radnje dogodila ranije.",
+  "prerequisites": [
+    "b1-11"
+  ],
+  "tags": [
+    "Past Perfect",
+    "program"
+  ],
+  "grammarTopics": [
+    "past-perfect"
+  ],
+  "sections": [
+    {
+      "type": "introduction",
+      "title": "Šta ćeš naučiti",
+      "body": [
+        "Pokaži koja se od dve prošle radnje dogodila ranije."
+      ]
+    },
+    {
+      "type": "explanation",
+      "title": "Pravilo i značenje",
+      "body": [
+        "Raniju prošlu radnju izrazi sa had + past participle; kasnija je obično u Past Simple."
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "Obrazac",
+      "formula": "had + past participle ... Past Simple"
+    },
+    {
+      "type": "examples",
+      "title": "Primer u kontekstu",
+      "examples": [
+        {
+          "en": "The train had left before we reached the station.",
+          "sr": "Voz je otišao pre nego što smo stigli na stanicu."
+        }
+      ]
+    },
+    {
+      "type": "serbian-speaker-note",
+      "title": "Obrati pažnju",
+      "body": [
+        "Had left jasno označava raniju prošlu radnju."
+      ]
+    },
+    {
+      "type": "common-mistakes",
+      "title": "Česta greška",
+      "mistakes": [
+        {
+          "wrong": "The train left before we had reached the station.",
+          "correct": "The train had left before we reached the station.",
+          "explanation": "Had left jasno označava raniju prošlu radnju."
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "title": "Proveri razumevanje",
+      "questions": [
+        {
+          "id": "q1",
+          "prompt": "Izaberi pravilnu rečenicu.",
+          "options": [
+            "The train left before we had reached the station.",
+            "The train had left before we reached the station."
+          ],
+          "correctAnswer": "The train had left before we reached the station.",
+          "explanation": "Had left jasno označava raniju prošlu radnju."
+        },
+        {
+          "id": "q2",
+          "prompt": "Koji obrazac pripada ovoj temi?",
+          "options": [
+            "had + past participle ... Past Simple",
+            "Pogrešan obrazac: The train left before we had reached the station."
+          ],
+          "correctAnswer": "had + past participle ... Past Simple",
+          "explanation": "Za temu „Past Perfect” koristi se obrazac: had + past participle ... Past Simple"
+        },
+        {
+          "id": "q3",
+          "prompt": "Koje objašnjenje pravila je tačno?",
+          "options": [
+            "Raniju prošlu radnju izrazi sa had + past participle; kasnija je obično u Past Simple.",
+            "Ova konstrukcija se ne koristi u savremenom engleskom jeziku."
+          ],
+          "correctAnswer": "Raniju prošlu radnju izrazi sa had + past participle; kasnija je obično u Past Simple.",
+          "explanation": "Raniju prošlu radnju izrazi sa had + past participle; kasnija je obično u Past Simple."
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "title": "Zapamti",
+      "items": [
+        "Raniju prošlu radnju izrazi sa had + past participle; kasnija je obično u Past Simple.",
+        "had + past participle ... Past Simple"
+      ]
+    }
+  ],
+  "previousLesson": "b1-11",
+  "nextLesson": "b1-13",
+  "relatedWords": [],
+  "seo": {
+    "title": "Past Perfect — engleski B1",
+    "description": "Pokaži koja se od dve prošle radnje dogodila ranije. Jasno objašnjenje na srpskom sa prirodnim primerom, čestom greškom i kratkom proverom znanja."
+  },
+  "status": "published",
+  "review": {
+    "contentReviewed": true,
+    "reviewedBy": "Automatska sadržajna provera portala",
+    "reviewedAt": "2026-08-24"
+  }
+}

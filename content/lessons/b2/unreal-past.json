@@ -1,0 +1,125 @@
+{
+  "id": "b2-17",
+  "slug": "unreal-past",
+  "level": "b2",
+  "order": 99,
+  "title": "Unreal past",
+  "titleSr": "Nestvarna prošlost za sadašnjost",
+  "description": "Koristi prošle oblike posle it's time, would rather i as if za nestvarno sadašnje značenje.",
+  "prerequisites": [
+    "b2-16"
+  ],
+  "tags": [
+    "Nestvarna prošlost za sadašnjost",
+    "program"
+  ],
+  "grammarTopics": [
+    "unreal-past"
+  ],
+  "sections": [
+    {
+      "type": "introduction",
+      "title": "Šta ćeš naučiti",
+      "body": [
+        "Koristi prošle oblike posle it's time, would rather i as if za nestvarno sadašnje značenje."
+      ]
+    },
+    {
+      "type": "explanation",
+      "title": "Pravilo i značenje",
+      "body": [
+        "Past oblik može izražavati distancu ili poželjnu promenu, a ne prošlo vreme."
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "Obrazac",
+      "formula": "It's time + S + Past Simple"
+    },
+    {
+      "type": "examples",
+      "title": "Primer u kontekstu",
+      "examples": [
+        {
+          "en": "It's time we went home.",
+          "sr": "Vreme je da krenemo kući."
+        }
+      ]
+    },
+    {
+      "type": "serbian-speaker-note",
+      "title": "Obrati pažnju",
+      "body": [
+        "Posle It's time standardni obrazac koristi Past Simple went."
+      ]
+    },
+    {
+      "type": "common-mistakes",
+      "title": "Česta greška",
+      "mistakes": [
+        {
+          "wrong": "It's time we go home.",
+          "correct": "It's time we went home.",
+          "explanation": "Posle It's time standardni obrazac koristi Past Simple went."
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "title": "Proveri razumevanje",
+      "questions": [
+        {
+          "id": "q1",
+          "prompt": "Izaberi pravilnu rečenicu.",
+          "options": [
+            "It's time we go home.",
+            "It's time we went home."
+          ],
+          "correctAnswer": "It's time we went home.",
+          "explanation": "Posle It's time standardni obrazac koristi Past Simple went."
+        },
+        {
+          "id": "q2",
+          "prompt": "Koji obrazac pripada ovoj temi?",
+          "options": [
+            "It's time + S + Past Simple",
+            "Pogrešan obrazac: It's time we go home."
+          ],
+          "correctAnswer": "It's time + S + Past Simple",
+          "explanation": "Za temu „Nestvarna prošlost za sadašnjost” koristi se obrazac: It's time + S + Past Simple"
+        },
+        {
+          "id": "q3",
+          "prompt": "Koje objašnjenje pravila je tačno?",
+          "options": [
+            "Past oblik može izražavati distancu ili poželjnu promenu, a ne prošlo vreme.",
+            "Ova konstrukcija se ne koristi u savremenom engleskom jeziku."
+          ],
+          "correctAnswer": "Past oblik može izražavati distancu ili poželjnu promenu, a ne prošlo vreme.",
+          "explanation": "Past oblik može izražavati distancu ili poželjnu promenu, a ne prošlo vreme."
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "title": "Zapamti",
+      "items": [
+        "Past oblik može izražavati distancu ili poželjnu promenu, a ne prošlo vreme.",
+        "It's time + S + Past Simple"
+      ]
+    }
+  ],
+  "previousLesson": "b2-16",
+  "nextLesson": "b2-18",
+  "relatedWords": [],
+  "seo": {
+    "title": "Nestvarna prošlost za sadašnjost — engleski B2",
+    "description": "Koristi prošle oblike posle it's time, would rather i as if za nestvarno sadašnje značenje. Jasno objašnjenje na srpskom sa prirodnim primerom, čestom greškom i krat"
+  },
+  "status": "published",
+  "review": {
+    "contentReviewed": true,
+    "reviewedBy": "Automatska sadržajna provera portala",
+    "reviewedAt": "2026-08-24"
+  }
+}

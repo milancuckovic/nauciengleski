@@ -1,0 +1,125 @@
+{
+  "id": "c1-14",
+  "slug": "advanced-determiners",
+  "level": "c1",
+  "order": 116,
+  "title": "Advanced determiners",
+  "titleSr": "Napredni determinatori",
+  "description": "Precizno koristi either, neither, both, each i every u složenijim rečenicama.",
+  "prerequisites": [
+    "c1-13"
+  ],
+  "tags": [
+    "Napredni determinatori",
+    "program"
+  ],
+  "grammarTopics": [
+    "advanced-determiners"
+  ],
+  "sections": [
+    {
+      "type": "introduction",
+      "title": "Šta ćeš naučiti",
+      "body": [
+        "Precizno koristi either, neither, both, each i every u složenijim rečenicama."
+      ]
+    },
+    {
+      "type": "explanation",
+      "title": "Pravilo i značenje",
+      "body": [
+        "Slaganje zavisi od jezgra: each/every obično traže jedninu, both množinu."
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "Obrazac",
+      "formula": "each/every + singular | both + plural"
+    },
+    {
+      "type": "examples",
+      "title": "Primer u kontekstu",
+      "examples": [
+        {
+          "en": "Each of the proposals has merit.",
+          "sr": "Svaki od predloga ima vrednost."
+        }
+      ]
+    },
+    {
+      "type": "serbian-speaker-note",
+      "title": "Obrati pažnju",
+      "body": [
+        "Jezgro each gramatički je jednina, pa ide has."
+      ]
+    },
+    {
+      "type": "common-mistakes",
+      "title": "Česta greška",
+      "mistakes": [
+        {
+          "wrong": "Each of the proposals have merit.",
+          "correct": "Each of the proposals has merit.",
+          "explanation": "Jezgro each gramatički je jednina, pa ide has."
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "title": "Proveri razumevanje",
+      "questions": [
+        {
+          "id": "q1",
+          "prompt": "Izaberi pravilnu rečenicu.",
+          "options": [
+            "Each of the proposals have merit.",
+            "Each of the proposals has merit."
+          ],
+          "correctAnswer": "Each of the proposals has merit.",
+          "explanation": "Jezgro each gramatički je jednina, pa ide has."
+        },
+        {
+          "id": "q2",
+          "prompt": "Koji obrazac pripada ovoj temi?",
+          "options": [
+            "each/every + singular | both + plural",
+            "Pogrešan obrazac: Each of the proposals have merit."
+          ],
+          "correctAnswer": "each/every + singular | both + plural",
+          "explanation": "Za temu „Napredni determinatori” koristi se obrazac: each/every + singular | both + plural"
+        },
+        {
+          "id": "q3",
+          "prompt": "Koje objašnjenje pravila je tačno?",
+          "options": [
+            "Slaganje zavisi od jezgra: each/every obično traže jedninu, both množinu.",
+            "Ova konstrukcija se ne koristi u savremenom engleskom jeziku."
+          ],
+          "correctAnswer": "Slaganje zavisi od jezgra: each/every obično traže jedninu, both množinu.",
+          "explanation": "Slaganje zavisi od jezgra: each/every obično traže jedninu, both množinu."
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "title": "Zapamti",
+      "items": [
+        "Slaganje zavisi od jezgra: each/every obično traže jedninu, both množinu.",
+        "each/every + singular | both + plural"
+      ]
+    }
+  ],
+  "previousLesson": "c1-13",
+  "nextLesson": "c1-15",
+  "relatedWords": [],
+  "seo": {
+    "title": "Napredni determinatori — engleski C1",
+    "description": "Precizno koristi either, neither, both, each i every u složenijim rečenicama. Jasno objašnjenje na srpskom sa prirodnim primerom, čestom greškom i kratkom proverom z"
+  },
+  "status": "published",
+  "review": {
+    "contentReviewed": true,
+    "reviewedBy": "Automatska sadržajna provera portala",
+    "reviewedAt": "2026-08-24"
+  }
+}

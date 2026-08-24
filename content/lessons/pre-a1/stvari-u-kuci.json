@@ -1,0 +1,125 @@
+{
+  "id": "pre-a1-10",
+  "slug": "stvari-u-kuci",
+  "level": "pre-a1",
+  "order": 10,
+  "title": "Things at home",
+  "titleSr": "Stvari u kući",
+  "description": "Imenuj prostorije i česte predmete u svom domu.",
+  "prerequisites": [
+    "pre-a1-09"
+  ],
+  "tags": [
+    "Stvari u kući",
+    "program"
+  ],
+  "grammarTopics": [
+    "stvari-u-kuci"
+  ],
+  "sections": [
+    {
+      "type": "introduction",
+      "title": "Šta ćeš naučiti",
+      "body": [
+        "Imenuj prostorije i česte predmete u svom domu."
+      ]
+    },
+    {
+      "type": "explanation",
+      "title": "Pravilo i značenje",
+      "body": [
+        "Za pokazivanje jednog bliskog predmeta koristi this, a više predmeta these: this chair, these chairs."
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "Obrazac",
+      "formula": "This is + jednina | These are + množina"
+    },
+    {
+      "type": "examples",
+      "title": "Primer u kontekstu",
+      "examples": [
+        {
+          "en": "This is my room, and these are my books.",
+          "sr": "Ovo je moja soba, a ovo su moje knjige."
+        }
+      ]
+    },
+    {
+      "type": "serbian-speaker-note",
+      "title": "Obrati pažnju",
+      "body": [
+        "These označava množinu i zato se kombinuje sa are, ne sa is."
+      ]
+    },
+    {
+      "type": "common-mistakes",
+      "title": "Česta greška",
+      "mistakes": [
+        {
+          "wrong": "These is my books.",
+          "correct": "These are my books.",
+          "explanation": "These označava množinu i zato se kombinuje sa are, ne sa is."
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "title": "Proveri razumevanje",
+      "questions": [
+        {
+          "id": "q1",
+          "prompt": "Izaberi pravilnu rečenicu.",
+          "options": [
+            "These is my books.",
+            "These are my books."
+          ],
+          "correctAnswer": "These are my books.",
+          "explanation": "These označava množinu i zato se kombinuje sa are, ne sa is."
+        },
+        {
+          "id": "q2",
+          "prompt": "Koji obrazac pripada ovoj temi?",
+          "options": [
+            "This is + jednina | These are + množina",
+            "Pogrešan obrazac: These is my books."
+          ],
+          "correctAnswer": "This is + jednina | These are + množina",
+          "explanation": "Za temu „Stvari u kući” koristi se obrazac: This is + jednina | These are + množina"
+        },
+        {
+          "id": "q3",
+          "prompt": "Koje objašnjenje pravila je tačno?",
+          "options": [
+            "Za pokazivanje jednog bliskog predmeta koristi this, a više predmeta these: this chair, these chairs.",
+            "Ova konstrukcija se ne koristi u savremenom engleskom jeziku."
+          ],
+          "correctAnswer": "Za pokazivanje jednog bliskog predmeta koristi this, a više predmeta these: this chair, these chairs.",
+          "explanation": "Za pokazivanje jednog bliskog predmeta koristi this, a više predmeta these: this chair, these chairs."
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "title": "Zapamti",
+      "items": [
+        "Za pokazivanje jednog bliskog predmeta koristi this, a više predmeta these: this chair, these chairs.",
+        "This is + jednina | These are + množina"
+      ]
+    }
+  ],
+  "previousLesson": "pre-a1-09",
+  "nextLesson": "pre-a1-11",
+  "relatedWords": [],
+  "seo": {
+    "title": "Stvari u kući — engleski PRE-A1",
+    "description": "Imenuj prostorije i česte predmete u svom domu. Jasno objašnjenje na srpskom sa prirodnim primerom, čestom greškom i kratkom proverom znanja."
+  },
+  "status": "published",
+  "review": {
+    "contentReviewed": true,
+    "reviewedBy": "Automatska sadržajna provera portala",
+    "reviewedAt": "2026-08-24"
+  }
+}

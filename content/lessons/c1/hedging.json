@@ -1,0 +1,125 @@
+{
+  "id": "c1-05",
+  "slug": "hedging",
+  "level": "c1",
+  "order": 107,
+  "title": "Hedging claims",
+  "titleSr": "Ograđivanje i ublažavanje tvrdnji",
+  "description": "Formuliši akademske i profesionalne tvrdnje sa odgovarajućim stepenom sigurnosti.",
+  "prerequisites": [
+    "c1-04"
+  ],
+  "tags": [
+    "Ograđivanje i ublažavanje tvrdnji",
+    "program"
+  ],
+  "grammarTopics": [
+    "hedging"
+  ],
+  "sections": [
+    {
+      "type": "introduction",
+      "title": "Šta ćeš naučiti",
+      "body": [
+        "Formuliši akademske i profesionalne tvrdnje sa odgovarajućim stepenom sigurnosti."
+      ]
+    },
+    {
+      "type": "explanation",
+      "title": "Pravilo i značenje",
+      "body": [
+        "May, might, tend to, appear to i arguably sprečavaju da ograničen dokaz predstaviš kao apsolutnu činjenicu."
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "Obrazac",
+      "formula": "S + may/tends to/appears to + V"
+    },
+    {
+      "type": "examples",
+      "title": "Primer u kontekstu",
+      "examples": [
+        {
+          "en": "The results appear to support the initial hypothesis.",
+          "sr": "Čini se da rezultati podržavaju početnu hipotezu."
+        }
+      ]
+    },
+    {
+      "type": "serbian-speaker-note",
+      "title": "Obrati pažnju",
+      "body": [
+        "Jedan skup rezultata obično podržava, ali ne mora konačno dokazati hipotezu; hedging čuva preciznost."
+      ]
+    },
+    {
+      "type": "common-mistakes",
+      "title": "Česta greška",
+      "mistakes": [
+        {
+          "wrong": "The results definitely prove the hypothesis.",
+          "correct": "The results appear to support the hypothesis.",
+          "explanation": "Jedan skup rezultata obično podržava, ali ne mora konačno dokazati hipotezu; hedging čuva preciznost."
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "title": "Proveri razumevanje",
+      "questions": [
+        {
+          "id": "q1",
+          "prompt": "Izaberi pravilnu rečenicu.",
+          "options": [
+            "The results definitely prove the hypothesis.",
+            "The results appear to support the hypothesis."
+          ],
+          "correctAnswer": "The results appear to support the hypothesis.",
+          "explanation": "Jedan skup rezultata obično podržava, ali ne mora konačno dokazati hipotezu; hedging čuva preciznost."
+        },
+        {
+          "id": "q2",
+          "prompt": "Koji obrazac pripada ovoj temi?",
+          "options": [
+            "S + may/tends to/appears to + V",
+            "Pogrešan obrazac: The results definitely prove the hypothesis."
+          ],
+          "correctAnswer": "S + may/tends to/appears to + V",
+          "explanation": "Za temu „Ograđivanje i ublažavanje tvrdnji” koristi se obrazac: S + may/tends to/appears to + V"
+        },
+        {
+          "id": "q3",
+          "prompt": "Koje objašnjenje pravila je tačno?",
+          "options": [
+            "May, might, tend to, appear to i arguably sprečavaju da ograničen dokaz predstaviš kao apsolutnu činjenicu.",
+            "Ova konstrukcija se ne koristi u savremenom engleskom jeziku."
+          ],
+          "correctAnswer": "May, might, tend to, appear to i arguably sprečavaju da ograničen dokaz predstaviš kao apsolutnu činjenicu.",
+          "explanation": "May, might, tend to, appear to i arguably sprečavaju da ograničen dokaz predstaviš kao apsolutnu činjenicu."
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "title": "Zapamti",
+      "items": [
+        "May, might, tend to, appear to i arguably sprečavaju da ograničen dokaz predstaviš kao apsolutnu činjenicu.",
+        "S + may/tends to/appears to + V"
+      ]
+    }
+  ],
+  "previousLesson": "c1-04",
+  "nextLesson": "c1-06",
+  "relatedWords": [],
+  "seo": {
+    "title": "Ograđivanje i ublažavanje tvrdnji — engleski C1",
+    "description": "Formuliši akademske i profesionalne tvrdnje sa odgovarajućim stepenom sigurnosti. Jasno objašnjenje na srpskom sa prirodnim primerom, čestom greškom i kratkom prover"
+  },
+  "status": "published",
+  "review": {
+    "contentReviewed": true,
+    "reviewedBy": "Automatska sadržajna provera portala",
+    "reviewedAt": "2026-08-24"
+  }
+}

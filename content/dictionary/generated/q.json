@@ -1,0 +1,2535 @@
+[
+  {
+    "word": "quack",
+    "slug": "quack",
+    "level": "a2",
+    "partOfSpeech": "imenica",
+    "translations": ["iarlatan"],
+    "examples": [
+      {
+        "en": "a quack doctor",
+        "attribution": "Open English WordNet 2025, CC BY 4.0"
+      }
+    ],
+    "relatedWords": [],
+    "collocations": ["a quack", "quack doctor"],
+    "definitionEn": "medically unqualified",
+    "qualityStatus": "translation-source-only",
+    "usageNote": "Srpski prevod potiče iz javnodomenskog istorijskog izvora i zahteva dodatnu savremenu uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    },
+    "lexicalSource": {
+      "name": "Open English WordNet 2025",
+      "url": "https://en-word.net/",
+      "license": "CC BY 4.0"
+    }
+  },
+  {
+    "word": "quack's",
+    "slug": "quack-possessive",
+    "level": "c1",
+    "partOfSpeech": "prisvojni oblik imenice",
+    "translations": ["iarlatan"],
+    "examples": [],
+    "relatedWords": ["quack"],
+    "collocations": [],
+    "definitionEn": "An inflected form of “quack”.",
+    "formOf": "quack",
+    "qualityStatus": "derived-form",
+    "usageNote": "Automatski prepoznat gramatički oblik. Srpsko značenje je nasleđeno od osnovnog oblika; oblik zahteva uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    }
+  },
+  {
+    "word": "quacks",
+    "slug": "quacks",
+    "level": "c1",
+    "partOfSpeech": "množina imenice",
+    "translations": ["iarlatan"],
+    "examples": [],
+    "relatedWords": ["quack"],
+    "collocations": [],
+    "definitionEn": "An inflected form of “quack”.",
+    "formOf": "quack",
+    "qualityStatus": "derived-form",
+    "usageNote": "Automatski prepoznat gramatički oblik. Srpsko značenje je nasleđeno od osnovnog oblika; oblik zahteva uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    }
+  },
+  {
+    "word": "quadrant",
+    "slug": "quadrant",
+    "level": "a2",
+    "partOfSpeech": "imenica",
+    "translations": ["kvadrant"],
+    "examples": [],
+    "relatedWords": ["quarter-circle"],
+    "collocations": [],
+    "definitionEn": "a measuring instrument for measuring altitude of heavenly bodies",
+    "qualityStatus": "translation-source-only",
+    "usageNote": "Srpski prevod potiče iz javnodomenskog istorijskog izvora i zahteva dodatnu savremenu uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    },
+    "lexicalSource": {
+      "name": "Open English WordNet 2025",
+      "url": "https://en-word.net/",
+      "license": "CC BY 4.0"
+    }
+  },
+  {
+    "word": "quadrant's",
+    "slug": "quadrant-possessive",
+    "level": "c1",
+    "partOfSpeech": "prisvojni oblik imenice",
+    "translations": ["kvadrant"],
+    "examples": [],
+    "relatedWords": ["quadrant"],
+    "collocations": [],
+    "definitionEn": "An inflected form of “quadrant”.",
+    "formOf": "quadrant",
+    "qualityStatus": "derived-form",
+    "usageNote": "Automatski prepoznat gramatički oblik. Srpsko značenje je nasleđeno od osnovnog oblika; oblik zahteva uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    }
+  },
+  {
+    "word": "quadrants",
+    "slug": "quadrants",
+    "level": "c1",
+    "partOfSpeech": "množina imenice",
+    "translations": ["kvadrant"],
+    "examples": [],
+    "relatedWords": ["quadrant"],
+    "collocations": [],
+    "definitionEn": "An inflected form of “quadrant”.",
+    "formOf": "quadrant",
+    "qualityStatus": "derived-form",
+    "usageNote": "Automatski prepoznat gramatički oblik. Srpsko značenje je nasleđeno od osnovnog oblika; oblik zahteva uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    }
+  },
+  {
+    "word": "quadruple",
+    "slug": "quadruple",
+    "level": "a2",
+    "partOfSpeech": "glagol",
+    "translations": ["setvorostruk", "ucetvoriti"],
+    "examples": [
+      {
+        "en": "a fourfold increase in the dosage",
+        "attribution": "Open English WordNet 2025, CC BY 4.0"
+      }
+    ],
+    "relatedWords": [
+      "fourfold",
+      "four-fold",
+      "quadruplicate",
+      "quadruplex",
+      "quartet"
+    ],
+    "collocations": [],
+    "definitionEn": "four times as great or many",
+    "qualityStatus": "translation-source-only",
+    "usageNote": "Srpski prevod potiče iz javnodomenskog istorijskog izvora i zahteva dodatnu savremenu uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    },
+    "lexicalSource": {
+      "name": "Open English WordNet 2025",
+      "url": "https://en-word.net/",
+      "license": "CC BY 4.0"
+    }
+  },
+  {
+    "word": "quadrupled",
+    "slug": "quadrupled",
+    "level": "c1",
+    "partOfSpeech": "prošli oblik glagola",
+    "translations": ["setvorostruk", "ucetvoriti"],
+    "examples": [],
+    "relatedWords": ["quadruple"],
+    "collocations": [],
+    "definitionEn": "An inflected form of “quadruple”.",
+    "formOf": "quadruple",
+    "qualityStatus": "derived-form",
+    "usageNote": "Automatski prepoznat gramatički oblik. Srpsko značenje je nasleđeno od osnovnog oblika; oblik zahteva uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    }
+  },
+  {
+    "word": "quadruples",
+    "slug": "quadruples",
+    "level": "c1",
+    "partOfSpeech": "treće lice jednine glagola",
+    "translations": ["setvorostruk", "ucetvoriti"],
+    "examples": [],
+    "relatedWords": ["quadruple"],
+    "collocations": [],
+    "definitionEn": "An inflected form of “quadruple”.",
+    "formOf": "quadruple",
+    "qualityStatus": "derived-form",
+    "usageNote": "Automatski prepoznat gramatički oblik. Srpsko značenje je nasleđeno od osnovnog oblika; oblik zahteva uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    }
+  },
+  {
+    "word": "quadrupling",
+    "slug": "quadrupling",
+    "level": "c1",
+    "partOfSpeech": "-ing oblik glagola",
+    "translations": ["setvorostruk", "ucetvoriti"],
+    "examples": [],
+    "relatedWords": ["quadruple"],
+    "collocations": [],
+    "definitionEn": "increase by a factor of four",
+    "formOf": "quadruple",
+    "qualityStatus": "derived-form",
+    "usageNote": "Automatski prepoznat gramatički oblik. Srpsko značenje je nasleđeno od osnovnog oblika; oblik zahteva uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    },
+    "lexicalSource": {
+      "name": "Open English WordNet 2025",
+      "url": "https://en-word.net/",
+      "license": "CC BY 4.0"
+    }
+  },
+  {
+    "word": "quagmire",
+    "slug": "quagmire",
+    "level": "a2",
+    "partOfSpeech": "imenica",
+    "translations": ["blato"],
+    "examples": [],
+    "relatedWords": ["mire", "quag", "morass", "slack"],
+    "collocations": [],
+    "definitionEn": "a soft wet area of low-lying land that sinks underfoot",
+    "qualityStatus": "translation-source-only",
+    "usageNote": "Srpski prevod potiče iz javnodomenskog istorijskog izvora i zahteva dodatnu savremenu uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    },
+    "lexicalSource": {
+      "name": "Open English WordNet 2025",
+      "url": "https://en-word.net/",
+      "license": "CC BY 4.0"
+    }
+  },
+  {
+    "word": "quagmire's",
+    "slug": "quagmire-possessive",
+    "level": "c1",
+    "partOfSpeech": "prisvojni oblik imenice",
+    "translations": ["blato"],
+    "examples": [],
+    "relatedWords": ["quagmire"],
+    "collocations": [],
+    "definitionEn": "An inflected form of “quagmire”.",
+    "formOf": "quagmire",
+    "qualityStatus": "derived-form",
+    "usageNote": "Automatski prepoznat gramatički oblik. Srpsko značenje je nasleđeno od osnovnog oblika; oblik zahteva uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    }
+  },
+  {
+    "word": "quagmires",
+    "slug": "quagmires",
+    "level": "c1",
+    "partOfSpeech": "množina imenice",
+    "translations": ["blato"],
+    "examples": [],
+    "relatedWords": ["quagmire"],
+    "collocations": [],
+    "definitionEn": "An inflected form of “quagmire”.",
+    "formOf": "quagmire",
+    "qualityStatus": "derived-form",
+    "usageNote": "Automatski prepoznat gramatički oblik. Srpsko značenje je nasleđeno od osnovnog oblika; oblik zahteva uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    }
+  },
+  {
+    "word": "quail",
+    "slug": "quail",
+    "level": "a2",
+    "partOfSpeech": "imenica",
+    "translations": ["prepelica"],
+    "examples": [
+      {
+        "en": "she flinched when they showed the slaughtering of the calf",
+        "attribution": "Open English WordNet 2025, CC BY 4.0"
+      }
+    ],
+    "relatedWords": ["flinch", "squinch", "funk", "cringe", "shrink"],
+    "collocations": [],
+    "definitionEn": "small gallinaceous game birds",
+    "qualityStatus": "translation-source-only",
+    "usageNote": "Srpski prevod potiče iz javnodomenskog istorijskog izvora i zahteva dodatnu savremenu uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    },
+    "lexicalSource": {
+      "name": "Open English WordNet 2025",
+      "url": "https://en-word.net/",
+      "license": "CC BY 4.0"
+    }
+  },
+  {
+    "word": "quail's",
+    "slug": "quail-possessive",
+    "level": "c1",
+    "partOfSpeech": "prisvojni oblik imenice",
+    "translations": ["prepelica"],
+    "examples": [],
+    "relatedWords": ["quail"],
+    "collocations": [],
+    "definitionEn": "An inflected form of “quail”.",
+    "formOf": "quail",
+    "qualityStatus": "derived-form",
+    "usageNote": "Automatski prepoznat gramatički oblik. Srpsko značenje je nasleđeno od osnovnog oblika; oblik zahteva uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    }
+  },
+  {
+    "word": "quails",
+    "slug": "quails",
+    "level": "c1",
+    "partOfSpeech": "množina imenice",
+    "translations": ["prepelica"],
+    "examples": [],
+    "relatedWords": ["quail"],
+    "collocations": [],
+    "definitionEn": "An inflected form of “quail”.",
+    "formOf": "quail",
+    "qualityStatus": "derived-form",
+    "usageNote": "Automatski prepoznat gramatički oblik. Srpsko značenje je nasleđeno od osnovnog oblika; oblik zahteva uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    }
+  },
+  {
+    "word": "quaint",
+    "slug": "quaint",
+    "level": "a2",
+    "partOfSpeech": "pridev",
+    "translations": ["neobidan"],
+    "examples": [
+      {
+        "en": "quaint dialect words",
+        "attribution": "Open English WordNet 2025, CC BY 4.0"
+      }
+    ],
+    "relatedWords": ["old-time", "olde worlde"],
+    "collocations": ["quaint dialect"],
+    "definitionEn": "strange in an interesting or pleasing way",
+    "qualityStatus": "translation-source-only",
+    "usageNote": "Srpski prevod potiče iz javnodomenskog istorijskog izvora i zahteva dodatnu savremenu uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    },
+    "lexicalSource": {
+      "name": "Open English WordNet 2025",
+      "url": "https://en-word.net/",
+      "license": "CC BY 4.0"
+    }
+  },
+  {
+    "word": "quainter",
+    "slug": "quainter",
+    "level": "c1",
+    "partOfSpeech": "komparativ prideva",
+    "translations": ["neobidan"],
+    "examples": [],
+    "relatedWords": ["quaint"],
+    "collocations": [],
+    "definitionEn": "An inflected form of “quaint”.",
+    "formOf": "quaint",
+    "qualityStatus": "derived-form",
+    "usageNote": "Automatski prepoznat gramatički oblik. Srpsko značenje je nasleđeno od osnovnog oblika; oblik zahteva uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    }
+  },
+  {
+    "word": "quaintest",
+    "slug": "quaintest",
+    "level": "c1",
+    "partOfSpeech": "superlativ prideva",
+    "translations": ["neobidan"],
+    "examples": [],
+    "relatedWords": ["quaint"],
+    "collocations": [],
+    "definitionEn": "An inflected form of “quaint”.",
+    "formOf": "quaint",
+    "qualityStatus": "derived-form",
+    "usageNote": "Automatski prepoznat gramatički oblik. Srpsko značenje je nasleđeno od osnovnog oblika; oblik zahteva uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    }
+  },
+  {
+    "word": "quaker",
+    "slug": "quaker",
+    "level": "a2",
+    "partOfSpeech": "imenica",
+    "translations": ["kveker"],
+    "examples": [],
+    "relatedWords": ["friend", "trembler"],
+    "collocations": [],
+    "definitionEn": "a member of the Religious Society of Friends founded by George Fox (the Friends have never called themselves Quakers)",
+    "qualityStatus": "translation-source-only",
+    "usageNote": "Srpski prevod potiče iz javnodomenskog istorijskog izvora i zahteva dodatnu savremenu uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    },
+    "lexicalSource": {
+      "name": "Open English WordNet 2025",
+      "url": "https://en-word.net/",
+      "license": "CC BY 4.0"
+    }
+  },
+  {
+    "word": "quaker's",
+    "slug": "quaker-possessive",
+    "level": "c1",
+    "partOfSpeech": "prisvojni oblik imenice",
+    "translations": ["kveker"],
+    "examples": [],
+    "relatedWords": ["quaker"],
+    "collocations": [],
+    "definitionEn": "An inflected form of “quaker”.",
+    "formOf": "quaker",
+    "qualityStatus": "derived-form",
+    "usageNote": "Automatski prepoznat gramatički oblik. Srpsko značenje je nasleđeno od osnovnog oblika; oblik zahteva uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    }
+  },
+  {
+    "word": "quakers",
+    "slug": "quakers",
+    "level": "c1",
+    "partOfSpeech": "množina imenice",
+    "translations": ["kveker"],
+    "examples": [],
+    "relatedWords": ["quaker"],
+    "collocations": [],
+    "definitionEn": "a Christian sect founded by George Fox about 1660; commonly called Quakers",
+    "formOf": "quaker",
+    "qualityStatus": "derived-form",
+    "usageNote": "Automatski prepoznat gramatički oblik. Srpsko značenje je nasleđeno od osnovnog oblika; oblik zahteva uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    },
+    "lexicalSource": {
+      "name": "Open English WordNet 2025",
+      "url": "https://en-word.net/",
+      "license": "CC BY 4.0"
+    }
+  },
+  {
+    "word": "qualified",
+    "slug": "qualified",
+    "level": "c1",
+    "partOfSpeech": "prošli oblik glagola",
+    "translations": ["odrediti"],
+    "examples": [
+      {
+        "en": "many qualified applicants for the job",
+        "attribution": "Open English WordNet 2025, CC BY 4.0"
+      }
+    ],
+    "relatedWords": ["qualify"],
+    "collocations": [],
+    "definitionEn": "contingent on something else",
+    "formOf": "qualify",
+    "qualityStatus": "derived-form",
+    "usageNote": "Automatski prepoznat gramatički oblik. Srpsko značenje je nasleđeno od osnovnog oblika; oblik zahteva uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    },
+    "lexicalSource": {
+      "name": "Open English WordNet 2025",
+      "url": "https://en-word.net/",
+      "license": "CC BY 4.0"
+    }
+  },
+  {
+    "word": "qualify",
+    "slug": "qualify",
+    "level": "a2",
+    "partOfSpeech": "glagol",
+    "translations": ["odrediti"],
+    "examples": [
+      {
+        "en": "qualify these remarks",
+        "attribution": "Open English WordNet 2025, CC BY 4.0"
+      }
+    ],
+    "relatedWords": [
+      "modify",
+      "dispose",
+      "characterize",
+      "characterise",
+      "stipulate"
+    ],
+    "collocations": ["qualify these"],
+    "definitionEn": "add a modifier to a constituent",
+    "qualityStatus": "translation-source-only",
+    "usageNote": "Srpski prevod potiče iz javnodomenskog istorijskog izvora i zahteva dodatnu savremenu uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    },
+    "lexicalSource": {
+      "name": "Open English WordNet 2025",
+      "url": "https://en-word.net/",
+      "license": "CC BY 4.0"
+    }
+  },
+  {
+    "word": "qualifying",
+    "slug": "qualifying",
+    "level": "c1",
+    "partOfSpeech": "-ing oblik glagola",
+    "translations": ["odrediti"],
+    "examples": [
+      {
+        "en": "his future depended on his passing that test",
+        "attribution": "Open English WordNet 2025, CC BY 4.0"
+      }
+    ],
+    "relatedWords": ["qualify"],
+    "collocations": [],
+    "definitionEn": "success in satisfying a test or requirement",
+    "formOf": "qualify",
+    "qualityStatus": "derived-form",
+    "usageNote": "Automatski prepoznat gramatički oblik. Srpsko značenje je nasleđeno od osnovnog oblika; oblik zahteva uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    },
+    "lexicalSource": {
+      "name": "Open English WordNet 2025",
+      "url": "https://en-word.net/",
+      "license": "CC BY 4.0"
+    }
+  },
+  {
+    "word": "qualifys",
+    "slug": "qualifys",
+    "level": "c1",
+    "partOfSpeech": "treće lice jednine glagola",
+    "translations": ["odrediti"],
+    "examples": [],
+    "relatedWords": ["qualify"],
+    "collocations": [],
+    "definitionEn": "An inflected form of “qualify”.",
+    "formOf": "qualify",
+    "qualityStatus": "derived-form",
+    "usageNote": "Automatski prepoznat gramatički oblik. Srpsko značenje je nasleđeno od osnovnog oblika; oblik zahteva uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    }
+  },
+  {
+    "word": "quandaries",
+    "slug": "quandaries",
+    "level": "c1",
+    "partOfSpeech": "množina imenice",
+    "translations": ["neprilika"],
+    "examples": [],
+    "relatedWords": ["quandary"],
+    "collocations": [],
+    "definitionEn": "An inflected form of “quandary”.",
+    "formOf": "quandary",
+    "qualityStatus": "derived-form",
+    "usageNote": "Automatski prepoznat gramatički oblik. Srpsko značenje je nasleđeno od osnovnog oblika; oblik zahteva uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    }
+  },
+  {
+    "word": "quandary",
+    "slug": "quandary",
+    "level": "a2",
+    "partOfSpeech": "imenica",
+    "translations": ["neprilika"],
+    "examples": [
+      {
+        "en": "finds himself in a most awkward predicament",
+        "attribution": "Open English WordNet 2025, CC BY 4.0"
+      }
+    ],
+    "relatedWords": ["dilemma", "predicament", "plight"],
+    "collocations": [],
+    "definitionEn": "state of uncertainty or perplexity especially as requiring a choice between equally unfavorable options",
+    "qualityStatus": "translation-source-only",
+    "usageNote": "Srpski prevod potiče iz javnodomenskog istorijskog izvora i zahteva dodatnu savremenu uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    },
+    "lexicalSource": {
+      "name": "Open English WordNet 2025",
+      "url": "https://en-word.net/",
+      "license": "CC BY 4.0"
+    }
+  },
+  {
+    "word": "quandary's",
+    "slug": "quandary-possessive",
+    "level": "c1",
+    "partOfSpeech": "prisvojni oblik imenice",
+    "translations": ["neprilika"],
+    "examples": [],
+    "relatedWords": ["quandary"],
+    "collocations": [],
+    "definitionEn": "An inflected form of “quandary”.",
+    "formOf": "quandary",
+    "qualityStatus": "derived-form",
+    "usageNote": "Automatski prepoznat gramatički oblik. Srpsko značenje je nasleđeno od osnovnog oblika; oblik zahteva uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    }
+  },
+  {
+    "word": "quantities",
+    "slug": "quantities",
+    "level": "b1",
+    "partOfSpeech": "množina imenice",
+    "translations": ["kolicina"],
+    "examples": [],
+    "relatedWords": ["quantity"],
+    "collocations": [],
+    "definitionEn": "An inflected form of “quantity”.",
+    "formOf": "quantity",
+    "qualityStatus": "derived-form",
+    "usageNote": "Automatski prepoznat gramatički oblik. Srpsko značenje je nasleđeno od osnovnog oblika; oblik zahteva uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    }
+  },
+  {
+    "word": "quantity",
+    "slug": "quantity",
+    "level": "a1",
+    "partOfSpeech": "imenica",
+    "translations": ["kolicina"],
+    "examples": [
+      {
+        "en": "The least possible amount of oil that can be used is the proper quantity.",
+        "sr": "Najmanja moguća kočičina ulja koju je moguće upotrebiti je ispravan kvantitet.",
+        "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #8811198 (Maria_E_Ward) & #8865370 (Lebad)"
+      }
+    ],
+    "relatedWords": ["measure", "amount"],
+    "collocations": ["proper quantity"],
+    "definitionEn": "an adequate or large amount",
+    "qualityStatus": "source-backed-example",
+    "usageNote": "Srpski prevod potiče iz javnodomenskog istorijskog izvora i zahteva dodatnu savremenu uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    },
+    "lexicalSource": {
+      "name": "Open English WordNet 2025",
+      "url": "https://en-word.net/",
+      "license": "CC BY 4.0"
+    }
+  },
+  {
+    "word": "quantity's",
+    "slug": "quantity-possessive",
+    "level": "b1",
+    "partOfSpeech": "prisvojni oblik imenice",
+    "translations": ["kolicina"],
+    "examples": [],
+    "relatedWords": ["quantity"],
+    "collocations": [],
+    "definitionEn": "An inflected form of “quantity”.",
+    "formOf": "quantity",
+    "qualityStatus": "derived-form",
+    "usageNote": "Automatski prepoznat gramatički oblik. Srpsko značenje je nasleđeno od osnovnog oblika; oblik zahteva uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    }
+  },
+  {
+    "word": "quarantine",
+    "slug": "quarantine",
+    "level": "a2",
+    "partOfSpeech": "imenica",
+    "translations": ["karantin"],
+    "examples": [
+      {
+        "en": "My dog was quarantined before he could live in England",
+        "attribution": "Open English WordNet 2025, CC BY 4.0"
+      }
+    ],
+    "relatedWords": [],
+    "collocations": [],
+    "definitionEn": "isolation to prevent the spread of infectious disease",
+    "qualityStatus": "translation-source-only",
+    "usageNote": "Srpski prevod potiče iz javnodomenskog istorijskog izvora i zahteva dodatnu savremenu uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    },
+    "lexicalSource": {
+      "name": "Open English WordNet 2025",
+      "url": "https://en-word.net/",
+      "license": "CC BY 4.0"
+    }
+  },
+  {
+    "word": "quarantine's",
+    "slug": "quarantine-possessive",
+    "level": "c1",
+    "partOfSpeech": "prisvojni oblik imenice",
+    "translations": ["karantin"],
+    "examples": [],
+    "relatedWords": ["quarantine"],
+    "collocations": [],
+    "definitionEn": "An inflected form of “quarantine”.",
+    "formOf": "quarantine",
+    "qualityStatus": "derived-form",
+    "usageNote": "Automatski prepoznat gramatički oblik. Srpsko značenje je nasleđeno od osnovnog oblika; oblik zahteva uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    }
+  },
+  {
+    "word": "quarantines",
+    "slug": "quarantines",
+    "level": "c1",
+    "partOfSpeech": "množina imenice",
+    "translations": ["karantin"],
+    "examples": [],
+    "relatedWords": ["quarantine"],
+    "collocations": [],
+    "definitionEn": "An inflected form of “quarantine”.",
+    "formOf": "quarantine",
+    "qualityStatus": "derived-form",
+    "usageNote": "Automatski prepoznat gramatički oblik. Srpsko značenje je nasleđeno od osnovnog oblika; oblik zahteva uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    }
+  },
+  {
+    "word": "quarrel",
+    "slug": "quarrel",
+    "level": "a2",
+    "partOfSpeech": "imenica",
+    "translations": ["svadjati se", "svadja"],
+    "examples": [
+      {
+        "en": "they had a quarrel",
+        "attribution": "Open English WordNet 2025, CC BY 4.0"
+      }
+    ],
+    "relatedWords": ["wrangle", "row", "words", "run-in", "dustup"],
+    "collocations": ["a quarrel"],
+    "definitionEn": "an arrow that is shot from a crossbow; has a head with four edges",
+    "qualityStatus": "translation-source-only",
+    "usageNote": "Srpski prevod potiče iz javnodomenskog istorijskog izvora i zahteva dodatnu savremenu uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    },
+    "lexicalSource": {
+      "name": "Open English WordNet 2025",
+      "url": "https://en-word.net/",
+      "license": "CC BY 4.0"
+    }
+  },
+  {
+    "word": "quarrel's",
+    "slug": "quarrel-possessive",
+    "level": "c1",
+    "partOfSpeech": "prisvojni oblik imenice",
+    "translations": ["svadjati se", "svadja"],
+    "examples": [],
+    "relatedWords": ["quarrel"],
+    "collocations": [],
+    "definitionEn": "An inflected form of “quarrel”.",
+    "formOf": "quarrel",
+    "qualityStatus": "derived-form",
+    "usageNote": "Automatski prepoznat gramatički oblik. Srpsko značenje je nasleđeno od osnovnog oblika; oblik zahteva uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    }
+  },
+  {
+    "word": "quarreller",
+    "slug": "quarreller",
+    "level": "a2",
+    "partOfSpeech": "imenica",
+    "translations": ["svadljivac"],
+    "examples": [],
+    "relatedWords": ["quarreler"],
+    "collocations": [],
+    "definitionEn": "a disputant who quarrels",
+    "qualityStatus": "translation-source-only",
+    "usageNote": "Srpski prevod potiče iz javnodomenskog istorijskog izvora i zahteva dodatnu savremenu uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    },
+    "lexicalSource": {
+      "name": "Open English WordNet 2025",
+      "url": "https://en-word.net/",
+      "license": "CC BY 4.0"
+    }
+  },
+  {
+    "word": "quarreller's",
+    "slug": "quarreller-possessive",
+    "level": "c1",
+    "partOfSpeech": "prisvojni oblik imenice",
+    "translations": ["svadljivac"],
+    "examples": [],
+    "relatedWords": ["quarreller"],
+    "collocations": [],
+    "definitionEn": "An inflected form of “quarreller”.",
+    "formOf": "quarreller",
+    "qualityStatus": "derived-form",
+    "usageNote": "Automatski prepoznat gramatički oblik. Srpsko značenje je nasleđeno od osnovnog oblika; oblik zahteva uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    }
+  },
+  {
+    "word": "quarrellers",
+    "slug": "quarrellers",
+    "level": "c1",
+    "partOfSpeech": "množina imenice",
+    "translations": ["svadljivac"],
+    "examples": [],
+    "relatedWords": ["quarreller"],
+    "collocations": [],
+    "definitionEn": "An inflected form of “quarreller”.",
+    "formOf": "quarreller",
+    "qualityStatus": "derived-form",
+    "usageNote": "Automatski prepoznat gramatički oblik. Srpsko značenje je nasleđeno od osnovnog oblika; oblik zahteva uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    }
+  },
+  {
+    "word": "quarrels",
+    "slug": "quarrels",
+    "level": "c1",
+    "partOfSpeech": "množina imenice",
+    "translations": ["svadjati se", "svadja"],
+    "examples": [],
+    "relatedWords": ["quarrel"],
+    "collocations": [],
+    "definitionEn": "An inflected form of “quarrel”.",
+    "formOf": "quarrel",
+    "qualityStatus": "derived-form",
+    "usageNote": "Automatski prepoznat gramatički oblik. Srpsko značenje je nasleđeno od osnovnog oblika; oblik zahteva uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    }
+  },
+  {
+    "word": "quarrelsome",
+    "slug": "quarrelsome",
+    "level": "a2",
+    "partOfSpeech": "pridev",
+    "translations": ["svadljiv"],
+    "examples": [
+      {
+        "en": "quarrelsome when drinking",
+        "attribution": "Open English WordNet 2025, CC BY 4.0"
+      }
+    ],
+    "relatedWords": [],
+    "collocations": ["quarrelsome when"],
+    "definitionEn": "given to quarreling",
+    "qualityStatus": "translation-source-only",
+    "usageNote": "Srpski prevod potiče iz javnodomenskog istorijskog izvora i zahteva dodatnu savremenu uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    },
+    "lexicalSource": {
+      "name": "Open English WordNet 2025",
+      "url": "https://en-word.net/",
+      "license": "CC BY 4.0"
+    }
+  },
+  {
+    "word": "quarto",
+    "slug": "quarto",
+    "level": "a2",
+    "partOfSpeech": "imenica",
+    "translations": ["detvrtina"],
+    "examples": [],
+    "relatedWords": ["4to"],
+    "collocations": [],
+    "definitionEn": "the size of a book whose pages are made by folding a sheet of paper twice to form four leaves",
+    "qualityStatus": "translation-source-only",
+    "usageNote": "Srpski prevod potiče iz javnodomenskog istorijskog izvora i zahteva dodatnu savremenu uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    },
+    "lexicalSource": {
+      "name": "Open English WordNet 2025",
+      "url": "https://en-word.net/",
+      "license": "CC BY 4.0"
+    }
+  },
+  {
+    "word": "quarto's",
+    "slug": "quarto-possessive",
+    "level": "c1",
+    "partOfSpeech": "prisvojni oblik imenice",
+    "translations": ["detvrtina"],
+    "examples": [],
+    "relatedWords": ["quarto"],
+    "collocations": [],
+    "definitionEn": "An inflected form of “quarto”.",
+    "formOf": "quarto",
+    "qualityStatus": "derived-form",
+    "usageNote": "Automatski prepoznat gramatički oblik. Srpsko značenje je nasleđeno od osnovnog oblika; oblik zahteva uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    }
+  },
+  {
+    "word": "quartos",
+    "slug": "quartos",
+    "level": "c1",
+    "partOfSpeech": "množina imenice",
+    "translations": ["detvrtina"],
+    "examples": [],
+    "relatedWords": ["quarto"],
+    "collocations": [],
+    "definitionEn": "An inflected form of “quarto”.",
+    "formOf": "quarto",
+    "qualityStatus": "derived-form",
+    "usageNote": "Automatski prepoznat gramatički oblik. Srpsko značenje je nasleđeno od osnovnog oblika; oblik zahteva uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    }
+  },
+  {
+    "word": "quash",
+    "slug": "quash",
+    "level": "a2",
+    "partOfSpeech": "glagol",
+    "translations": ["unistiti"],
+    "examples": [
+      {
+        "en": "The government quashes any attempt of an uprising",
+        "attribution": "Open English WordNet 2025, CC BY 4.0"
+      }
+    ],
+    "relatedWords": ["repress", "keep down", "subdue", "subjugate", "reduce"],
+    "collocations": [],
+    "definitionEn": "put down by force or intimidation",
+    "qualityStatus": "translation-source-only",
+    "usageNote": "Srpski prevod potiče iz javnodomenskog istorijskog izvora i zahteva dodatnu savremenu uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    },
+    "lexicalSource": {
+      "name": "Open English WordNet 2025",
+      "url": "https://en-word.net/",
+      "license": "CC BY 4.0"
+    }
+  },
+  {
+    "word": "quashed",
+    "slug": "quashed",
+    "level": "c1",
+    "partOfSpeech": "prošli oblik glagola",
+    "translations": ["unistiti"],
+    "examples": [],
+    "relatedWords": ["quash"],
+    "collocations": [],
+    "definitionEn": "An inflected form of “quash”.",
+    "formOf": "quash",
+    "qualityStatus": "derived-form",
+    "usageNote": "Automatski prepoznat gramatički oblik. Srpsko značenje je nasleđeno od osnovnog oblika; oblik zahteva uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    }
+  },
+  {
+    "word": "quashing",
+    "slug": "quashing",
+    "level": "c1",
+    "partOfSpeech": "-ing oblik glagola",
+    "translations": ["unistiti"],
+    "examples": [],
+    "relatedWords": ["quash"],
+    "collocations": [],
+    "definitionEn": "An inflected form of “quash”.",
+    "formOf": "quash",
+    "qualityStatus": "derived-form",
+    "usageNote": "Automatski prepoznat gramatički oblik. Srpsko značenje je nasleđeno od osnovnog oblika; oblik zahteva uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    }
+  },
+  {
+    "word": "quashs",
+    "slug": "quashs",
+    "level": "c1",
+    "partOfSpeech": "treće lice jednine glagola",
+    "translations": ["unistiti"],
+    "examples": [],
+    "relatedWords": ["quash"],
+    "collocations": [],
+    "definitionEn": "An inflected form of “quash”.",
+    "formOf": "quash",
+    "qualityStatus": "derived-form",
+    "usageNote": "Automatski prepoznat gramatički oblik. Srpsko značenje je nasleđeno od osnovnog oblika; oblik zahteva uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    }
+  },
+  {
+    "word": "quasi",
+    "slug": "quasi",
+    "level": "a2",
+    "partOfSpeech": "veznik",
+    "translations": ["kao"],
+    "examples": [
+      {
+        "en": "a quasi success",
+        "attribution": "Open English WordNet 2025, CC BY 4.0"
+      }
+    ],
+    "relatedWords": [],
+    "collocations": ["a quasi", "quasi success"],
+    "definitionEn": "having some resemblance",
+    "qualityStatus": "translation-source-only",
+    "usageNote": "Srpski prevod potiče iz javnodomenskog istorijskog izvora i zahteva dodatnu savremenu uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    },
+    "lexicalSource": {
+      "name": "Open English WordNet 2025",
+      "url": "https://en-word.net/",
+      "license": "CC BY 4.0"
+    }
+  },
+  {
+    "word": "quay",
+    "slug": "quay",
+    "level": "a1",
+    "partOfSpeech": "imenica",
+    "translations": ["peron"],
+    "examples": [],
+    "relatedWords": [],
+    "collocations": [],
+    "definitionEn": "wharf usually built parallel to the shoreline",
+    "qualityStatus": "translation-source-only",
+    "source": {
+      "name": "FreeDict English–Serbian",
+      "url": "https://github.com/freedict/fd-dictionaries",
+      "license": "GPL-2.0-or-later"
+    },
+    "lexicalSource": {
+      "name": "Open English WordNet 2025",
+      "url": "https://en-word.net/",
+      "license": "CC BY 4.0"
+    }
+  },
+  {
+    "word": "quay's",
+    "slug": "quay-possessive",
+    "level": "b2",
+    "partOfSpeech": "prisvojni oblik imenice",
+    "translations": ["peron"],
+    "examples": [],
+    "relatedWords": ["quay"],
+    "collocations": [],
+    "definitionEn": "An inflected form of “quay”.",
+    "formOf": "quay",
+    "qualityStatus": "derived-form",
+    "usageNote": "Automatski prepoznat gramatički oblik. Srpsko značenje je nasleđeno od osnovnog oblika; oblik zahteva uredničku proveru.",
+    "source": {
+      "name": "FreeDict English–Serbian",
+      "url": "https://github.com/freedict/fd-dictionaries",
+      "license": "GPL-2.0-or-later"
+    }
+  },
+  {
+    "word": "quays",
+    "slug": "quays",
+    "level": "b2",
+    "partOfSpeech": "množina imenice",
+    "translations": ["peron"],
+    "examples": [],
+    "relatedWords": ["quay"],
+    "collocations": [],
+    "definitionEn": "An inflected form of “quay”.",
+    "formOf": "quay",
+    "qualityStatus": "derived-form",
+    "usageNote": "Automatski prepoznat gramatički oblik. Srpsko značenje je nasleđeno od osnovnog oblika; oblik zahteva uredničku proveru.",
+    "source": {
+      "name": "FreeDict English–Serbian",
+      "url": "https://github.com/freedict/fd-dictionaries",
+      "license": "GPL-2.0-or-later"
+    }
+  },
+  {
+    "word": "queen",
+    "slug": "queen",
+    "level": "a2",
+    "partOfSpeech": "imenica",
+    "translations": ["kraljica"],
+    "examples": [
+      {
+        "en": "Paris is the queen of cities",
+        "attribution": "Open English WordNet 2025, CC BY 4.0"
+      }
+    ],
+    "relatedWords": ["tabby", "queen mole rat", "fagot", "faggot", "fag"],
+    "collocations": ["the queen", "queen of"],
+    "definitionEn": "female cat",
+    "qualityStatus": "translation-source-only",
+    "usageNote": "Srpski prevod potiče iz javnodomenskog istorijskog izvora i zahteva dodatnu savremenu uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    },
+    "lexicalSource": {
+      "name": "Open English WordNet 2025",
+      "url": "https://en-word.net/",
+      "license": "CC BY 4.0"
+    }
+  },
+  {
+    "word": "queen's",
+    "slug": "queen-possessive",
+    "level": "c1",
+    "partOfSpeech": "prisvojni oblik imenice",
+    "translations": ["kraljica"],
+    "examples": [],
+    "relatedWords": ["queen"],
+    "collocations": [],
+    "definitionEn": "An inflected form of “queen”.",
+    "formOf": "queen",
+    "qualityStatus": "derived-form",
+    "usageNote": "Automatski prepoznat gramatički oblik. Srpsko značenje je nasleđeno od osnovnog oblika; oblik zahteva uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    }
+  },
+  {
+    "word": "queens",
+    "slug": "queens",
+    "level": "c1",
+    "partOfSpeech": "množina imenice",
+    "translations": ["kraljica"],
+    "examples": [],
+    "relatedWords": ["queen"],
+    "collocations": [],
+    "definitionEn": "An inflected form of “queen”.",
+    "formOf": "queen",
+    "qualityStatus": "derived-form",
+    "usageNote": "Automatski prepoznat gramatički oblik. Srpsko značenje je nasleđeno od osnovnog oblika; oblik zahteva uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    }
+  },
+  {
+    "word": "queer",
+    "slug": "queer",
+    "level": "a2",
+    "partOfSpeech": "pridev",
+    "translations": ["dudnovat"],
+    "examples": [
+      {
+        "en": "a curious hybrid accent",
+        "attribution": "Open English WordNet 2025, CC BY 4.0"
+      }
+    ],
+    "relatedWords": ["curious", "funny", "odd", "peculiar", "rum"],
+    "collocations": [],
+    "definitionEn": "beyond or deviating from the usual or expected",
+    "qualityStatus": "translation-source-only",
+    "usageNote": "Srpski prevod potiče iz javnodomenskog istorijskog izvora i zahteva dodatnu savremenu uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    },
+    "lexicalSource": {
+      "name": "Open English WordNet 2025",
+      "url": "https://en-word.net/",
+      "license": "CC BY 4.0"
+    }
+  },
+  {
+    "word": "queerer",
+    "slug": "queerer",
+    "level": "c1",
+    "partOfSpeech": "komparativ prideva",
+    "translations": ["dudnovat"],
+    "examples": [],
+    "relatedWords": ["queer"],
+    "collocations": [],
+    "definitionEn": "An inflected form of “queer”.",
+    "formOf": "queer",
+    "qualityStatus": "derived-form",
+    "usageNote": "Automatski prepoznat gramatički oblik. Srpsko značenje je nasleđeno od osnovnog oblika; oblik zahteva uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    }
+  },
+  {
+    "word": "queerest",
+    "slug": "queerest",
+    "level": "c1",
+    "partOfSpeech": "superlativ prideva",
+    "translations": ["dudnovat"],
+    "examples": [],
+    "relatedWords": ["queer"],
+    "collocations": [],
+    "definitionEn": "An inflected form of “queer”.",
+    "formOf": "queer",
+    "qualityStatus": "derived-form",
+    "usageNote": "Automatski prepoznat gramatički oblik. Srpsko značenje je nasleđeno od osnovnog oblika; oblik zahteva uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    }
+  },
+  {
+    "word": "quench",
+    "slug": "quench",
+    "level": "a2",
+    "partOfSpeech": "glagol",
+    "translations": ["ugasiti"],
+    "examples": [
+      {
+        "en": "quench steel",
+        "attribution": "Open English WordNet 2025, CC BY 4.0"
+      }
+    ],
+    "relatedWords": ["squelch", "quell", "slake", "allay", "assuage"],
+    "collocations": ["quench steel"],
+    "definitionEn": "cool (hot metal) by plunging into cold water or other liquid",
+    "qualityStatus": "translation-source-only",
+    "usageNote": "Srpski prevod potiče iz javnodomenskog istorijskog izvora i zahteva dodatnu savremenu uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    },
+    "lexicalSource": {
+      "name": "Open English WordNet 2025",
+      "url": "https://en-word.net/",
+      "license": "CC BY 4.0"
+    }
+  },
+  {
+    "word": "quenched",
+    "slug": "quenched",
+    "level": "c1",
+    "partOfSpeech": "prošli oblik glagola",
+    "translations": ["ugasiti"],
+    "examples": [
+      {
+        "en": "the quelled rebellion",
+        "attribution": "Open English WordNet 2025, CC BY 4.0"
+      }
+    ],
+    "relatedWords": ["quench"],
+    "collocations": [],
+    "definitionEn": "subdued or overcome",
+    "formOf": "quench",
+    "qualityStatus": "derived-form",
+    "usageNote": "Automatski prepoznat gramatički oblik. Srpsko značenje je nasleđeno od osnovnog oblika; oblik zahteva uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    },
+    "lexicalSource": {
+      "name": "Open English WordNet 2025",
+      "url": "https://en-word.net/",
+      "license": "CC BY 4.0"
+    }
+  },
+  {
+    "word": "quenching",
+    "slug": "quenching",
+    "level": "c1",
+    "partOfSpeech": "-ing oblik glagola",
+    "translations": ["ugasiti"],
+    "examples": [
+      {
+        "en": "the extinction of the lights",
+        "attribution": "Open English WordNet 2025, CC BY 4.0"
+      }
+    ],
+    "relatedWords": ["quench"],
+    "collocations": [],
+    "definitionEn": "the act of extinguishing; causing to stop burning",
+    "formOf": "quench",
+    "qualityStatus": "derived-form",
+    "usageNote": "Automatski prepoznat gramatički oblik. Srpsko značenje je nasleđeno od osnovnog oblika; oblik zahteva uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    },
+    "lexicalSource": {
+      "name": "Open English WordNet 2025",
+      "url": "https://en-word.net/",
+      "license": "CC BY 4.0"
+    }
+  },
+  {
+    "word": "quenchs",
+    "slug": "quenchs",
+    "level": "c1",
+    "partOfSpeech": "treće lice jednine glagola",
+    "translations": ["ugasiti"],
+    "examples": [],
+    "relatedWords": ["quench"],
+    "collocations": [],
+    "definitionEn": "An inflected form of “quench”.",
+    "formOf": "quench",
+    "qualityStatus": "derived-form",
+    "usageNote": "Automatski prepoznat gramatički oblik. Srpsko značenje je nasleđeno od osnovnog oblika; oblik zahteva uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    }
+  },
+  {
+    "word": "queries",
+    "slug": "queries",
+    "level": "c1",
+    "partOfSpeech": "množina imenice",
+    "translations": ["pitanje"],
+    "examples": [],
+    "relatedWords": ["query"],
+    "collocations": [],
+    "definitionEn": "An inflected form of “query”.",
+    "formOf": "query",
+    "qualityStatus": "derived-form",
+    "usageNote": "Automatski prepoznat gramatički oblik. Srpsko značenje je nasleđeno od osnovnog oblika; oblik zahteva uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    }
+  },
+  {
+    "word": "query",
+    "slug": "query",
+    "level": "a2",
+    "partOfSpeech": "imenica",
+    "translations": ["pitanje"],
+    "examples": [
+      {
+        "en": "there was a question about my training",
+        "attribution": "Open English WordNet 2025, CC BY 4.0"
+      }
+    ],
+    "relatedWords": ["question", "inquiry", "enquiry", "interrogation"],
+    "collocations": [],
+    "definitionEn": "an instance of questioning",
+    "qualityStatus": "translation-source-only",
+    "usageNote": "Srpski prevod potiče iz javnodomenskog istorijskog izvora i zahteva dodatnu savremenu uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    },
+    "lexicalSource": {
+      "name": "Open English WordNet 2025",
+      "url": "https://en-word.net/",
+      "license": "CC BY 4.0"
+    }
+  },
+  {
+    "word": "query's",
+    "slug": "query-possessive",
+    "level": "c1",
+    "partOfSpeech": "prisvojni oblik imenice",
+    "translations": ["pitanje"],
+    "examples": [],
+    "relatedWords": ["query"],
+    "collocations": [],
+    "definitionEn": "An inflected form of “query”.",
+    "formOf": "query",
+    "qualityStatus": "derived-form",
+    "usageNote": "Automatski prepoznat gramatički oblik. Srpsko značenje je nasleđeno od osnovnog oblika; oblik zahteva uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    }
+  },
+  {
+    "word": "quest",
+    "slug": "quest",
+    "level": "a2",
+    "partOfSpeech": "imenica",
+    "translations": ["trazenje"],
+    "examples": [
+      {
+        "en": "a quest for diamonds",
+        "attribution": "Open English WordNet 2025, CC BY 4.0"
+      }
+    ],
+    "relatedWords": ["seeking", "pursuit", "pursuance", "request", "ask for"],
+    "collocations": ["a quest", "quest for"],
+    "definitionEn": "the act of searching for something",
+    "qualityStatus": "translation-source-only",
+    "usageNote": "Srpski prevod potiče iz javnodomenskog istorijskog izvora i zahteva dodatnu savremenu uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    },
+    "lexicalSource": {
+      "name": "Open English WordNet 2025",
+      "url": "https://en-word.net/",
+      "license": "CC BY 4.0"
+    }
+  },
+  {
+    "word": "quest's",
+    "slug": "quest-possessive",
+    "level": "c1",
+    "partOfSpeech": "prisvojni oblik imenice",
+    "translations": ["trazenje"],
+    "examples": [],
+    "relatedWords": ["quest"],
+    "collocations": [],
+    "definitionEn": "An inflected form of “quest”.",
+    "formOf": "quest",
+    "qualityStatus": "derived-form",
+    "usageNote": "Automatski prepoznat gramatički oblik. Srpsko značenje je nasleđeno od osnovnog oblika; oblik zahteva uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    }
+  },
+  {
+    "word": "question",
+    "slug": "question",
+    "level": "pre-a1",
+    "partOfSpeech": "glagol",
+    "translations": ["pitanje", "pitati"],
+    "examples": [
+      {
+        "en": "Ask your question.",
+        "sr": "Postavi pitanje.",
+        "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #265049 (CK) & #8854879 (Lebad)"
+      }
+    ],
+    "relatedWords": ["doubt", "dubiousness", "doubtfulness", "head", "motion"],
+    "collocations": ["your question"],
+    "definitionEn": "uncertainty about the truth or factuality or existence of something",
+    "qualityStatus": "source-backed-example",
+    "source": {
+      "name": "FreeDict English–Serbian",
+      "url": "https://github.com/freedict/fd-dictionaries",
+      "license": "GPL-2.0-or-later"
+    },
+    "lexicalSource": {
+      "name": "Open English WordNet 2025",
+      "url": "https://en-word.net/",
+      "license": "CC BY 4.0"
+    }
+  },
+  {
+    "word": "questioned",
+    "slug": "questioned",
+    "level": "b1",
+    "partOfSpeech": "prošli oblik glagola",
+    "translations": ["pitanje", "pitati"],
+    "examples": [],
+    "relatedWords": ["question"],
+    "collocations": [],
+    "definitionEn": "An inflected form of “question”.",
+    "formOf": "question",
+    "qualityStatus": "derived-form",
+    "usageNote": "Automatski prepoznat gramatički oblik. Srpsko značenje je nasleđeno od osnovnog oblika; oblik zahteva uredničku proveru.",
+    "source": {
+      "name": "FreeDict English–Serbian",
+      "url": "https://github.com/freedict/fd-dictionaries",
+      "license": "GPL-2.0-or-later"
+    }
+  },
+  {
+    "word": "questioner",
+    "slug": "questioner",
+    "level": "a2",
+    "partOfSpeech": "imenica",
+    "translations": ["pitilac"],
+    "examples": [],
+    "relatedWords": ["inquirer", "enquirer", "querier", "asker"],
+    "collocations": [],
+    "definitionEn": "someone who asks a question",
+    "qualityStatus": "translation-source-only",
+    "usageNote": "Srpski prevod potiče iz javnodomenskog istorijskog izvora i zahteva dodatnu savremenu uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    },
+    "lexicalSource": {
+      "name": "Open English WordNet 2025",
+      "url": "https://en-word.net/",
+      "license": "CC BY 4.0"
+    }
+  },
+  {
+    "word": "questioner's",
+    "slug": "questioner-possessive",
+    "level": "c1",
+    "partOfSpeech": "prisvojni oblik imenice",
+    "translations": ["pitilac"],
+    "examples": [],
+    "relatedWords": ["questioner"],
+    "collocations": [],
+    "definitionEn": "An inflected form of “questioner”.",
+    "formOf": "questioner",
+    "qualityStatus": "derived-form",
+    "usageNote": "Automatski prepoznat gramatički oblik. Srpsko značenje je nasleđeno od osnovnog oblika; oblik zahteva uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    }
+  },
+  {
+    "word": "questioners",
+    "slug": "questioners",
+    "level": "c1",
+    "partOfSpeech": "množina imenice",
+    "translations": ["pitilac"],
+    "examples": [],
+    "relatedWords": ["questioner"],
+    "collocations": [],
+    "definitionEn": "An inflected form of “questioner”.",
+    "formOf": "questioner",
+    "qualityStatus": "derived-form",
+    "usageNote": "Automatski prepoznat gramatički oblik. Srpsko značenje je nasleđeno od osnovnog oblika; oblik zahteva uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    }
+  },
+  {
+    "word": "questioning",
+    "slug": "questioning",
+    "level": "b1",
+    "partOfSpeech": "-ing oblik glagola",
+    "translations": ["pitanje", "pitati"],
+    "examples": [
+      {
+        "en": "if someone saw a man climbing a light post they might get inquisitive",
+        "attribution": "Open English WordNet 2025, CC BY 4.0"
+      }
+    ],
+    "relatedWords": ["question"],
+    "collocations": [],
+    "definitionEn": "showing curiosity",
+    "formOf": "question",
+    "qualityStatus": "derived-form",
+    "usageNote": "Automatski prepoznat gramatički oblik. Srpsko značenje je nasleđeno od osnovnog oblika; oblik zahteva uredničku proveru.",
+    "source": {
+      "name": "FreeDict English–Serbian",
+      "url": "https://github.com/freedict/fd-dictionaries",
+      "license": "GPL-2.0-or-later"
+    },
+    "lexicalSource": {
+      "name": "Open English WordNet 2025",
+      "url": "https://en-word.net/",
+      "license": "CC BY 4.0"
+    }
+  },
+  {
+    "word": "questions",
+    "slug": "questions",
+    "level": "b1",
+    "partOfSpeech": "treće lice jednine glagola",
+    "translations": ["pitanje", "pitati"],
+    "examples": [],
+    "relatedWords": ["question"],
+    "collocations": [],
+    "definitionEn": "An inflected form of “question”.",
+    "formOf": "question",
+    "qualityStatus": "derived-form",
+    "usageNote": "Automatski prepoznat gramatički oblik. Srpsko značenje je nasleđeno od osnovnog oblika; oblik zahteva uredničku proveru.",
+    "source": {
+      "name": "FreeDict English–Serbian",
+      "url": "https://github.com/freedict/fd-dictionaries",
+      "license": "GPL-2.0-or-later"
+    }
+  },
+  {
+    "word": "quests",
+    "slug": "quests",
+    "level": "c1",
+    "partOfSpeech": "množina imenice",
+    "translations": ["trazenje"],
+    "examples": [],
+    "relatedWords": ["quest"],
+    "collocations": [],
+    "definitionEn": "An inflected form of “quest”.",
+    "formOf": "quest",
+    "qualityStatus": "derived-form",
+    "usageNote": "Automatski prepoznat gramatički oblik. Srpsko značenje je nasleđeno od osnovnog oblika; oblik zahteva uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    }
+  },
+  {
+    "word": "quick",
+    "slug": "quick",
+    "level": "a1",
+    "partOfSpeech": "imenica",
+    "translations": ["brz", "zivo meso"],
+    "examples": [
+      {
+        "en": "Be quick.",
+        "sr": "Budi brz.",
+        "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #5817081 (OsoHombre) & #8810067 (Lebad)"
+      }
+    ],
+    "relatedWords": ["agile", "nimble", "spry", "warm", "immediate"],
+    "collocations": ["be quick"],
+    "definitionEn": "moving quickly and lightly",
+    "qualityStatus": "source-backed-example",
+    "usageNote": "Srpski prevod potiče iz javnodomenskog istorijskog izvora i zahteva dodatnu savremenu uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    },
+    "lexicalSource": {
+      "name": "Open English WordNet 2025",
+      "url": "https://en-word.net/",
+      "license": "CC BY 4.0"
+    }
+  },
+  {
+    "word": "quick's",
+    "slug": "quick-possessive",
+    "level": "b1",
+    "partOfSpeech": "prisvojni oblik imenice",
+    "translations": ["brz", "zivo meso"],
+    "examples": [],
+    "relatedWords": ["quick"],
+    "collocations": [],
+    "definitionEn": "An inflected form of “quick”.",
+    "formOf": "quick",
+    "qualityStatus": "derived-form",
+    "usageNote": "Automatski prepoznat gramatički oblik. Srpsko značenje je nasleđeno od osnovnog oblika; oblik zahteva uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    }
+  },
+  {
+    "word": "quickly",
+    "slug": "quickly",
+    "level": "pre-a1",
+    "partOfSpeech": "prilog",
+    "translations": ["brzo"],
+    "examples": [
+      {
+        "en": "Come quickly!",
+        "sr": "Dođi brzo!",
+        "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #2111929 (CK) & #4995970 (Lebad)"
+      }
+    ],
+    "relatedWords": [
+      "rapidly",
+      "speedily",
+      "chop-chop",
+      "apace",
+      "in short order"
+    ],
+    "collocations": ["come quickly"],
+    "definitionEn": "with speed",
+    "qualityStatus": "source-backed-example",
+    "source": {
+      "name": "FreeDict English–Serbian",
+      "url": "https://github.com/freedict/fd-dictionaries",
+      "license": "GPL-2.0-or-later"
+    },
+    "lexicalSource": {
+      "name": "Open English WordNet 2025",
+      "url": "https://en-word.net/",
+      "license": "CC BY 4.0"
+    }
+  },
+  {
+    "word": "quicks",
+    "slug": "quicks",
+    "level": "b1",
+    "partOfSpeech": "množina imenice",
+    "translations": ["brz", "zivo meso"],
+    "examples": [],
+    "relatedWords": ["quick"],
+    "collocations": [],
+    "definitionEn": "An inflected form of “quick”.",
+    "formOf": "quick",
+    "qualityStatus": "derived-form",
+    "usageNote": "Automatski prepoznat gramatički oblik. Srpsko značenje je nasleđeno od osnovnog oblika; oblik zahteva uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    }
+  },
+  {
+    "word": "quicksands",
+    "slug": "quicksands",
+    "level": "a2",
+    "partOfSpeech": "imenica",
+    "translations": ["zivi pesak"],
+    "examples": [],
+    "relatedWords": [],
+    "collocations": [],
+    "qualityStatus": "translation-source-only",
+    "usageNote": "Srpski prevod potiče iz javnodomenskog istorijskog izvora i zahteva dodatnu savremenu uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    }
+  },
+  {
+    "word": "quicksands's",
+    "slug": "quicksands-possessive",
+    "level": "c1",
+    "partOfSpeech": "prisvojni oblik imenice",
+    "translations": ["zivi pesak"],
+    "examples": [],
+    "relatedWords": ["quicksands"],
+    "collocations": [],
+    "definitionEn": "An inflected form of “quicksands”.",
+    "formOf": "quicksands",
+    "qualityStatus": "derived-form",
+    "usageNote": "Automatski prepoznat gramatički oblik. Srpsko značenje je nasleđeno od osnovnog oblika; oblik zahteva uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    }
+  },
+  {
+    "word": "quicksandses",
+    "slug": "quicksandses",
+    "level": "c1",
+    "partOfSpeech": "množina imenice",
+    "translations": ["zivi pesak"],
+    "examples": [],
+    "relatedWords": ["quicksands"],
+    "collocations": [],
+    "definitionEn": "An inflected form of “quicksands”.",
+    "formOf": "quicksands",
+    "qualityStatus": "derived-form",
+    "usageNote": "Automatski prepoznat gramatički oblik. Srpsko značenje je nasleđeno od osnovnog oblika; oblik zahteva uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    }
+  },
+  {
+    "word": "quicksilver",
+    "slug": "quicksilver",
+    "level": "a2",
+    "partOfSpeech": "imenica",
+    "translations": ["ziva"],
+    "examples": [
+      {
+        "en": "erratic behavior",
+        "attribution": "Open English WordNet 2025, CC BY 4.0"
+      }
+    ],
+    "relatedWords": [
+      "erratic",
+      "fickle",
+      "mercurial",
+      "mercury",
+      "hydrargyrum"
+    ],
+    "collocations": [],
+    "definitionEn": "liable to sudden unpredictable change",
+    "qualityStatus": "translation-source-only",
+    "usageNote": "Srpski prevod potiče iz javnodomenskog istorijskog izvora i zahteva dodatnu savremenu uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    },
+    "lexicalSource": {
+      "name": "Open English WordNet 2025",
+      "url": "https://en-word.net/",
+      "license": "CC BY 4.0"
+    }
+  },
+  {
+    "word": "quicksilver's",
+    "slug": "quicksilver-possessive",
+    "level": "c1",
+    "partOfSpeech": "prisvojni oblik imenice",
+    "translations": ["ziva"],
+    "examples": [],
+    "relatedWords": ["quicksilver"],
+    "collocations": [],
+    "definitionEn": "An inflected form of “quicksilver”.",
+    "formOf": "quicksilver",
+    "qualityStatus": "derived-form",
+    "usageNote": "Automatski prepoznat gramatički oblik. Srpsko značenje je nasleđeno od osnovnog oblika; oblik zahteva uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    }
+  },
+  {
+    "word": "quicksilvers",
+    "slug": "quicksilvers",
+    "level": "c1",
+    "partOfSpeech": "množina imenice",
+    "translations": ["ziva"],
+    "examples": [],
+    "relatedWords": ["quicksilver"],
+    "collocations": [],
+    "definitionEn": "An inflected form of “quicksilver”.",
+    "formOf": "quicksilver",
+    "qualityStatus": "derived-form",
+    "usageNote": "Automatski prepoznat gramatički oblik. Srpsko značenje je nasleđeno od osnovnog oblika; oblik zahteva uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    }
+  },
+  {
+    "word": "quiet",
+    "slug": "quiet",
+    "level": "pre-a1",
+    "partOfSpeech": "imenica",
+    "translations": ["miran", "miriti", "mir"],
+    "examples": [
+      {
+        "en": "Be quiet.",
+        "sr": "Tišina.",
+        "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #1275396 (jakov) & #8830521 (Lebad)"
+      }
+    ],
+    "relatedWords": ["placid", "still", "tranquil", "smooth", "unruffled"],
+    "collocations": ["be quiet"],
+    "definitionEn": "(of the sun) characterized by a low level of surface phenomena, such as sunspots",
+    "qualityStatus": "source-backed-example",
+    "usageNote": "Srpski prevod potiče iz javnodomenskog istorijskog izvora i zahteva dodatnu savremenu uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    },
+    "lexicalSource": {
+      "name": "Open English WordNet 2025",
+      "url": "https://en-word.net/",
+      "license": "CC BY 4.0"
+    }
+  },
+  {
+    "word": "quiet's",
+    "slug": "quiet-possessive",
+    "level": "b1",
+    "partOfSpeech": "prisvojni oblik imenice",
+    "translations": ["miran", "miriti", "mir"],
+    "examples": [],
+    "relatedWords": ["quiet"],
+    "collocations": [],
+    "definitionEn": "An inflected form of “quiet”.",
+    "formOf": "quiet",
+    "qualityStatus": "derived-form",
+    "usageNote": "Automatski prepoznat gramatički oblik. Srpsko značenje je nasleđeno od osnovnog oblika; oblik zahteva uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    }
+  },
+  {
+    "word": "quiets",
+    "slug": "quiets",
+    "level": "b1",
+    "partOfSpeech": "množina imenice",
+    "translations": ["miran", "miriti", "mir"],
+    "examples": [],
+    "relatedWords": ["quiet"],
+    "collocations": [],
+    "definitionEn": "An inflected form of “quiet”.",
+    "formOf": "quiet",
+    "qualityStatus": "derived-form",
+    "usageNote": "Automatski prepoznat gramatički oblik. Srpsko značenje je nasleđeno od osnovnog oblika; oblik zahteva uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    }
+  },
+  {
+    "word": "quill-pen",
+    "slug": "quill-pen",
+    "level": "a2",
+    "partOfSpeech": "imenica",
+    "translations": ["pero"],
+    "examples": [],
+    "relatedWords": [],
+    "collocations": [],
+    "qualityStatus": "translation-source-only",
+    "usageNote": "Srpski prevod potiče iz javnodomenskog istorijskog izvora i zahteva dodatnu savremenu uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    }
+  },
+  {
+    "word": "quilt",
+    "slug": "quilt",
+    "level": "a2",
+    "partOfSpeech": "imenica",
+    "translations": ["j organ"],
+    "examples": [
+      {
+        "en": "quilt the skirt",
+        "attribution": "Open English WordNet 2025, CC BY 4.0"
+      }
+    ],
+    "relatedWords": ["comforter", "comfort", "puff"],
+    "collocations": ["quilt the"],
+    "definitionEn": "bedding made of two layers of cloth filled with stuffing and stitched together",
+    "qualityStatus": "translation-source-only",
+    "usageNote": "Srpski prevod potiče iz javnodomenskog istorijskog izvora i zahteva dodatnu savremenu uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    },
+    "lexicalSource": {
+      "name": "Open English WordNet 2025",
+      "url": "https://en-word.net/",
+      "license": "CC BY 4.0"
+    }
+  },
+  {
+    "word": "quilt-maker",
+    "slug": "quilt-maker",
+    "level": "a2",
+    "partOfSpeech": "imenica",
+    "translations": ["jorgandzija"],
+    "examples": [],
+    "relatedWords": [],
+    "collocations": [],
+    "qualityStatus": "translation-source-only",
+    "usageNote": "Srpski prevod potiče iz javnodomenskog istorijskog izvora i zahteva dodatnu savremenu uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    }
+  },
+  {
+    "word": "quilt's",
+    "slug": "quilt-possessive",
+    "level": "c1",
+    "partOfSpeech": "prisvojni oblik imenice",
+    "translations": ["j organ"],
+    "examples": [],
+    "relatedWords": ["quilt"],
+    "collocations": [],
+    "definitionEn": "An inflected form of “quilt”.",
+    "formOf": "quilt",
+    "qualityStatus": "derived-form",
+    "usageNote": "Automatski prepoznat gramatički oblik. Srpsko značenje je nasleđeno od osnovnog oblika; oblik zahteva uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    }
+  },
+  {
+    "word": "quilts",
+    "slug": "quilts",
+    "level": "c1",
+    "partOfSpeech": "množina imenice",
+    "translations": ["j organ"],
+    "examples": [],
+    "relatedWords": ["quilt"],
+    "collocations": [],
+    "definitionEn": "An inflected form of “quilt”.",
+    "formOf": "quilt",
+    "qualityStatus": "derived-form",
+    "usageNote": "Automatski prepoznat gramatički oblik. Srpsko značenje je nasleđeno od osnovnog oblika; oblik zahteva uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    }
+  },
+  {
+    "word": "quince",
+    "slug": "quince",
+    "level": "a2",
+    "partOfSpeech": "imenica",
+    "translations": ["dunja"],
+    "examples": [],
+    "relatedWords": ["quince bush", "cydonia oblonga"],
+    "collocations": [],
+    "definitionEn": "aromatic acid-tasting pear-shaped fruit used in preserves",
+    "qualityStatus": "translation-source-only",
+    "usageNote": "Srpski prevod potiče iz javnodomenskog istorijskog izvora i zahteva dodatnu savremenu uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    },
+    "lexicalSource": {
+      "name": "Open English WordNet 2025",
+      "url": "https://en-word.net/",
+      "license": "CC BY 4.0"
+    }
+  },
+  {
+    "word": "quince's",
+    "slug": "quince-possessive",
+    "level": "c1",
+    "partOfSpeech": "prisvojni oblik imenice",
+    "translations": ["dunja"],
+    "examples": [],
+    "relatedWords": ["quince"],
+    "collocations": [],
+    "definitionEn": "An inflected form of “quince”.",
+    "formOf": "quince",
+    "qualityStatus": "derived-form",
+    "usageNote": "Automatski prepoznat gramatički oblik. Srpsko značenje je nasleđeno od osnovnog oblika; oblik zahteva uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    }
+  },
+  {
+    "word": "quinces",
+    "slug": "quinces",
+    "level": "c1",
+    "partOfSpeech": "množina imenice",
+    "translations": ["dunja"],
+    "examples": [],
+    "relatedWords": ["quince"],
+    "collocations": [],
+    "definitionEn": "An inflected form of “quince”.",
+    "formOf": "quince",
+    "qualityStatus": "derived-form",
+    "usageNote": "Automatski prepoznat gramatički oblik. Srpsko značenje je nasleđeno od osnovnog oblika; oblik zahteva uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    }
+  },
+  {
+    "word": "quinine",
+    "slug": "quinine",
+    "level": "a2",
+    "partOfSpeech": "imenica",
+    "translations": ["kinin"],
+    "examples": [],
+    "relatedWords": [],
+    "collocations": [],
+    "definitionEn": "a bitter alkaloid extracted from chinchona bark; used in malaria therapy",
+    "qualityStatus": "translation-source-only",
+    "usageNote": "Srpski prevod potiče iz javnodomenskog istorijskog izvora i zahteva dodatnu savremenu uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    },
+    "lexicalSource": {
+      "name": "Open English WordNet 2025",
+      "url": "https://en-word.net/",
+      "license": "CC BY 4.0"
+    }
+  },
+  {
+    "word": "quinine's",
+    "slug": "quinine-possessive",
+    "level": "c1",
+    "partOfSpeech": "prisvojni oblik imenice",
+    "translations": ["kinin"],
+    "examples": [],
+    "relatedWords": ["quinine"],
+    "collocations": [],
+    "definitionEn": "An inflected form of “quinine”.",
+    "formOf": "quinine",
+    "qualityStatus": "derived-form",
+    "usageNote": "Automatski prepoznat gramatički oblik. Srpsko značenje je nasleđeno od osnovnog oblika; oblik zahteva uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    }
+  },
+  {
+    "word": "quinines",
+    "slug": "quinines",
+    "level": "c1",
+    "partOfSpeech": "množina imenice",
+    "translations": ["kinin"],
+    "examples": [],
+    "relatedWords": ["quinine"],
+    "collocations": [],
+    "definitionEn": "An inflected form of “quinine”.",
+    "formOf": "quinine",
+    "qualityStatus": "derived-form",
+    "usageNote": "Automatski prepoznat gramatički oblik. Srpsko značenje je nasleđeno od osnovnog oblika; oblik zahteva uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    }
+  },
+  {
+    "word": "quite",
+    "slug": "quite",
+    "level": "pre-a1",
+    "partOfSpeech": "prilog",
+    "translations": ["vrlo", "sasvim"],
+    "examples": [
+      {
+        "en": "I'm quite lucky.",
+        "sr": "Prilično sam srećan.",
+        "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #5858363 (CK) & #12403917 (Lebad)"
+      }
+    ],
+    "relatedWords": ["rather", "quite a", "quite an"],
+    "collocations": ["i'm quite", "quite lucky"],
+    "definitionEn": "to the greatest extent; completely",
+    "qualityStatus": "source-backed-example",
+    "source": {
+      "name": "FreeDict English–Serbian",
+      "url": "https://github.com/freedict/fd-dictionaries",
+      "license": "GPL-2.0-or-later"
+    },
+    "lexicalSource": {
+      "name": "Open English WordNet 2025",
+      "url": "https://en-word.net/",
+      "license": "CC BY 4.0"
+    }
+  },
+  {
+    "word": "quiver",
+    "slug": "quiver",
+    "level": "a2",
+    "partOfSpeech": "glagol",
+    "translations": ["drhtati"],
+    "examples": [
+      {
+        "en": "a frisson of surprise shot through him",
+        "attribution": "Open English WordNet 2025, CC BY 4.0"
+      }
+    ],
+    "relatedWords": ["vibration", "quivering", "frisson", "shiver", "chill"],
+    "collocations": [],
+    "definitionEn": "the act of vibrating",
+    "qualityStatus": "translation-source-only",
+    "usageNote": "Srpski prevod potiče iz javnodomenskog istorijskog izvora i zahteva dodatnu savremenu uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    },
+    "lexicalSource": {
+      "name": "Open English WordNet 2025",
+      "url": "https://en-word.net/",
+      "license": "CC BY 4.0"
+    }
+  },
+  {
+    "word": "quivered",
+    "slug": "quivered",
+    "level": "c1",
+    "partOfSpeech": "prošli oblik glagola",
+    "translations": ["drhtati"],
+    "examples": [],
+    "relatedWords": ["quiver"],
+    "collocations": [],
+    "definitionEn": "An inflected form of “quiver”.",
+    "formOf": "quiver",
+    "qualityStatus": "derived-form",
+    "usageNote": "Automatski prepoznat gramatički oblik. Srpsko značenje je nasleđeno od osnovnog oblika; oblik zahteva uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    }
+  },
+  {
+    "word": "quivering",
+    "slug": "quivering",
+    "level": "c1",
+    "partOfSpeech": "-ing oblik glagola",
+    "translations": ["drhtati"],
+    "examples": [
+      {
+        "en": "the shaking of his fingers as he lit his pipe",
+        "attribution": "Open English WordNet 2025, CC BY 4.0"
+      }
+    ],
+    "relatedWords": ["quiver"],
+    "collocations": [],
+    "definitionEn": "the act of vibrating",
+    "formOf": "quiver",
+    "qualityStatus": "derived-form",
+    "usageNote": "Automatski prepoznat gramatički oblik. Srpsko značenje je nasleđeno od osnovnog oblika; oblik zahteva uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    },
+    "lexicalSource": {
+      "name": "Open English WordNet 2025",
+      "url": "https://en-word.net/",
+      "license": "CC BY 4.0"
+    }
+  },
+  {
+    "word": "quivers",
+    "slug": "quivers",
+    "level": "c1",
+    "partOfSpeech": "treće lice jednine glagola",
+    "translations": ["drhtati"],
+    "examples": [],
+    "relatedWords": ["quiver"],
+    "collocations": [],
+    "definitionEn": "An inflected form of “quiver”.",
+    "formOf": "quiver",
+    "qualityStatus": "derived-form",
+    "usageNote": "Automatski prepoznat gramatički oblik. Srpsko značenje je nasleđeno od osnovnog oblika; oblik zahteva uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    }
+  },
+  {
+    "word": "quoit",
+    "slug": "quoit",
+    "level": "a2",
+    "partOfSpeech": "imenica",
+    "translations": ["kolut"],
+    "examples": [],
+    "relatedWords": [],
+    "collocations": [],
+    "definitionEn": "game equipment consisting of a ring of iron or circle of rope used in playing the game of quoits",
+    "qualityStatus": "translation-source-only",
+    "usageNote": "Srpski prevod potiče iz javnodomenskog istorijskog izvora i zahteva dodatnu savremenu uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    },
+    "lexicalSource": {
+      "name": "Open English WordNet 2025",
+      "url": "https://en-word.net/",
+      "license": "CC BY 4.0"
+    }
+  },
+  {
+    "word": "quoit's",
+    "slug": "quoit-possessive",
+    "level": "c1",
+    "partOfSpeech": "prisvojni oblik imenice",
+    "translations": ["kolut"],
+    "examples": [],
+    "relatedWords": ["quoit"],
+    "collocations": [],
+    "definitionEn": "An inflected form of “quoit”.",
+    "formOf": "quoit",
+    "qualityStatus": "derived-form",
+    "usageNote": "Automatski prepoznat gramatički oblik. Srpsko značenje je nasleđeno od osnovnog oblika; oblik zahteva uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    }
+  },
+  {
+    "word": "quoits",
+    "slug": "quoits",
+    "level": "c1",
+    "partOfSpeech": "množina imenice",
+    "translations": ["kolut"],
+    "examples": [],
+    "relatedWords": ["quoit"],
+    "collocations": [],
+    "definitionEn": "a game in which iron rings (or open iron rings) are thrown at a stake in the ground in the hope of encircling it",
+    "formOf": "quoit",
+    "qualityStatus": "derived-form",
+    "usageNote": "Automatski prepoznat gramatički oblik. Srpsko značenje je nasleđeno od osnovnog oblika; oblik zahteva uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    },
+    "lexicalSource": {
+      "name": "Open English WordNet 2025",
+      "url": "https://en-word.net/",
+      "license": "CC BY 4.0"
+    }
+  },
+  {
+    "word": "quotation",
+    "slug": "quotation",
+    "level": "a2",
+    "partOfSpeech": "imenica",
+    "translations": ["navodjenje"],
+    "examples": [
+      {
+        "en": "since he lacks originality he must rely on quotation",
+        "attribution": "Open English WordNet 2025, CC BY 4.0"
+      }
+    ],
+    "relatedWords": ["quote", "citation", "cite", "acknowledgment", "credit"],
+    "collocations": ["on quotation"],
+    "definitionEn": "the practice of quoting from books or plays etc.",
+    "qualityStatus": "translation-source-only",
+    "usageNote": "Srpski prevod potiče iz javnodomenskog istorijskog izvora i zahteva dodatnu savremenu uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    },
+    "lexicalSource": {
+      "name": "Open English WordNet 2025",
+      "url": "https://en-word.net/",
+      "license": "CC BY 4.0"
+    }
+  },
+  {
+    "word": "quotation's",
+    "slug": "quotation-possessive",
+    "level": "c1",
+    "partOfSpeech": "prisvojni oblik imenice",
+    "translations": ["navodjenje"],
+    "examples": [],
+    "relatedWords": ["quotation"],
+    "collocations": [],
+    "definitionEn": "An inflected form of “quotation”.",
+    "formOf": "quotation",
+    "qualityStatus": "derived-form",
+    "usageNote": "Automatski prepoznat gramatički oblik. Srpsko značenje je nasleđeno od osnovnog oblika; oblik zahteva uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    }
+  },
+  {
+    "word": "quotations",
+    "slug": "quotations",
+    "level": "c1",
+    "partOfSpeech": "množina imenice",
+    "translations": ["navodjenje"],
+    "examples": [],
+    "relatedWords": ["quotation"],
+    "collocations": [],
+    "definitionEn": "An inflected form of “quotation”.",
+    "formOf": "quotation",
+    "qualityStatus": "derived-form",
+    "usageNote": "Automatski prepoznat gramatički oblik. Srpsko značenje je nasleđeno od osnovnog oblika; oblik zahteva uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    }
+  },
+  {
+    "word": "quurtz",
+    "slug": "quurtz",
+    "level": "a2",
+    "partOfSpeech": "imenica",
+    "translations": ["kvarc"],
+    "examples": [],
+    "relatedWords": [],
+    "collocations": [],
+    "qualityStatus": "translation-source-only",
+    "usageNote": "Srpski prevod potiče iz javnodomenskog istorijskog izvora i zahteva dodatnu savremenu uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    }
+  },
+  {
+    "word": "quurtz's",
+    "slug": "quurtz-possessive",
+    "level": "c1",
+    "partOfSpeech": "prisvojni oblik imenice",
+    "translations": ["kvarc"],
+    "examples": [],
+    "relatedWords": ["quurtz"],
+    "collocations": [],
+    "definitionEn": "An inflected form of “quurtz”.",
+    "formOf": "quurtz",
+    "qualityStatus": "derived-form",
+    "usageNote": "Automatski prepoznat gramatički oblik. Srpsko značenje je nasleđeno od osnovnog oblika; oblik zahteva uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    }
+  },
+  {
+    "word": "quurtzes",
+    "slug": "quurtzes",
+    "level": "c1",
+    "partOfSpeech": "množina imenice",
+    "translations": ["kvarc"],
+    "examples": [],
+    "relatedWords": ["quurtz"],
+    "collocations": [],
+    "definitionEn": "An inflected form of “quurtz”.",
+    "formOf": "quurtz",
+    "qualityStatus": "derived-form",
+    "usageNote": "Automatski prepoznat gramatički oblik. Srpsko značenje je nasleđeno od osnovnog oblika; oblik zahteva uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    }
+  }
+]

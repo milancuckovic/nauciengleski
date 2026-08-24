@@ -1,0 +1,125 @@
+{
+  "id": "c1-15",
+  "slug": "advanced-backshifting",
+  "level": "c1",
+  "order": 117,
+  "title": "Advanced backshifting",
+  "titleSr": "Napredno pomeranje vremena",
+  "description": "Odluči kada se vreme u prenesenom govoru pomera, a kada ostaje zbog važeće činjenice.",
+  "prerequisites": [
+    "c1-14"
+  ],
+  "tags": [
+    "Napredno pomeranje vremena",
+    "program"
+  ],
+  "grammarTopics": [
+    "advanced-backshifting"
+  ],
+  "sections": [
+    {
+      "type": "introduction",
+      "title": "Šta ćeš naučiti",
+      "body": [
+        "Odluči kada se vreme u prenesenom govoru pomera, a kada ostaje zbog važeće činjenice."
+      ]
+    },
+    {
+      "type": "explanation",
+      "title": "Pravilo i značenje",
+      "body": [
+        "Backshift je uobičajen posle prošlog reporting verba, ali može izostati ako je tvrdnja i dalje važeća."
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "Obrazac",
+      "formula": "past reporting verb + shifted or still-valid tense"
+    },
+    {
+      "type": "examples",
+      "title": "Primer u kontekstu",
+      "examples": [
+        {
+          "en": "The lecturer explained that water boils at 100°C.",
+          "sr": "Predavač je objasnio da voda ključa na 100°C."
+        }
+      ]
+    },
+    {
+      "type": "serbian-speaker-note",
+      "title": "Obrati pažnju",
+      "body": [
+        "Opšta naučna činjenica može ostati u Present Simple vremenu."
+      ]
+    },
+    {
+      "type": "common-mistakes",
+      "title": "Česta greška",
+      "mistakes": [
+        {
+          "wrong": "The lecturer explained that water boiled at 100°C.",
+          "correct": "The lecturer explained that water boils at 100°C.",
+          "explanation": "Opšta naučna činjenica može ostati u Present Simple vremenu."
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "title": "Proveri razumevanje",
+      "questions": [
+        {
+          "id": "q1",
+          "prompt": "Izaberi pravilnu rečenicu.",
+          "options": [
+            "The lecturer explained that water boiled at 100°C.",
+            "The lecturer explained that water boils at 100°C."
+          ],
+          "correctAnswer": "The lecturer explained that water boils at 100°C.",
+          "explanation": "Opšta naučna činjenica može ostati u Present Simple vremenu."
+        },
+        {
+          "id": "q2",
+          "prompt": "Koji obrazac pripada ovoj temi?",
+          "options": [
+            "past reporting verb + shifted or still-valid tense",
+            "Pogrešan obrazac: The lecturer explained that water boiled at 100°C."
+          ],
+          "correctAnswer": "past reporting verb + shifted or still-valid tense",
+          "explanation": "Za temu „Napredno pomeranje vremena” koristi se obrazac: past reporting verb + shifted or still-valid tense"
+        },
+        {
+          "id": "q3",
+          "prompt": "Koje objašnjenje pravila je tačno?",
+          "options": [
+            "Backshift je uobičajen posle prošlog reporting verba, ali može izostati ako je tvrdnja i dalje važeća.",
+            "Ova konstrukcija se ne koristi u savremenom engleskom jeziku."
+          ],
+          "correctAnswer": "Backshift je uobičajen posle prošlog reporting verba, ali može izostati ako je tvrdnja i dalje važeća.",
+          "explanation": "Backshift je uobičajen posle prošlog reporting verba, ali može izostati ako je tvrdnja i dalje važeća."
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "title": "Zapamti",
+      "items": [
+        "Backshift je uobičajen posle prošlog reporting verba, ali može izostati ako je tvrdnja i dalje važeća.",
+        "past reporting verb + shifted or still-valid tense"
+      ]
+    }
+  ],
+  "previousLesson": "c1-14",
+  "nextLesson": "c1-16",
+  "relatedWords": [],
+  "seo": {
+    "title": "Napredno pomeranje vremena — engleski C1",
+    "description": "Odluči kada se vreme u prenesenom govoru pomera, a kada ostaje zbog važeće činjenice. Jasno objašnjenje na srpskom sa prirodnim primerom, čestom greškom i kratkom pr"
+  },
+  "status": "published",
+  "review": {
+    "contentReviewed": true,
+    "reviewedBy": "Automatska sadržajna provera portala",
+    "reviewedAt": "2026-08-24"
+  }
+}

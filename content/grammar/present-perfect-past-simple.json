@@ -1,0 +1,65 @@
+{
+  "slug": "present-perfect-past-simple",
+  "title": "Present Perfect i Past Simple — poređenje",
+  "description": "Uporedni pregled dva vremena koja govornici srpskog često mešaju.",
+  "levels": ["b1", "b2"],
+  "topics": ["glagolska vremena", "prošlost", "iskustvo"],
+  "sections": [
+    {
+      "type": "introduction",
+      "title": "Ključno pitanje",
+      "body": [
+        "Ne pitaj se samo kako se rečenica prevodi na srpski. Pitaj se da li je vreme događaja završeno i navedeno, odnosno da li posledica ili period još imaju vezu sa sadašnjošću."
+      ]
+    },
+    {
+      "type": "comparison",
+      "title": "Poređenje",
+      "body": [
+        "Past Simple: završena radnja u završenom vremenu — I worked there in 2020. Present Perfect: iskustvo ili period do sada — I've worked with international teams.",
+        "Izrazi yesterday, last week i ago tipično idu uz Past Simple. Ever, never, just, already i yet često idu uz Present Perfect, ali značenje cele rečenice je važnije od jedne signalne reči."
+      ]
+    },
+    {
+      "type": "examples",
+      "title": "Parovi primera",
+      "examples": [
+        {
+          "en": "I've read the report, so we can discuss it now.",
+          "sr": "Pročitao/la sam izveštaj, pa sada možemo da razgovaramo o njemu."
+        },
+        {
+          "en": "I read the report on the train this morning.",
+          "sr": "Pročitao/la sam izveštaj jutros u vozu."
+        },
+        {
+          "en": "Have you met our new designer?",
+          "sr": "Da li si upoznao/la našeg novog dizajnera?"
+        }
+      ]
+    },
+    {
+      "type": "common-mistakes",
+      "title": "Ne kombinuј završen trenutak sa Present Perfect",
+      "mistakes": [
+        {
+          "wrong": "We have launched the product last month.",
+          "correct": "We launched the product last month.",
+          "explanation": "Last month je završen period, pa biramo Past Simple."
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "title": "Brza odluka",
+      "items": [
+        "Ako kažeš kada se završena radnja dogodila, upotrebi Past Simple.",
+        "Ako govoriš o iskustvu do sada ili sadašnjem rezultatu bez završenog vremena, upotrebi Present Perfect."
+      ]
+    }
+  ],
+  "seo": {
+    "title": "Present Perfect i Past Simple — pregled razlika",
+    "description": "Uporedite Present Perfect i Past Simple uz jasna objašnjenja na srpskom, vremenske izraze, parove prirodnih primera i tipične greške."
+  }
+}

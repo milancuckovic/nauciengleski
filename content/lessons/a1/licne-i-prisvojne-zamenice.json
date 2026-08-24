@@ -1,0 +1,125 @@
+{
+  "id": "a1-03",
+  "slug": "licne-i-prisvojne-zamenice",
+  "level": "a1",
+  "order": 24,
+  "title": "Subject and possessive words",
+  "titleSr": "Lične i prisvojne reči",
+  "description": "Razlikuj I/my, he/his, she/her i druge osnovne oblike.",
+  "prerequisites": [
+    "a1-02"
+  ],
+  "tags": [
+    "Lične i prisvojne reči",
+    "program"
+  ],
+  "grammarTopics": [
+    "licne-i-prisvojne-zamenice"
+  ],
+  "sections": [
+    {
+      "type": "introduction",
+      "title": "Šta ćeš naučiti",
+      "body": [
+        "Razlikuj I/my, he/his, she/her i druge osnovne oblike."
+      ]
+    },
+    {
+      "type": "explanation",
+      "title": "Pravilo i značenje",
+      "body": [
+        "Lična zamenica je subjekat: She works. Prisvojna reč stoji ispred imenice: Her job. Ne menjaj ih prema srpskom padežu."
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "Obrazac",
+      "formula": "I—my | you—your | he—his | she—her | we—our | they—their"
+    },
+    {
+      "type": "examples",
+      "title": "Primer u kontekstu",
+      "examples": [
+        {
+          "en": "She is Ana, and this is her laptop.",
+          "sr": "Ona je Ana, a ovo je njen laptop."
+        }
+      ]
+    },
+    {
+      "type": "serbian-speaker-note",
+      "title": "Obrati pažnju",
+      "body": [
+        "Her ispred glagola nije subjekatski oblik; za subjekat koristimo she."
+      ]
+    },
+    {
+      "type": "common-mistakes",
+      "title": "Česta greška",
+      "mistakes": [
+        {
+          "wrong": "Her is Ana.",
+          "correct": "She is Ana.",
+          "explanation": "Her ispred glagola nije subjekatski oblik; za subjekat koristimo she."
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "title": "Proveri razumevanje",
+      "questions": [
+        {
+          "id": "q1",
+          "prompt": "Izaberi pravilnu rečenicu.",
+          "options": [
+            "Her is Ana.",
+            "She is Ana."
+          ],
+          "correctAnswer": "She is Ana.",
+          "explanation": "Her ispred glagola nije subjekatski oblik; za subjekat koristimo she."
+        },
+        {
+          "id": "q2",
+          "prompt": "Koji obrazac pripada ovoj temi?",
+          "options": [
+            "I—my | you—your | he—his | she—her | we—our | they—their",
+            "Pogrešan obrazac: Her is Ana."
+          ],
+          "correctAnswer": "I—my | you—your | he—his | she—her | we—our | they—their",
+          "explanation": "Za temu „Lične i prisvojne reči” koristi se obrazac: I—my | you—your | he—his | she—her | we—our | they—their"
+        },
+        {
+          "id": "q3",
+          "prompt": "Koje objašnjenje pravila je tačno?",
+          "options": [
+            "Lična zamenica je subjekat: She works. Prisvojna reč stoji ispred imenice: Her job. Ne menjaj ih prema srpskom padežu.",
+            "Ova konstrukcija se ne koristi u savremenom engleskom jeziku."
+          ],
+          "correctAnswer": "Lična zamenica je subjekat: She works. Prisvojna reč stoji ispred imenice: Her job. Ne menjaj ih prema srpskom padežu.",
+          "explanation": "Lična zamenica je subjekat: She works. Prisvojna reč stoji ispred imenice: Her job. Ne menjaj ih prema srpskom padežu."
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "title": "Zapamti",
+      "items": [
+        "Lična zamenica je subjekat: She works. Prisvojna reč stoji ispred imenice: Her job. Ne menjaj ih prema srpskom padežu.",
+        "I—my | you—your | he—his | she—her | we—our | they—their"
+      ]
+    }
+  ],
+  "previousLesson": "a1-02",
+  "nextLesson": "a1-04",
+  "relatedWords": [],
+  "seo": {
+    "title": "Lične i prisvojne reči — engleski A1",
+    "description": "Razlikuj I/my, he/his, she/her i druge osnovne oblike. Jasno objašnjenje na srpskom sa prirodnim primerom, čestom greškom i kratkom proverom znanja."
+  },
+  "status": "published",
+  "review": {
+    "contentReviewed": true,
+    "reviewedBy": "Automatska sadržajna provera portala",
+    "reviewedAt": "2026-08-24"
+  }
+}

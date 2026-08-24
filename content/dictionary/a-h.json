@@ -1,0 +1,75 @@
+[
+  {
+    "word": "already",
+    "slug": "already",
+    "level": "a2",
+    "partOfSpeech": "prilog",
+    "phonetic": "/ɔːlˈredi/",
+    "translations": ["već"],
+    "examples": [
+      { "en": "I've already sent the email.", "sr": "Već sam poslao/la imejl." }
+    ],
+    "relatedWords": ["yet", "still"],
+    "collocations": ["already know", "already finished"],
+    "usageNote": "U Present Perfect rečenici obično stoji između have/has i glavnog glagola."
+  },
+  {
+    "word": "ever",
+    "slug": "ever",
+    "level": "a2",
+    "partOfSpeech": "prilog",
+    "phonetic": "/ˈevə/",
+    "translations": ["ikada"],
+    "examples": [
+      {
+        "en": "Have you ever tried kayaking?",
+        "sr": "Da li si ikada probao/la kajak?"
+      }
+    ],
+    "relatedWords": ["never"],
+    "collocations": ["ever since", "hardly ever"],
+    "usageNote": "U pitanjima o iskustvu znači „ikada do sada”."
+  },
+  {
+    "word": "hello",
+    "slug": "hello",
+    "level": "pre-a1",
+    "partOfSpeech": "uzvik",
+    "phonetic": "/həˈləʊ/",
+    "translations": ["zdravo", "halo"],
+    "examples": [
+      { "en": "Hello, my name is Sara.", "sr": "Zdravo, zovem se Sara." }
+    ],
+    "relatedWords": ["hi", "goodbye"],
+    "collocations": ["say hello"],
+    "usageNote": "Neutralan pozdrav. U telefonskom razgovoru može značiti „halo”."
+  },
+  {
+    "word": "hour",
+    "slug": "hour",
+    "level": "a1",
+    "partOfSpeech": "imenica",
+    "phonetic": "/ˈaʊə/",
+    "translations": ["sat", "čas"],
+    "examples": [
+      { "en": "The journey takes an hour.", "sr": "Put traje sat vremena." }
+    ],
+    "relatedWords": ["minute"],
+    "collocations": ["an hour", "per hour", "rush hour"],
+    "usageNote": "Početno h se ne izgovara, zato kažemo an hour."
+  },
+  {
+    "word": "idea",
+    "slug": "idea",
+    "level": "a1",
+    "partOfSpeech": "imenica",
+    "phonetic": "/aɪˈdɪə/",
+    "translations": ["ideja", "zamisao"],
+    "examples": [
+      { "en": "That's a practical idea.", "sr": "To je praktična ideja." }
+    ],
+    "relatedWords": ["plan"],
+    "collocations": ["have an idea", "good idea"],
+    "usageNote": "Brojiva imenica: an idea, two ideas."
+  }
+]

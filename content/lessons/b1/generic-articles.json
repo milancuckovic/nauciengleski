@@ -1,0 +1,125 @@
+{
+  "id": "b1-19",
+  "slug": "generic-articles",
+  "level": "b1",
+  "order": 81,
+  "title": "Articles for general meaning",
+  "titleSr": "Članovi u opštem značenju",
+  "description": "Govori o celoj vrsti pomoću množine bez člana ili jednine sa a/an.",
+  "prerequisites": [
+    "b1-18"
+  ],
+  "tags": [
+    "Članovi u opštem značenju",
+    "program"
+  ],
+  "grammarTopics": [
+    "generic-articles"
+  ],
+  "sections": [
+    {
+      "type": "introduction",
+      "title": "Šta ćeš naučiti",
+      "body": [
+        "Govori o celoj vrsti pomoću množine bez člana ili jednine sa a/an."
+      ]
+    },
+    {
+      "type": "explanation",
+      "title": "Pravilo i značenje",
+      "body": [
+        "Množina bez člana često označava vrstu uopšte; the označava određenu grupu."
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "Obrazac",
+      "formula": "plural noun (general) | the + specific group"
+    },
+    {
+      "type": "examples",
+      "title": "Primer u kontekstu",
+      "examples": [
+        {
+          "en": "Dogs need regular exercise.",
+          "sr": "Psima je potrebna redovna aktivnost."
+        }
+      ]
+    },
+    {
+      "type": "serbian-speaker-note",
+      "title": "Obrati pažnju",
+      "body": [
+        "Bez konteksta o određenim psima, množina bez the ima opšte značenje."
+      ]
+    },
+    {
+      "type": "common-mistakes",
+      "title": "Česta greška",
+      "mistakes": [
+        {
+          "wrong": "The dogs need regular exercise.",
+          "correct": "Dogs need regular exercise.",
+          "explanation": "Bez konteksta o određenim psima, množina bez the ima opšte značenje."
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "title": "Proveri razumevanje",
+      "questions": [
+        {
+          "id": "q1",
+          "prompt": "Izaberi pravilnu rečenicu.",
+          "options": [
+            "The dogs need regular exercise.",
+            "Dogs need regular exercise."
+          ],
+          "correctAnswer": "Dogs need regular exercise.",
+          "explanation": "Bez konteksta o određenim psima, množina bez the ima opšte značenje."
+        },
+        {
+          "id": "q2",
+          "prompt": "Koji obrazac pripada ovoj temi?",
+          "options": [
+            "plural noun (general) | the + specific group",
+            "Pogrešan obrazac: The dogs need regular exercise."
+          ],
+          "correctAnswer": "plural noun (general) | the + specific group",
+          "explanation": "Za temu „Članovi u opštem značenju” koristi se obrazac: plural noun (general) | the + specific group"
+        },
+        {
+          "id": "q3",
+          "prompt": "Koje objašnjenje pravila je tačno?",
+          "options": [
+            "Množina bez člana često označava vrstu uopšte; the označava određenu grupu.",
+            "Ova konstrukcija se ne koristi u savremenom engleskom jeziku."
+          ],
+          "correctAnswer": "Množina bez člana često označava vrstu uopšte; the označava određenu grupu.",
+          "explanation": "Množina bez člana često označava vrstu uopšte; the označava određenu grupu."
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "title": "Zapamti",
+      "items": [
+        "Množina bez člana često označava vrstu uopšte; the označava određenu grupu.",
+        "plural noun (general) | the + specific group"
+      ]
+    }
+  ],
+  "previousLesson": "b1-18",
+  "nextLesson": "b1-20",
+  "relatedWords": [],
+  "seo": {
+    "title": "Članovi u opštem značenju — engleski B1",
+    "description": "Govori o celoj vrsti pomoću množine bez člana ili jednine sa a/an. Jasno objašnjenje na srpskom sa prirodnim primerom, čestom greškom i kratkom proverom znanja."
+  },
+  "status": "published",
+  "review": {
+    "contentReviewed": true,
+    "reviewedBy": "Automatska sadržajna provera portala",
+    "reviewedAt": "2026-08-24"
+  }
+}

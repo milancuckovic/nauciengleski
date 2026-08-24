@@ -1,0 +1,125 @@
+{
+  "id": "a1-18",
+  "slug": "past-simple-be",
+  "level": "a1",
+  "order": 39,
+  "title": "Past Simple of be",
+  "titleSr": "Prošlo vreme glagola be",
+  "description": "Koristi was i were za stanja i mesta u prošlosti.",
+  "prerequisites": [
+    "a1-17"
+  ],
+  "tags": [
+    "Prošlo vreme glagola be",
+    "program"
+  ],
+  "grammarTopics": [
+    "past-simple-be"
+  ],
+  "sections": [
+    {
+      "type": "introduction",
+      "title": "Šta ćeš naučiti",
+      "body": [
+        "Koristi was i were za stanja i mesta u prošlosti."
+      ]
+    },
+    {
+      "type": "explanation",
+      "title": "Pravilo i značenje",
+      "body": [
+        "Uz I/he/she/it koristi was, a uz you/we/they were; pitanje počinje sa was/were."
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "Obrazac",
+      "formula": "I/he/she/it was | you/we/they were"
+    },
+    {
+      "type": "examples",
+      "title": "Primer u kontekstu",
+      "examples": [
+        {
+          "en": "Were you at home last night?",
+          "sr": "Da li si bio/la kod kuće sinoć?"
+        }
+      ]
+    },
+    {
+      "type": "serbian-speaker-note",
+      "title": "Obrati pažnju",
+      "body": [
+        "Glagol be u prošlosti pravi pitanje bez did."
+      ]
+    },
+    {
+      "type": "common-mistakes",
+      "title": "Česta greška",
+      "mistakes": [
+        {
+          "wrong": "Did you were at home?",
+          "correct": "Were you at home?",
+          "explanation": "Glagol be u prošlosti pravi pitanje bez did."
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "title": "Proveri razumevanje",
+      "questions": [
+        {
+          "id": "q1",
+          "prompt": "Izaberi pravilnu rečenicu.",
+          "options": [
+            "Did you were at home?",
+            "Were you at home?"
+          ],
+          "correctAnswer": "Were you at home?",
+          "explanation": "Glagol be u prošlosti pravi pitanje bez did."
+        },
+        {
+          "id": "q2",
+          "prompt": "Koji obrazac pripada ovoj temi?",
+          "options": [
+            "I/he/she/it was | you/we/they were",
+            "Pogrešan obrazac: Did you were at home?"
+          ],
+          "correctAnswer": "I/he/she/it was | you/we/they were",
+          "explanation": "Za temu „Prošlo vreme glagola be” koristi se obrazac: I/he/she/it was | you/we/they were"
+        },
+        {
+          "id": "q3",
+          "prompt": "Koje objašnjenje pravila je tačno?",
+          "options": [
+            "Uz I/he/she/it koristi was, a uz you/we/they were; pitanje počinje sa was/were.",
+            "Ova konstrukcija se ne koristi u savremenom engleskom jeziku."
+          ],
+          "correctAnswer": "Uz I/he/she/it koristi was, a uz you/we/they were; pitanje počinje sa was/were.",
+          "explanation": "Uz I/he/she/it koristi was, a uz you/we/they were; pitanje počinje sa was/were."
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "title": "Zapamti",
+      "items": [
+        "Uz I/he/she/it koristi was, a uz you/we/they were; pitanje počinje sa was/were.",
+        "I/he/she/it was | you/we/they were"
+      ]
+    }
+  ],
+  "previousLesson": "a1-17",
+  "nextLesson": "a1-19",
+  "relatedWords": [],
+  "seo": {
+    "title": "Prošlo vreme glagola be — engleski A1",
+    "description": "Koristi was i were za stanja i mesta u prošlosti. Jasno objašnjenje na srpskom sa prirodnim primerom, čestom greškom i kratkom proverom znanja."
+  },
+  "status": "published",
+  "review": {
+    "contentReviewed": true,
+    "reviewedBy": "Automatska sadržajna provera portala",
+    "reviewedAt": "2026-08-24"
+  }
+}

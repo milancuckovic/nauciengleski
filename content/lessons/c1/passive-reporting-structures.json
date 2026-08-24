@@ -1,0 +1,125 @@
+{
+  "id": "c1-16",
+  "slug": "passive-reporting-structures",
+  "level": "c1",
+  "order": 118,
+  "title": "Passive reporting structures",
+  "titleSr": "Pasivne konstrukcije izveštavanja",
+  "description": "Koristi it is believed i subject is believed to za neutralan formalni stil.",
+  "prerequisites": [
+    "c1-15"
+  ],
+  "tags": [
+    "Pasivne konstrukcije izveštavanja",
+    "program"
+  ],
+  "grammarTopics": [
+    "passive-reporting-structures"
+  ],
+  "sections": [
+    {
+      "type": "introduction",
+      "title": "Šta ćeš naučiti",
+      "body": [
+        "Koristi it is believed i subject is believed to za neutralan formalni stil."
+      ]
+    },
+    {
+      "type": "explanation",
+      "title": "Pravilo i značenje",
+      "body": [
+        "Bezlični pasiv skriva izvor ili ga predstavlja opštim; lični pasiv prati to-infinitive."
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "Obrazac",
+      "formula": "It is said that ... | S is said to ..."
+    },
+    {
+      "type": "examples",
+      "title": "Primer u kontekstu",
+      "examples": [
+        {
+          "en": "The company is believed to be considering a merger.",
+          "sr": "Veruje se da kompanija razmatra spajanje."
+        }
+      ]
+    },
+    {
+      "type": "serbian-speaker-note",
+      "title": "Obrati pažnju",
+      "body": [
+        "Lični pasiv is believed prati to-infinitive."
+      ]
+    },
+    {
+      "type": "common-mistakes",
+      "title": "Česta greška",
+      "mistakes": [
+        {
+          "wrong": "The company is believed that it considers a merger.",
+          "correct": "The company is believed to be considering a merger.",
+          "explanation": "Lični pasiv is believed prati to-infinitive."
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "title": "Proveri razumevanje",
+      "questions": [
+        {
+          "id": "q1",
+          "prompt": "Izaberi pravilnu rečenicu.",
+          "options": [
+            "The company is believed that it considers a merger.",
+            "The company is believed to be considering a merger."
+          ],
+          "correctAnswer": "The company is believed to be considering a merger.",
+          "explanation": "Lični pasiv is believed prati to-infinitive."
+        },
+        {
+          "id": "q2",
+          "prompt": "Koji obrazac pripada ovoj temi?",
+          "options": [
+            "It is said that ... | S is said to ...",
+            "Pogrešan obrazac: The company is believed that it considers a merger."
+          ],
+          "correctAnswer": "It is said that ... | S is said to ...",
+          "explanation": "Za temu „Pasivne konstrukcije izveštavanja” koristi se obrazac: It is said that ... | S is said to ..."
+        },
+        {
+          "id": "q3",
+          "prompt": "Koje objašnjenje pravila je tačno?",
+          "options": [
+            "Bezlični pasiv skriva izvor ili ga predstavlja opštim; lični pasiv prati to-infinitive.",
+            "Ova konstrukcija se ne koristi u savremenom engleskom jeziku."
+          ],
+          "correctAnswer": "Bezlični pasiv skriva izvor ili ga predstavlja opštim; lični pasiv prati to-infinitive.",
+          "explanation": "Bezlični pasiv skriva izvor ili ga predstavlja opštim; lični pasiv prati to-infinitive."
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "title": "Zapamti",
+      "items": [
+        "Bezlični pasiv skriva izvor ili ga predstavlja opštim; lični pasiv prati to-infinitive.",
+        "It is said that ... | S is said to ..."
+      ]
+    }
+  ],
+  "previousLesson": "c1-15",
+  "nextLesson": "c1-17",
+  "relatedWords": [],
+  "seo": {
+    "title": "Pasivne konstrukcije izveštavanja — engleski C1",
+    "description": "Koristi it is believed i subject is believed to za neutralan formalni stil. Jasno objašnjenje na srpskom sa prirodnim primerom, čestom greškom i kratkom proverom zna"
+  },
+  "status": "published",
+  "review": {
+    "contentReviewed": true,
+    "reviewedBy": "Automatska sadržajna provera portala",
+    "reviewedAt": "2026-08-24"
+  }
+}

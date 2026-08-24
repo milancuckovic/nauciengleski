@@ -1,0 +1,125 @@
+{
+  "id": "c2-14",
+  "slug": "legal-business-register",
+  "level": "c2",
+  "order": 136,
+  "title": "Legal and business register",
+  "titleSr": "Pravni i poslovni registar",
+  "description": "Tumači guste nominalne fraze, obaveze i ograničenja u formalnim dokumentima.",
+  "prerequisites": [
+    "c2-13"
+  ],
+  "tags": [
+    "Pravni i poslovni registar",
+    "program"
+  ],
+  "grammarTopics": [
+    "legal-business-register"
+  ],
+  "sections": [
+    {
+      "type": "introduction",
+      "title": "Šta ćeš naučiti",
+      "body": [
+        "Tumači guste nominalne fraze, obaveze i ograničenja u formalnim dokumentima."
+      ]
+    },
+    {
+      "type": "explanation",
+      "title": "Pravilo i značenje",
+      "body": [
+        "Razlikuj shall kao ugovornu obavezu, may kao dozvolu i subject to kao ograničenje."
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "Obrazac",
+      "formula": "party + shall/may + legal action"
+    },
+    {
+      "type": "examples",
+      "title": "Primer u kontekstu",
+      "examples": [
+        {
+          "en": "Payment shall be made within thirty days of receipt.",
+          "sr": "Plaćanje će se izvršiti u roku od trideset dana od prijema."
+        }
+      ]
+    },
+    {
+      "type": "serbian-speaker-note",
+      "title": "Obrati pažnju",
+      "body": [
+        "Shall ovde kodifikuje ugovornu obavezu, a within postavlja krajnji rok."
+      ]
+    },
+    {
+      "type": "common-mistakes",
+      "title": "Česta greška",
+      "mistakes": [
+        {
+          "wrong": "Payment maybe made in thirty days.",
+          "correct": "Payment shall be made within thirty days of receipt.",
+          "explanation": "Shall ovde kodifikuje ugovornu obavezu, a within postavlja krajnji rok."
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "title": "Proveri razumevanje",
+      "questions": [
+        {
+          "id": "q1",
+          "prompt": "Izaberi pravilnu rečenicu.",
+          "options": [
+            "Payment maybe made in thirty days.",
+            "Payment shall be made within thirty days of receipt."
+          ],
+          "correctAnswer": "Payment shall be made within thirty days of receipt.",
+          "explanation": "Shall ovde kodifikuje ugovornu obavezu, a within postavlja krajnji rok."
+        },
+        {
+          "id": "q2",
+          "prompt": "Koji obrazac pripada ovoj temi?",
+          "options": [
+            "party + shall/may + legal action",
+            "Pogrešan obrazac: Payment maybe made in thirty days."
+          ],
+          "correctAnswer": "party + shall/may + legal action",
+          "explanation": "Za temu „Pravni i poslovni registar” koristi se obrazac: party + shall/may + legal action"
+        },
+        {
+          "id": "q3",
+          "prompt": "Koje objašnjenje pravila je tačno?",
+          "options": [
+            "Razlikuj shall kao ugovornu obavezu, may kao dozvolu i subject to kao ograničenje.",
+            "Ova konstrukcija se ne koristi u savremenom engleskom jeziku."
+          ],
+          "correctAnswer": "Razlikuj shall kao ugovornu obavezu, may kao dozvolu i subject to kao ograničenje.",
+          "explanation": "Razlikuj shall kao ugovornu obavezu, may kao dozvolu i subject to kao ograničenje."
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "title": "Zapamti",
+      "items": [
+        "Razlikuj shall kao ugovornu obavezu, may kao dozvolu i subject to kao ograničenje.",
+        "party + shall/may + legal action"
+      ]
+    }
+  ],
+  "previousLesson": "c2-13",
+  "nextLesson": "c2-15",
+  "relatedWords": [],
+  "seo": {
+    "title": "Pravni i poslovni registar — engleski C2",
+    "description": "Tumači guste nominalne fraze, obaveze i ograničenja u formalnim dokumentima. Jasno objašnjenje na srpskom sa prirodnim primerom, čestom greškom i kratkom proverom zn"
+  },
+  "status": "published",
+  "review": {
+    "contentReviewed": true,
+    "reviewedBy": "Automatska sadržajna provera portala",
+    "reviewedAt": "2026-08-24"
+  }
+}

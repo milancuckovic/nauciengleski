@@ -1,0 +1,367 @@
+[
+  {
+    "word": "zeal",
+    "slug": "zeal",
+    "level": "b1",
+    "partOfSpeech": "imenica",
+    "translations": ["marljivost"],
+    "examples": [
+      {
+        "en": "readiness to continue discussions",
+        "attribution": "Open English WordNet 2025, CC BY 4.0"
+      }
+    ],
+    "relatedWords": [
+      "readiness",
+      "eagerness",
+      "forwardness",
+      "ardor",
+      "ardour"
+    ],
+    "collocations": [],
+    "definitionEn": "prompt willingness",
+    "qualityStatus": "translation-source-only",
+    "usageNote": "Srpski prevod potiče iz javnodomenskog istorijskog izvora i zahteva dodatnu savremenu uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    },
+    "lexicalSource": {
+      "name": "Open English WordNet 2025",
+      "url": "https://en-word.net/",
+      "license": "CC BY 4.0"
+    }
+  },
+  {
+    "word": "zealous",
+    "slug": "zealous",
+    "level": "b1",
+    "partOfSpeech": "pridev",
+    "translations": ["marljiv"],
+    "examples": [
+      {
+        "en": "an avid sports fan",
+        "attribution": "Open English WordNet 2025, CC BY 4.0"
+      }
+    ],
+    "relatedWords": ["avid"],
+    "collocations": [],
+    "definitionEn": "marked by active interest and enthusiasm",
+    "qualityStatus": "translation-source-only",
+    "usageNote": "Srpski prevod potiče iz javnodomenskog istorijskog izvora i zahteva dodatnu savremenu uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    },
+    "lexicalSource": {
+      "name": "Open English WordNet 2025",
+      "url": "https://en-word.net/",
+      "license": "CC BY 4.0"
+    }
+  },
+  {
+    "word": "zenith",
+    "slug": "zenith",
+    "level": "b1",
+    "partOfSpeech": "imenica",
+    "translations": ["zenit"],
+    "examples": [],
+    "relatedWords": [],
+    "collocations": [],
+    "definitionEn": "the point above the observer that is directly opposite the nadir on the imaginary sphere against which celestial bodies appear to be projected",
+    "qualityStatus": "translation-source-only",
+    "usageNote": "Srpski prevod potiče iz javnodomenskog istorijskog izvora i zahteva dodatnu savremenu uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    },
+    "lexicalSource": {
+      "name": "Open English WordNet 2025",
+      "url": "https://en-word.net/",
+      "license": "CC BY 4.0"
+    }
+  },
+  {
+    "word": "zephyr",
+    "slug": "zephyr",
+    "level": "b1",
+    "partOfSpeech": "imenica",
+    "translations": ["zapadni vetar"],
+    "examples": [
+      {
+        "en": "the breeze was cooled by the lake",
+        "attribution": "Open English WordNet 2025, CC BY 4.0"
+      }
+    ],
+    "relatedWords": ["breeze", "gentle wind", "air"],
+    "collocations": [],
+    "definitionEn": "a slight wind (usually refreshing)",
+    "qualityStatus": "translation-source-only",
+    "usageNote": "Srpski prevod potiče iz javnodomenskog istorijskog izvora i zahteva dodatnu savremenu uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    },
+    "lexicalSource": {
+      "name": "Open English WordNet 2025",
+      "url": "https://en-word.net/",
+      "license": "CC BY 4.0"
+    }
+  },
+  {
+    "word": "zero",
+    "slug": "zero",
+    "level": "a1",
+    "partOfSpeech": "imenica",
+    "translations": ["nula"],
+    "examples": [
+      {
+        "en": "The temperature is below zero today, too.",
+        "sr": "I danas je temepratura ispod nule.",
+        "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #4212685 (CK) & #4246576 (Lebad)"
+      }
+    ],
+    "relatedWords": ["0", "zero point", "nothing", "nil", "nix"],
+    "collocations": ["below zero", "zero today"],
+    "definitionEn": "indicating the absence of any or all units under consideration",
+    "qualityStatus": "source-backed-example",
+    "usageNote": "Srpski prevod potiče iz javnodomenskog istorijskog izvora i zahteva dodatnu savremenu uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    },
+    "lexicalSource": {
+      "name": "Open English WordNet 2025",
+      "url": "https://en-word.net/",
+      "license": "CC BY 4.0"
+    }
+  },
+  {
+    "word": "zero's",
+    "slug": "zero-possessive",
+    "level": "b1",
+    "partOfSpeech": "prisvojni oblik imenice",
+    "translations": ["nula"],
+    "examples": [],
+    "relatedWords": ["zero"],
+    "collocations": [],
+    "definitionEn": "An inflected form of “zero”.",
+    "formOf": "zero",
+    "qualityStatus": "derived-form",
+    "usageNote": "Automatski prepoznat gramatički oblik. Srpsko značenje je nasleđeno od osnovnog oblika; oblik zahteva uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    }
+  },
+  {
+    "word": "zeros",
+    "slug": "zeros",
+    "level": "b1",
+    "partOfSpeech": "množina imenice",
+    "translations": ["nula"],
+    "examples": [],
+    "relatedWords": ["zero"],
+    "collocations": [],
+    "definitionEn": "An inflected form of “zero”.",
+    "formOf": "zero",
+    "qualityStatus": "derived-form",
+    "usageNote": "Automatski prepoznat gramatički oblik. Srpsko značenje je nasleđeno od osnovnog oblika; oblik zahteva uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    }
+  },
+  {
+    "word": "zier",
+    "slug": "zier",
+    "level": "a2",
+    "partOfSpeech": "imenica",
+    "translations": ["staklar"],
+    "examples": [],
+    "relatedWords": [],
+    "collocations": [],
+    "qualityStatus": "translation-source-only",
+    "usageNote": "Srpski prevod potiče iz javnodomenskog istorijskog izvora i zahteva dodatnu savremenu uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    }
+  },
+  {
+    "word": "zier's",
+    "slug": "zier-possessive",
+    "level": "b2",
+    "partOfSpeech": "prisvojni oblik imenice",
+    "translations": ["staklar"],
+    "examples": [],
+    "relatedWords": ["zier"],
+    "collocations": [],
+    "definitionEn": "An inflected form of “zier”.",
+    "formOf": "zier",
+    "qualityStatus": "derived-form",
+    "usageNote": "Automatski prepoznat gramatički oblik. Srpsko značenje je nasleđeno od osnovnog oblika; oblik zahteva uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    }
+  },
+  {
+    "word": "ziers",
+    "slug": "ziers",
+    "level": "b2",
+    "partOfSpeech": "množina imenice",
+    "translations": ["staklar"],
+    "examples": [],
+    "relatedWords": ["zier"],
+    "collocations": [],
+    "definitionEn": "An inflected form of “zier”.",
+    "formOf": "zier",
+    "qualityStatus": "derived-form",
+    "usageNote": "Automatski prepoznat gramatički oblik. Srpsko značenje je nasleđeno od osnovnog oblika; oblik zahteva uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    }
+  },
+  {
+    "word": "zigzag",
+    "slug": "zigzag",
+    "level": "b1",
+    "partOfSpeech": "imenica",
+    "translations": ["cikcak"],
+    "examples": [
+      {
+        "en": "birds flew zigzag across the blue sky",
+        "attribution": "Open English WordNet 2025, CC BY 4.0"
+      }
+    ],
+    "relatedWords": ["zig-zag", "zig", "zag", "crank"],
+    "collocations": ["flew zigzag", "zigzag across"],
+    "definitionEn": "having short sharp turns or angles",
+    "qualityStatus": "translation-source-only",
+    "usageNote": "Srpski prevod potiče iz javnodomenskog istorijskog izvora i zahteva dodatnu savremenu uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    },
+    "lexicalSource": {
+      "name": "Open English WordNet 2025",
+      "url": "https://en-word.net/",
+      "license": "CC BY 4.0"
+    }
+  },
+  {
+    "word": "zinc",
+    "slug": "zinc",
+    "level": "b1",
+    "partOfSpeech": "imenica",
+    "translations": ["cink"],
+    "examples": [],
+    "relatedWords": ["zn", "atomic number 30"],
+    "collocations": [],
+    "definitionEn": "a bluish-white lustrous metallic element; brittle at ordinary temperatures but malleable when heated; used in a wide variety of alloys and in galvanizing iron; it occurs naturally as zinc sulphide in zinc blende",
+    "qualityStatus": "translation-source-only",
+    "usageNote": "Srpski prevod potiče iz javnodomenskog istorijskog izvora i zahteva dodatnu savremenu uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    },
+    "lexicalSource": {
+      "name": "Open English WordNet 2025",
+      "url": "https://en-word.net/",
+      "license": "CC BY 4.0"
+    }
+  },
+  {
+    "word": "zone",
+    "slug": "zone",
+    "level": "b1",
+    "partOfSpeech": "imenica",
+    "translations": ["zona"],
+    "examples": [
+      {
+        "en": "partition a room off",
+        "attribution": "Open English WordNet 2025, CC BY 4.0"
+      }
+    ],
+    "relatedWords": ["zona", "geographical zone", "partition", "district"],
+    "collocations": [],
+    "definitionEn": "(anatomy) any encircling or beltlike structure",
+    "qualityStatus": "translation-source-only",
+    "usageNote": "Srpski prevod potiče iz javnodomenskog istorijskog izvora i zahteva dodatnu savremenu uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    },
+    "lexicalSource": {
+      "name": "Open English WordNet 2025",
+      "url": "https://en-word.net/",
+      "license": "CC BY 4.0"
+    }
+  },
+  {
+    "word": "zoological garden",
+    "slug": "zoological-garden",
+    "level": "b1",
+    "partOfSpeech": "imenica",
+    "translations": ["zooloska"],
+    "examples": [],
+    "relatedWords": ["menagerie", "zoo"],
+    "collocations": [],
+    "definitionEn": "the facility where wild animals are housed for exhibition",
+    "qualityStatus": "translation-source-only",
+    "usageNote": "Srpski prevod potiče iz javnodomenskog istorijskog izvora i zahteva dodatnu savremenu uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    },
+    "lexicalSource": {
+      "name": "Open English WordNet 2025",
+      "url": "https://en-word.net/",
+      "license": "CC BY 4.0"
+    }
+  },
+  {
+    "word": "zoology",
+    "slug": "zoology",
+    "level": "b1",
+    "partOfSpeech": "imenica",
+    "translations": ["zoologija"],
+    "examples": [
+      {
+        "en": "the fauna of China",
+        "attribution": "Open English WordNet 2025, CC BY 4.0"
+      }
+    ],
+    "relatedWords": ["zoological science", "fauna"],
+    "collocations": [],
+    "definitionEn": "the branch of biology that studies animals",
+    "qualityStatus": "translation-source-only",
+    "usageNote": "Srpski prevod potiče iz javnodomenskog istorijskog izvora i zahteva dodatnu savremenu uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    },
+    "lexicalSource": {
+      "name": "Open English WordNet 2025",
+      "url": "https://en-word.net/",
+      "license": "CC BY 4.0"
+    }
+  }
+]

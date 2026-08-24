@@ -1,0 +1,125 @@
+{
+  "id": "pre-a1-17",
+  "slug": "zivotinje",
+  "level": "pre-a1",
+  "order": 17,
+  "title": "Animals",
+  "titleSr": "Životinje",
+  "description": "Imenuj česte životinje i opiši ih jednostavnim pridevima.",
+  "prerequisites": [
+    "pre-a1-16"
+  ],
+  "tags": [
+    "Životinje",
+    "program"
+  ],
+  "grammarTopics": [
+    "zivotinje"
+  ],
+  "sections": [
+    {
+      "type": "introduction",
+      "title": "Šta ćeš naučiti",
+      "body": [
+        "Imenuj česte životinje i opiši ih jednostavnim pridevima."
+      ]
+    },
+    {
+      "type": "explanation",
+      "title": "Pravilo i značenje",
+      "body": [
+        "Pridev stoji ispred imenice i ne menja oblik u množini."
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "Obrazac",
+      "formula": "adjective + animal noun"
+    },
+    {
+      "type": "examples",
+      "title": "Primer u kontekstu",
+      "examples": [
+        {
+          "en": "Elephants are large animals.",
+          "sr": "Slonovi su velike životinje."
+        }
+      ]
+    },
+    {
+      "type": "serbian-speaker-note",
+      "title": "Obrati pažnju",
+      "body": [
+        "Engleski pridev ne dobija nastavak za množinu."
+      ]
+    },
+    {
+      "type": "common-mistakes",
+      "title": "Česta greška",
+      "mistakes": [
+        {
+          "wrong": "Elephants are larges animals.",
+          "correct": "Elephants are large animals.",
+          "explanation": "Engleski pridev ne dobija nastavak za množinu."
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "title": "Proveri razumevanje",
+      "questions": [
+        {
+          "id": "q1",
+          "prompt": "Izaberi pravilnu rečenicu.",
+          "options": [
+            "Elephants are larges animals.",
+            "Elephants are large animals."
+          ],
+          "correctAnswer": "Elephants are large animals.",
+          "explanation": "Engleski pridev ne dobija nastavak za množinu."
+        },
+        {
+          "id": "q2",
+          "prompt": "Koji obrazac pripada ovoj temi?",
+          "options": [
+            "adjective + animal noun",
+            "Pogrešan obrazac: Elephants are larges animals."
+          ],
+          "correctAnswer": "adjective + animal noun",
+          "explanation": "Za temu „Životinje” koristi se obrazac: adjective + animal noun"
+        },
+        {
+          "id": "q3",
+          "prompt": "Koje objašnjenje pravila je tačno?",
+          "options": [
+            "Pridev stoji ispred imenice i ne menja oblik u množini.",
+            "Ova konstrukcija se ne koristi u savremenom engleskom jeziku."
+          ],
+          "correctAnswer": "Pridev stoji ispred imenice i ne menja oblik u množini.",
+          "explanation": "Pridev stoji ispred imenice i ne menja oblik u množini."
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "title": "Zapamti",
+      "items": [
+        "Pridev stoji ispred imenice i ne menja oblik u množini.",
+        "adjective + animal noun"
+      ]
+    }
+  ],
+  "previousLesson": "pre-a1-16",
+  "nextLesson": "pre-a1-18",
+  "relatedWords": [],
+  "seo": {
+    "title": "Životinje — engleski PRE-A1",
+    "description": "Imenuj česte životinje i opiši ih jednostavnim pridevima. Jasno objašnjenje na srpskom sa prirodnim primerom, čestom greškom i kratkom proverom znanja."
+  },
+  "status": "published",
+  "review": {
+    "contentReviewed": true,
+    "reviewedBy": "Automatska sadržajna provera portala",
+    "reviewedAt": "2026-08-24"
+  }
+}

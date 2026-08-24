@@ -1,0 +1,125 @@
+{
+  "id": "a1-08",
+  "slug": "mnozina-imenica",
+  "level": "a1",
+  "order": 29,
+  "title": "Plural nouns",
+  "titleSr": "Množina imenica",
+  "description": "Gradi pravilnu množinu i prepoznaj najčešće nepravilne oblike.",
+  "prerequisites": [
+    "a1-07"
+  ],
+  "tags": [
+    "Množina imenica",
+    "program"
+  ],
+  "grammarTopics": [
+    "mnozina-imenica"
+  ],
+  "sections": [
+    {
+      "type": "introduction",
+      "title": "Šta ćeš naučiti",
+      "body": [
+        "Gradi pravilnu množinu i prepoznaj najčešće nepravilne oblike."
+      ]
+    },
+    {
+      "type": "explanation",
+      "title": "Pravilo i značenje",
+      "body": [
+        "Većina imenica dobija -s; posle s, sh, ch i x često dodajemo -es. Oblici children, people, men i women su nepravilni."
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "Obrazac",
+      "formula": "book—books | box—boxes | child—children"
+    },
+    {
+      "type": "examples",
+      "title": "Primer u kontekstu",
+      "examples": [
+        {
+          "en": "Two children are waiting outside.",
+          "sr": "Dvoje dece čeka napolju."
+        }
+      ]
+    },
+    {
+      "type": "serbian-speaker-note",
+      "title": "Obrati pažnju",
+      "body": [
+        "Množina imenice child je nepravilna: children, ne childs."
+      ]
+    },
+    {
+      "type": "common-mistakes",
+      "title": "Česta greška",
+      "mistakes": [
+        {
+          "wrong": "Two childs are waiting.",
+          "correct": "Two children are waiting.",
+          "explanation": "Množina imenice child je nepravilna: children, ne childs."
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "title": "Proveri razumevanje",
+      "questions": [
+        {
+          "id": "q1",
+          "prompt": "Izaberi pravilnu rečenicu.",
+          "options": [
+            "Two childs are waiting.",
+            "Two children are waiting."
+          ],
+          "correctAnswer": "Two children are waiting.",
+          "explanation": "Množina imenice child je nepravilna: children, ne childs."
+        },
+        {
+          "id": "q2",
+          "prompt": "Koji obrazac pripada ovoj temi?",
+          "options": [
+            "book—books | box—boxes | child—children",
+            "Pogrešan obrazac: Two childs are waiting."
+          ],
+          "correctAnswer": "book—books | box—boxes | child—children",
+          "explanation": "Za temu „Množina imenica” koristi se obrazac: book—books | box—boxes | child—children"
+        },
+        {
+          "id": "q3",
+          "prompt": "Koje objašnjenje pravila je tačno?",
+          "options": [
+            "Većina imenica dobija -s; posle s, sh, ch i x često dodajemo -es. Oblici children, people, men i women su nepravilni.",
+            "Ova konstrukcija se ne koristi u savremenom engleskom jeziku."
+          ],
+          "correctAnswer": "Većina imenica dobija -s; posle s, sh, ch i x često dodajemo -es. Oblici children, people, men i women su nepravilni.",
+          "explanation": "Većina imenica dobija -s; posle s, sh, ch i x često dodajemo -es. Oblici children, people, men i women su nepravilni."
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "title": "Zapamti",
+      "items": [
+        "Većina imenica dobija -s; posle s, sh, ch i x često dodajemo -es. Oblici children, people, men i women su nepravilni.",
+        "book—books | box—boxes | child—children"
+      ]
+    }
+  ],
+  "previousLesson": "a1-07",
+  "nextLesson": "a1-09",
+  "relatedWords": [],
+  "seo": {
+    "title": "Množina imenica — engleski A1",
+    "description": "Gradi pravilnu množinu i prepoznaj najčešće nepravilne oblike. Jasno objašnjenje na srpskom sa prirodnim primerom, čestom greškom i kratkom proverom znanja."
+  },
+  "status": "published",
+  "review": {
+    "contentReviewed": true,
+    "reviewedBy": "Automatska sadržajna provera portala",
+    "reviewedAt": "2026-08-24"
+  }
+}

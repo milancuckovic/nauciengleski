@@ -1,0 +1,125 @@
+{
+  "id": "c2-01",
+  "slug": "register-shifting",
+  "level": "c2",
+  "order": 123,
+  "title": "Shifting register naturally",
+  "titleSr": "Prirodna promena registra",
+  "description": "Prilagodi istu poruku razgovoru, poslovnoj komunikaciji, javnom nastupu ili akademskom tekstu.",
+  "prerequisites": [
+    "c1-20"
+  ],
+  "tags": [
+    "Prirodna promena registra",
+    "program"
+  ],
+  "grammarTopics": [
+    "register-shifting"
+  ],
+  "sections": [
+    {
+      "type": "introduction",
+      "title": "Šta ćeš naučiti",
+      "body": [
+        "Prilagodi istu poruku razgovoru, poslovnoj komunikaciji, javnom nastupu ili akademskom tekstu."
+      ]
+    },
+    {
+      "type": "explanation",
+      "title": "Pravilo i značenje",
+      "body": [
+        "Registar oblikuju izbor glagola, kontrakcije, direktnost, idiomi i dužina rečenice. Promena registra menja ton, ne osnovnu činjenicu."
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "Obrazac",
+      "formula": "casual: put off | neutral: delay | formal: defer"
+    },
+    {
+      "type": "examples",
+      "title": "Primer u kontekstu",
+      "examples": [
+        {
+          "en": "The committee elected to defer the decision pending further evidence.",
+          "sr": "Komisija je odlučila da odloži odluku dok ne dobije dodatne dokaze."
+        }
+      ]
+    },
+    {
+      "type": "serbian-speaker-note",
+      "title": "Obrati pažnju",
+      "body": [
+        "Prva rečenica je razumljiva, ali frazalni glagol i neodređeno thing ne odgovaraju formalnom zapisniku."
+      ]
+    },
+    {
+      "type": "common-mistakes",
+      "title": "Česta greška",
+      "mistakes": [
+        {
+          "wrong": "The committee decided to put the thing off till we know more.",
+          "correct": "The committee elected to defer the decision pending further evidence.",
+          "explanation": "Prva rečenica je razumljiva, ali frazalni glagol i neodređeno thing ne odgovaraju formalnom zapisniku."
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "title": "Proveri razumevanje",
+      "questions": [
+        {
+          "id": "q1",
+          "prompt": "Izaberi pravilnu rečenicu.",
+          "options": [
+            "The committee decided to put the thing off till we know more.",
+            "The committee elected to defer the decision pending further evidence."
+          ],
+          "correctAnswer": "The committee elected to defer the decision pending further evidence.",
+          "explanation": "Prva rečenica je razumljiva, ali frazalni glagol i neodređeno thing ne odgovaraju formalnom zapisniku."
+        },
+        {
+          "id": "q2",
+          "prompt": "Koji obrazac pripada ovoj temi?",
+          "options": [
+            "casual: put off | neutral: delay | formal: defer",
+            "Pogrešan obrazac: The committee decided to put the thing off till we know more."
+          ],
+          "correctAnswer": "casual: put off | neutral: delay | formal: defer",
+          "explanation": "Za temu „Prirodna promena registra” koristi se obrazac: casual: put off | neutral: delay | formal: defer"
+        },
+        {
+          "id": "q3",
+          "prompt": "Koje objašnjenje pravila je tačno?",
+          "options": [
+            "Registar oblikuju izbor glagola, kontrakcije, direktnost, idiomi i dužina rečenice. Promena registra menja ton, ne osnovnu činjenicu.",
+            "Ova konstrukcija se ne koristi u savremenom engleskom jeziku."
+          ],
+          "correctAnswer": "Registar oblikuju izbor glagola, kontrakcije, direktnost, idiomi i dužina rečenice. Promena registra menja ton, ne osnovnu činjenicu.",
+          "explanation": "Registar oblikuju izbor glagola, kontrakcije, direktnost, idiomi i dužina rečenice. Promena registra menja ton, ne osnovnu činjenicu."
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "title": "Zapamti",
+      "items": [
+        "Registar oblikuju izbor glagola, kontrakcije, direktnost, idiomi i dužina rečenice. Promena registra menja ton, ne osnovnu činjenicu.",
+        "casual: put off | neutral: delay | formal: defer"
+      ]
+    }
+  ],
+  "previousLesson": "c1-20",
+  "nextLesson": "c2-02",
+  "relatedWords": [],
+  "seo": {
+    "title": "Prirodna promena registra — engleski C2",
+    "description": "Prilagodi istu poruku razgovoru, poslovnoj komunikaciji, javnom nastupu ili akademskom tekstu. Jasno objašnjenje na srpskom sa prirodnim primerom, čestom greškom i k"
+  },
+  "status": "published",
+  "review": {
+    "contentReviewed": true,
+    "reviewedBy": "Automatska sadržajna provera portala",
+    "reviewedAt": "2026-08-24"
+  }
+}

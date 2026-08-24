@@ -1,0 +1,125 @@
+{
+  "id": "b1-04",
+  "slug": "second-conditional",
+  "level": "b1",
+  "order": 66,
+  "title": "Second Conditional",
+  "titleSr": "Drugi kondicional",
+  "description": "Govori o malo verovatnim ili zamišljenim sadašnjim i budućim situacijama.",
+  "prerequisites": [
+    "b1-03"
+  ],
+  "tags": [
+    "Drugi kondicional",
+    "program"
+  ],
+  "grammarTopics": [
+    "second-conditional"
+  ],
+  "sections": [
+    {
+      "type": "introduction",
+      "title": "Šta ćeš naučiti",
+      "body": [
+        "Govori o malo verovatnim ili zamišljenim sadašnjim i budućim situacijama."
+      ]
+    },
+    {
+      "type": "explanation",
+      "title": "Pravilo i značenje",
+      "body": [
+        "U if delu koristi Past Simple, a u glavnoj rečenici would + osnovni glagol. Were je formalan i čest uz sve subjekte u If I were you."
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "Obrazac",
+      "formula": "If + Past Simple, would + V"
+    },
+    {
+      "type": "examples",
+      "title": "Primer u kontekstu",
+      "examples": [
+        {
+          "en": "If I had more time, I'd learn Italian too.",
+          "sr": "Da imam više vremena, učio/la bih i italijanski."
+        }
+      ]
+    },
+    {
+      "type": "serbian-speaker-note",
+      "title": "Obrati pažnju",
+      "body": [
+        "Would ide u glavnu rečenicu, dok if deo koristi Past Simple za hipotetično značenje."
+      ]
+    },
+    {
+      "type": "common-mistakes",
+      "title": "Česta greška",
+      "mistakes": [
+        {
+          "wrong": "If I would have more time, I learned Italian.",
+          "correct": "If I had more time, I'd learn Italian.",
+          "explanation": "Would ide u glavnu rečenicu, dok if deo koristi Past Simple za hipotetično značenje."
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "title": "Proveri razumevanje",
+      "questions": [
+        {
+          "id": "q1",
+          "prompt": "Izaberi pravilnu rečenicu.",
+          "options": [
+            "If I would have more time, I learned Italian.",
+            "If I had more time, I'd learn Italian."
+          ],
+          "correctAnswer": "If I had more time, I'd learn Italian.",
+          "explanation": "Would ide u glavnu rečenicu, dok if deo koristi Past Simple za hipotetično značenje."
+        },
+        {
+          "id": "q2",
+          "prompt": "Koji obrazac pripada ovoj temi?",
+          "options": [
+            "If + Past Simple, would + V",
+            "Pogrešan obrazac: If I would have more time, I learned Italian."
+          ],
+          "correctAnswer": "If + Past Simple, would + V",
+          "explanation": "Za temu „Drugi kondicional” koristi se obrazac: If + Past Simple, would + V"
+        },
+        {
+          "id": "q3",
+          "prompt": "Koje objašnjenje pravila je tačno?",
+          "options": [
+            "U if delu koristi Past Simple, a u glavnoj rečenici would + osnovni glagol. Were je formalan i čest uz sve subjekte u If I were you.",
+            "Ova konstrukcija se ne koristi u savremenom engleskom jeziku."
+          ],
+          "correctAnswer": "U if delu koristi Past Simple, a u glavnoj rečenici would + osnovni glagol. Were je formalan i čest uz sve subjekte u If I were you.",
+          "explanation": "U if delu koristi Past Simple, a u glavnoj rečenici would + osnovni glagol. Were je formalan i čest uz sve subjekte u If I were you."
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "title": "Zapamti",
+      "items": [
+        "U if delu koristi Past Simple, a u glavnoj rečenici would + osnovni glagol. Were je formalan i čest uz sve subjekte u If I were you.",
+        "If + Past Simple, would + V"
+      ]
+    }
+  ],
+  "previousLesson": "b1-03",
+  "nextLesson": "b1-05",
+  "relatedWords": [],
+  "seo": {
+    "title": "Drugi kondicional — engleski B1",
+    "description": "Govori o malo verovatnim ili zamišljenim sadašnjim i budućim situacijama. Jasno objašnjenje na srpskom sa prirodnim primerom, čestom greškom i kratkom proverom znanj"
+  },
+  "status": "published",
+  "review": {
+    "contentReviewed": true,
+    "reviewedBy": "Automatska sadržajna provera portala",
+    "reviewedAt": "2026-08-24"
+  }
+}

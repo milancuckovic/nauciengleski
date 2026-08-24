@@ -1,0 +1,125 @@
+{
+  "id": "a2-07",
+  "slug": "present-continuous-za-dogovor",
+  "level": "a2",
+  "order": 49,
+  "title": "Present Continuous for arrangements",
+  "titleSr": "Present Continuous za dogovor",
+  "description": "Govori o konkretnim budućim dogovorima sa poznatim vremenom ili mestom.",
+  "prerequisites": [
+    "a2-06"
+  ],
+  "tags": [
+    "Present Continuous za dogovor",
+    "program"
+  ],
+  "grammarTopics": [
+    "present-continuous-za-dogovor"
+  ],
+  "sections": [
+    {
+      "type": "introduction",
+      "title": "Šta ćeš naučiti",
+      "body": [
+        "Govori o konkretnim budućim dogovorima sa poznatim vremenom ili mestom."
+      ]
+    },
+    {
+      "type": "explanation",
+      "title": "Pravilo i značenje",
+      "body": [
+        "Present Continuous može označiti budući dogovor kada je plan već organizovan, često uz izraz tomorrow, tonight ili on Friday."
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "Obrazac",
+      "formula": "S + am/is/are + V-ing + buduće vreme"
+    },
+    {
+      "type": "examples",
+      "title": "Primer u kontekstu",
+      "examples": [
+        {
+          "en": "I'm meeting the dentist on Friday.",
+          "sr": "U petak imam zakazano kod zubara."
+        }
+      ]
+    },
+    {
+      "type": "serbian-speaker-note",
+      "title": "Obrati pažnju",
+      "body": [
+        "Za konkretno zakazan budući dogovor prirodno koristimo Present Continuous."
+      ]
+    },
+    {
+      "type": "common-mistakes",
+      "title": "Česta greška",
+      "mistakes": [
+        {
+          "wrong": "I meet the dentist on Friday.",
+          "correct": "I'm meeting the dentist on Friday.",
+          "explanation": "Za konkretno zakazan budući dogovor prirodno koristimo Present Continuous."
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "title": "Proveri razumevanje",
+      "questions": [
+        {
+          "id": "q1",
+          "prompt": "Izaberi pravilnu rečenicu.",
+          "options": [
+            "I meet the dentist on Friday.",
+            "I'm meeting the dentist on Friday."
+          ],
+          "correctAnswer": "I'm meeting the dentist on Friday.",
+          "explanation": "Za konkretno zakazan budući dogovor prirodno koristimo Present Continuous."
+        },
+        {
+          "id": "q2",
+          "prompt": "Koji obrazac pripada ovoj temi?",
+          "options": [
+            "S + am/is/are + V-ing + buduće vreme",
+            "Pogrešan obrazac: I meet the dentist on Friday."
+          ],
+          "correctAnswer": "S + am/is/are + V-ing + buduće vreme",
+          "explanation": "Za temu „Present Continuous za dogovor” koristi se obrazac: S + am/is/are + V-ing + buduće vreme"
+        },
+        {
+          "id": "q3",
+          "prompt": "Koje objašnjenje pravila je tačno?",
+          "options": [
+            "Present Continuous može označiti budući dogovor kada je plan već organizovan, često uz izraz tomorrow, tonight ili on Friday.",
+            "Ova konstrukcija se ne koristi u savremenom engleskom jeziku."
+          ],
+          "correctAnswer": "Present Continuous može označiti budući dogovor kada je plan već organizovan, često uz izraz tomorrow, tonight ili on Friday.",
+          "explanation": "Present Continuous može označiti budući dogovor kada je plan već organizovan, često uz izraz tomorrow, tonight ili on Friday."
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "title": "Zapamti",
+      "items": [
+        "Present Continuous može označiti budući dogovor kada je plan već organizovan, često uz izraz tomorrow, tonight ili on Friday.",
+        "S + am/is/are + V-ing + buduće vreme"
+      ]
+    }
+  ],
+  "previousLesson": "a2-06",
+  "nextLesson": "a2-08",
+  "relatedWords": [],
+  "seo": {
+    "title": "Present Continuous za dogovor — engleski A2",
+    "description": "Govori o konkretnim budućim dogovorima sa poznatim vremenom ili mestom. Jasno objašnjenje na srpskom sa prirodnim primerom, čestom greškom i kratkom proverom znanja."
+  },
+  "status": "published",
+  "review": {
+    "contentReviewed": true,
+    "reviewedBy": "Automatska sadržajna provera portala",
+    "reviewedAt": "2026-08-24"
+  }
+}

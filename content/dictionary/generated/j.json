@@ -1,0 +1,4496 @@
+[
+  {
+    "word": "j curl",
+    "slug": "j-curl",
+    "level": "a2",
+    "partOfSpeech": "imenica",
+    "translations": ["vitica"],
+    "examples": [],
+    "relatedWords": [],
+    "collocations": [],
+    "qualityStatus": "translation-source-only",
+    "usageNote": "Srpski prevod potiče iz javnodomenskog istorijskog izvora i zahteva dodatnu savremenu uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    }
+  },
+  {
+    "word": "jackal",
+    "slug": "jackal",
+    "level": "a2",
+    "partOfSpeech": "imenica",
+    "translations": ["cagalj"],
+    "examples": [],
+    "relatedWords": [
+      "canis aureus",
+      "golden jackal",
+      "canis anthus",
+      "african golden wolf",
+      "egyptian jackal"
+    ],
+    "collocations": [],
+    "definitionEn": "Old World nocturnal canine mammal closely related to the dog; smaller than a wolf; sometimes hunts in a pack but usually singly or as a member of a pair",
+    "qualityStatus": "translation-source-only",
+    "usageNote": "Srpski prevod potiče iz javnodomenskog istorijskog izvora i zahteva dodatnu savremenu uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    },
+    "lexicalSource": {
+      "name": "Open English WordNet 2025",
+      "url": "https://en-word.net/",
+      "license": "CC BY 4.0"
+    }
+  },
+  {
+    "word": "jackal's",
+    "slug": "jackal-possessive",
+    "level": "c1",
+    "partOfSpeech": "prisvojni oblik imenice",
+    "translations": ["cagalj"],
+    "examples": [],
+    "relatedWords": ["jackal"],
+    "collocations": [],
+    "definitionEn": "An inflected form of “jackal”.",
+    "formOf": "jackal",
+    "qualityStatus": "derived-form",
+    "usageNote": "Automatski prepoznat gramatički oblik. Srpsko značenje je nasleđeno od osnovnog oblika; oblik zahteva uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    }
+  },
+  {
+    "word": "jackals",
+    "slug": "jackals",
+    "level": "c1",
+    "partOfSpeech": "množina imenice",
+    "translations": ["cagalj"],
+    "examples": [],
+    "relatedWords": ["jackal"],
+    "collocations": [],
+    "definitionEn": "An inflected form of “jackal”.",
+    "formOf": "jackal",
+    "qualityStatus": "derived-form",
+    "usageNote": "Automatski prepoznat gramatički oblik. Srpsko značenje je nasleđeno od osnovnog oblika; oblik zahteva uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    }
+  },
+  {
+    "word": "jackdaw",
+    "slug": "jackdaw",
+    "level": "a2",
+    "partOfSpeech": "imenica",
+    "translations": ["savce"],
+    "examples": [],
+    "relatedWords": ["daw", "corvus monedula"],
+    "collocations": [],
+    "definitionEn": "common black-and-grey Eurasian bird noted for thievery",
+    "qualityStatus": "translation-source-only",
+    "usageNote": "Srpski prevod potiče iz javnodomenskog istorijskog izvora i zahteva dodatnu savremenu uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    },
+    "lexicalSource": {
+      "name": "Open English WordNet 2025",
+      "url": "https://en-word.net/",
+      "license": "CC BY 4.0"
+    }
+  },
+  {
+    "word": "jackdaw's",
+    "slug": "jackdaw-possessive",
+    "level": "c1",
+    "partOfSpeech": "prisvojni oblik imenice",
+    "translations": ["savce"],
+    "examples": [],
+    "relatedWords": ["jackdaw"],
+    "collocations": [],
+    "definitionEn": "An inflected form of “jackdaw”.",
+    "formOf": "jackdaw",
+    "qualityStatus": "derived-form",
+    "usageNote": "Automatski prepoznat gramatički oblik. Srpsko značenje je nasleđeno od osnovnog oblika; oblik zahteva uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    }
+  },
+  {
+    "word": "jackdaws",
+    "slug": "jackdaws",
+    "level": "c1",
+    "partOfSpeech": "množina imenice",
+    "translations": ["savce"],
+    "examples": [],
+    "relatedWords": ["jackdaw"],
+    "collocations": [],
+    "definitionEn": "An inflected form of “jackdaw”.",
+    "formOf": "jackdaw",
+    "qualityStatus": "derived-form",
+    "usageNote": "Automatski prepoznat gramatički oblik. Srpsko značenje je nasleđeno od osnovnog oblika; oblik zahteva uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    }
+  },
+  {
+    "word": "jacket",
+    "slug": "jacket",
+    "level": "a1",
+    "partOfSpeech": "imenica",
+    "translations": ["kaput"],
+    "examples": [
+      {
+        "en": "Tom wore a white jacket.",
+        "sr": "Tom je nosio belu jaknu.",
+        "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #5024683 (CK) & #5043484 (Lebad)"
+      }
+    ],
+    "relatedWords": ["crown", "crownwork", "jacket crown", "cap"],
+    "collocations": ["white jacket"],
+    "definitionEn": "(dentistry) dental appliance consisting of an artificial crown for a broken or decayed tooth",
+    "qualityStatus": "source-backed-example",
+    "usageNote": "Srpski prevod potiče iz javnodomenskog istorijskog izvora i zahteva dodatnu savremenu uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    },
+    "lexicalSource": {
+      "name": "Open English WordNet 2025",
+      "url": "https://en-word.net/",
+      "license": "CC BY 4.0"
+    }
+  },
+  {
+    "word": "jacket's",
+    "slug": "jacket-possessive",
+    "level": "b1",
+    "partOfSpeech": "prisvojni oblik imenice",
+    "translations": ["kaput"],
+    "examples": [],
+    "relatedWords": ["jacket"],
+    "collocations": [],
+    "definitionEn": "An inflected form of “jacket”.",
+    "formOf": "jacket",
+    "qualityStatus": "derived-form",
+    "usageNote": "Automatski prepoznat gramatički oblik. Srpsko značenje je nasleđeno od osnovnog oblika; oblik zahteva uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    }
+  },
+  {
+    "word": "jackets",
+    "slug": "jackets",
+    "level": "b1",
+    "partOfSpeech": "množina imenice",
+    "translations": ["kaput"],
+    "examples": [],
+    "relatedWords": ["jacket"],
+    "collocations": [],
+    "definitionEn": "An inflected form of “jacket”.",
+    "formOf": "jacket",
+    "qualityStatus": "derived-form",
+    "usageNote": "Automatski prepoznat gramatički oblik. Srpsko značenje je nasleđeno od osnovnog oblika; oblik zahteva uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    }
+  },
+  {
+    "word": "jagged",
+    "slug": "jagged",
+    "level": "a2",
+    "partOfSpeech": "pridev",
+    "translations": ["ztipc'ast"],
+    "examples": [
+      {
+        "en": "the jagged outline of the crags",
+        "attribution": "Open English WordNet 2025, CC BY 4.0"
+      }
+    ],
+    "relatedWords": ["jaggy", "scraggy", "erose", "notched", "toothed"],
+    "collocations": ["the jagged", "jagged outline"],
+    "definitionEn": "having a sharply uneven surface or outline",
+    "qualityStatus": "translation-source-only",
+    "usageNote": "Srpski prevod potiče iz javnodomenskog istorijskog izvora i zahteva dodatnu savremenu uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    },
+    "lexicalSource": {
+      "name": "Open English WordNet 2025",
+      "url": "https://en-word.net/",
+      "license": "CC BY 4.0"
+    }
+  },
+  {
+    "word": "jaggeder",
+    "slug": "jaggeder",
+    "level": "c1",
+    "partOfSpeech": "komparativ prideva",
+    "translations": ["ztipc'ast"],
+    "examples": [],
+    "relatedWords": ["jagged"],
+    "collocations": [],
+    "definitionEn": "An inflected form of “jagged”.",
+    "formOf": "jagged",
+    "qualityStatus": "derived-form",
+    "usageNote": "Automatski prepoznat gramatički oblik. Srpsko značenje je nasleđeno od osnovnog oblika; oblik zahteva uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    }
+  },
+  {
+    "word": "jaggedest",
+    "slug": "jaggedest",
+    "level": "c1",
+    "partOfSpeech": "superlativ prideva",
+    "translations": ["ztipc'ast"],
+    "examples": [],
+    "relatedWords": ["jagged"],
+    "collocations": [],
+    "definitionEn": "An inflected form of “jagged”.",
+    "formOf": "jagged",
+    "qualityStatus": "derived-form",
+    "usageNote": "Automatski prepoznat gramatički oblik. Srpsko značenje je nasleđeno od osnovnog oblika; oblik zahteva uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    }
+  },
+  {
+    "word": "jaguar",
+    "slug": "jaguar",
+    "level": "a2",
+    "partOfSpeech": "imenica",
+    "translations": ["jaguar"],
+    "examples": [],
+    "relatedWords": ["panther", "panthera onca", "felis onca"],
+    "collocations": [],
+    "definitionEn": "a large spotted feline of tropical America similar to the leopard; in some classifications considered a member of the genus Felis",
+    "qualityStatus": "translation-source-only",
+    "usageNote": "Srpski prevod potiče iz javnodomenskog istorijskog izvora i zahteva dodatnu savremenu uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    },
+    "lexicalSource": {
+      "name": "Open English WordNet 2025",
+      "url": "https://en-word.net/",
+      "license": "CC BY 4.0"
+    }
+  },
+  {
+    "word": "jaguar's",
+    "slug": "jaguar-possessive",
+    "level": "c1",
+    "partOfSpeech": "prisvojni oblik imenice",
+    "translations": ["jaguar"],
+    "examples": [],
+    "relatedWords": ["jaguar"],
+    "collocations": [],
+    "definitionEn": "An inflected form of “jaguar”.",
+    "formOf": "jaguar",
+    "qualityStatus": "derived-form",
+    "usageNote": "Automatski prepoznat gramatički oblik. Srpsko značenje je nasleđeno od osnovnog oblika; oblik zahteva uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    }
+  },
+  {
+    "word": "jaguars",
+    "slug": "jaguars",
+    "level": "c1",
+    "partOfSpeech": "množina imenice",
+    "translations": ["jaguar"],
+    "examples": [],
+    "relatedWords": ["jaguar"],
+    "collocations": [],
+    "definitionEn": "An inflected form of “jaguar”.",
+    "formOf": "jaguar",
+    "qualityStatus": "derived-form",
+    "usageNote": "Automatski prepoznat gramatički oblik. Srpsko značenje je nasleđeno od osnovnog oblika; oblik zahteva uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    }
+  },
+  {
+    "word": "jam",
+    "slug": "jam",
+    "level": "a1",
+    "partOfSpeech": "imenica",
+    "translations": ["slatko"],
+    "examples": [
+      {
+        "en": "We're in a traffic jam.",
+        "sr": "Zaglavljeni smo u špicu.",
+        "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #8796663 (shekitten) & #8849039 (Lebad)"
+      }
+    ],
+    "relatedWords": ["jamming", "electronic jamming", "crush", "press", "fix"],
+    "collocations": ["traffic jam"],
+    "definitionEn": "deliberate radiation or reflection of electromagnetic energy for the purpose of disrupting enemy use of electronic devices or systems",
+    "qualityStatus": "source-backed-example",
+    "usageNote": "Srpski prevod potiče iz javnodomenskog istorijskog izvora i zahteva dodatnu savremenu uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    },
+    "lexicalSource": {
+      "name": "Open English WordNet 2025",
+      "url": "https://en-word.net/",
+      "license": "CC BY 4.0"
+    }
+  },
+  {
+    "word": "jam's",
+    "slug": "jam-possessive",
+    "level": "b1",
+    "partOfSpeech": "prisvojni oblik imenice",
+    "translations": ["slatko"],
+    "examples": [],
+    "relatedWords": ["jam"],
+    "collocations": [],
+    "definitionEn": "An inflected form of “jam”.",
+    "formOf": "jam",
+    "qualityStatus": "derived-form",
+    "usageNote": "Automatski prepoznat gramatički oblik. Srpsko značenje je nasleđeno od osnovnog oblika; oblik zahteva uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    }
+  },
+  {
+    "word": "jams",
+    "slug": "jams",
+    "level": "b1",
+    "partOfSpeech": "množina imenice",
+    "translations": ["slatko"],
+    "examples": [],
+    "relatedWords": ["jam"],
+    "collocations": [],
+    "definitionEn": "An inflected form of “jam”.",
+    "formOf": "jam",
+    "qualityStatus": "derived-form",
+    "usageNote": "Automatski prepoznat gramatički oblik. Srpsko značenje je nasleđeno od osnovnog oblika; oblik zahteva uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    }
+  },
+  {
+    "word": "januaries",
+    "slug": "januaries",
+    "level": "b1",
+    "partOfSpeech": "množina imenice",
+    "translations": ["januar", "siječanj"],
+    "examples": [],
+    "relatedWords": ["january"],
+    "collocations": [],
+    "definitionEn": "An inflected form of “january”.",
+    "formOf": "january",
+    "qualityStatus": "derived-form",
+    "usageNote": "Automatski prepoznat gramatički oblik. Srpsko značenje je nasleđeno od osnovnog oblika; oblik zahteva uredničku proveru.",
+    "source": {
+      "name": "FreeDict English–Serbian",
+      "url": "https://github.com/freedict/fd-dictionaries",
+      "license": "GPL-2.0-or-later"
+    }
+  },
+  {
+    "word": "january",
+    "slug": "january",
+    "level": "a1",
+    "partOfSpeech": "imenica",
+    "translations": ["januar", "siječanj"],
+    "examples": [
+      {
+        "en": "The first month of the year is January.",
+        "sr": "Prvi mesec u godini je januar.",
+        "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #27389 (CK) & #13693966 (cafoc64474)"
+      }
+    ],
+    "relatedWords": ["jan"],
+    "collocations": ["is january"],
+    "definitionEn": "the first month of the year; begins 10 days after the winter solstice",
+    "qualityStatus": "source-backed-example",
+    "source": {
+      "name": "FreeDict English–Serbian",
+      "url": "https://github.com/freedict/fd-dictionaries",
+      "license": "GPL-2.0-or-later"
+    },
+    "lexicalSource": {
+      "name": "Open English WordNet 2025",
+      "url": "https://en-word.net/",
+      "license": "CC BY 4.0"
+    }
+  },
+  {
+    "word": "january's",
+    "slug": "january-possessive",
+    "level": "b1",
+    "partOfSpeech": "prisvojni oblik imenice",
+    "translations": ["januar", "siječanj"],
+    "examples": [],
+    "relatedWords": ["january"],
+    "collocations": [],
+    "definitionEn": "An inflected form of “january”.",
+    "formOf": "january",
+    "qualityStatus": "derived-form",
+    "usageNote": "Automatski prepoznat gramatički oblik. Srpsko značenje je nasleđeno od osnovnog oblika; oblik zahteva uredničku proveru.",
+    "source": {
+      "name": "FreeDict English–Serbian",
+      "url": "https://github.com/freedict/fd-dictionaries",
+      "license": "GPL-2.0-or-later"
+    }
+  },
+  {
+    "word": "jargon",
+    "slug": "jargon",
+    "level": "a2",
+    "partOfSpeech": "imenica",
+    "translations": ["pokvaren govor"],
+    "examples": [
+      {
+        "en": "they don't speak our lingo",
+        "attribution": "Open English WordNet 2025, CC BY 4.0"
+      }
+    ],
+    "relatedWords": ["slang", "cant", "lingo", "argot", "patois"],
+    "collocations": [],
+    "definitionEn": "specialized technical terminology characteristic of a particular subject",
+    "qualityStatus": "translation-source-only",
+    "usageNote": "Srpski prevod potiče iz javnodomenskog istorijskog izvora i zahteva dodatnu savremenu uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    },
+    "lexicalSource": {
+      "name": "Open English WordNet 2025",
+      "url": "https://en-word.net/",
+      "license": "CC BY 4.0"
+    }
+  },
+  {
+    "word": "jargon's",
+    "slug": "jargon-possessive",
+    "level": "c1",
+    "partOfSpeech": "prisvojni oblik imenice",
+    "translations": ["pokvaren govor"],
+    "examples": [],
+    "relatedWords": ["jargon"],
+    "collocations": [],
+    "definitionEn": "An inflected form of “jargon”.",
+    "formOf": "jargon",
+    "qualityStatus": "derived-form",
+    "usageNote": "Automatski prepoznat gramatički oblik. Srpsko značenje je nasleđeno od osnovnog oblika; oblik zahteva uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    }
+  },
+  {
+    "word": "jargons",
+    "slug": "jargons",
+    "level": "c1",
+    "partOfSpeech": "množina imenice",
+    "translations": ["pokvaren govor"],
+    "examples": [],
+    "relatedWords": ["jargon"],
+    "collocations": [],
+    "definitionEn": "An inflected form of “jargon”.",
+    "formOf": "jargon",
+    "qualityStatus": "derived-form",
+    "usageNote": "Automatski prepoznat gramatički oblik. Srpsko značenje je nasleđeno od osnovnog oblika; oblik zahteva uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    }
+  },
+  {
+    "word": "jasmine",
+    "slug": "jasmine",
+    "level": "a2",
+    "partOfSpeech": "imenica",
+    "translations": ["semin"],
+    "examples": [],
+    "relatedWords": [],
+    "collocations": [],
+    "definitionEn": "any of several shrubs and vines of the genus Jasminum chiefly native to Asia",
+    "qualityStatus": "translation-source-only",
+    "usageNote": "Srpski prevod potiče iz javnodomenskog istorijskog izvora i zahteva dodatnu savremenu uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    },
+    "lexicalSource": {
+      "name": "Open English WordNet 2025",
+      "url": "https://en-word.net/",
+      "license": "CC BY 4.0"
+    }
+  },
+  {
+    "word": "jasmine's",
+    "slug": "jasmine-possessive",
+    "level": "c1",
+    "partOfSpeech": "prisvojni oblik imenice",
+    "translations": ["semin"],
+    "examples": [],
+    "relatedWords": ["jasmine"],
+    "collocations": [],
+    "definitionEn": "An inflected form of “jasmine”.",
+    "formOf": "jasmine",
+    "qualityStatus": "derived-form",
+    "usageNote": "Automatski prepoznat gramatički oblik. Srpsko značenje je nasleđeno od osnovnog oblika; oblik zahteva uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    }
+  },
+  {
+    "word": "jasmines",
+    "slug": "jasmines",
+    "level": "c1",
+    "partOfSpeech": "množina imenice",
+    "translations": ["semin"],
+    "examples": [],
+    "relatedWords": ["jasmine"],
+    "collocations": [],
+    "definitionEn": "An inflected form of “jasmine”.",
+    "formOf": "jasmine",
+    "qualityStatus": "derived-form",
+    "usageNote": "Automatski prepoznat gramatički oblik. Srpsko značenje je nasleđeno od osnovnog oblika; oblik zahteva uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    }
+  },
+  {
+    "word": "jaundice",
+    "slug": "jaundice",
+    "level": "a2",
+    "partOfSpeech": "imenica",
+    "translations": ["zutica"],
+    "examples": [
+      {
+        "en": "Jealousy had jaundiced his judgment",
+        "attribution": "Open English WordNet 2025, CC BY 4.0"
+      }
+    ],
+    "relatedWords": [
+      "bitterness",
+      "acrimony",
+      "acerbity",
+      "tartness",
+      "thorniness"
+    ],
+    "collocations": [],
+    "definitionEn": "a rough and bitter manner",
+    "qualityStatus": "translation-source-only",
+    "usageNote": "Srpski prevod potiče iz javnodomenskog istorijskog izvora i zahteva dodatnu savremenu uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    },
+    "lexicalSource": {
+      "name": "Open English WordNet 2025",
+      "url": "https://en-word.net/",
+      "license": "CC BY 4.0"
+    }
+  },
+  {
+    "word": "jaundice's",
+    "slug": "jaundice-possessive",
+    "level": "c1",
+    "partOfSpeech": "prisvojni oblik imenice",
+    "translations": ["zutica"],
+    "examples": [],
+    "relatedWords": ["jaundice"],
+    "collocations": [],
+    "definitionEn": "An inflected form of “jaundice”.",
+    "formOf": "jaundice",
+    "qualityStatus": "derived-form",
+    "usageNote": "Automatski prepoznat gramatički oblik. Srpsko značenje je nasleđeno od osnovnog oblika; oblik zahteva uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    }
+  },
+  {
+    "word": "jaundices",
+    "slug": "jaundices",
+    "level": "c1",
+    "partOfSpeech": "množina imenice",
+    "translations": ["zutica"],
+    "examples": [],
+    "relatedWords": ["jaundice"],
+    "collocations": [],
+    "definitionEn": "An inflected form of “jaundice”.",
+    "formOf": "jaundice",
+    "qualityStatus": "derived-form",
+    "usageNote": "Automatski prepoznat gramatički oblik. Srpsko značenje je nasleđeno od osnovnog oblika; oblik zahteva uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    }
+  },
+  {
+    "word": "jauntier",
+    "slug": "jauntier",
+    "level": "c1",
+    "partOfSpeech": "komparativ prideva",
+    "translations": ["veseo"],
+    "examples": [],
+    "relatedWords": ["jaunty"],
+    "collocations": [],
+    "definitionEn": "An inflected form of “jaunty”.",
+    "formOf": "jaunty",
+    "qualityStatus": "derived-form",
+    "usageNote": "Automatski prepoznat gramatički oblik. Srpsko značenje je nasleđeno od osnovnog oblika; oblik zahteva uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    }
+  },
+  {
+    "word": "jauntiest",
+    "slug": "jauntiest",
+    "level": "c1",
+    "partOfSpeech": "superlativ prideva",
+    "translations": ["veseo"],
+    "examples": [],
+    "relatedWords": ["jaunty"],
+    "collocations": [],
+    "definitionEn": "An inflected form of “jaunty”.",
+    "formOf": "jaunty",
+    "qualityStatus": "derived-form",
+    "usageNote": "Automatski prepoznat gramatički oblik. Srpsko značenje je nasleđeno od osnovnog oblika; oblik zahteva uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    }
+  },
+  {
+    "word": "jaunty",
+    "slug": "jaunty",
+    "level": "a2",
+    "partOfSpeech": "pridev",
+    "translations": ["veseo"],
+    "examples": [
+      {
+        "en": "walked with a jaunty step",
+        "attribution": "Open English WordNet 2025, CC BY 4.0"
+      }
+    ],
+    "relatedWords": ["chipper", "debonair", "debonaire", "dapper", "dashing"],
+    "collocations": ["a jaunty", "jaunty step"],
+    "definitionEn": "having a cheerful, lively, and self-confident air",
+    "qualityStatus": "translation-source-only",
+    "usageNote": "Srpski prevod potiče iz javnodomenskog istorijskog izvora i zahteva dodatnu savremenu uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    },
+    "lexicalSource": {
+      "name": "Open English WordNet 2025",
+      "url": "https://en-word.net/",
+      "license": "CC BY 4.0"
+    }
+  },
+  {
+    "word": "jaw",
+    "slug": "jaw",
+    "level": "a2",
+    "partOfSpeech": "imenica",
+    "translations": ["vilica"],
+    "examples": [
+      {
+        "en": "The mother scolded the child for entering a stranger's car",
+        "attribution": "Open English WordNet 2025, CC BY 4.0"
+      }
+    ],
+    "relatedWords": [
+      "call on the carpet",
+      "take to task",
+      "rebuke",
+      "rag",
+      "trounce"
+    ],
+    "collocations": [],
+    "definitionEn": "holding device consisting of one or both of the opposing parts of a tool that close to hold an object",
+    "qualityStatus": "translation-source-only",
+    "usageNote": "Srpski prevod potiče iz javnodomenskog istorijskog izvora i zahteva dodatnu savremenu uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    },
+    "lexicalSource": {
+      "name": "Open English WordNet 2025",
+      "url": "https://en-word.net/",
+      "license": "CC BY 4.0"
+    }
+  },
+  {
+    "word": "jaw's",
+    "slug": "jaw-possessive",
+    "level": "c1",
+    "partOfSpeech": "prisvojni oblik imenice",
+    "translations": ["vilica"],
+    "examples": [],
+    "relatedWords": ["jaw"],
+    "collocations": [],
+    "definitionEn": "An inflected form of “jaw”.",
+    "formOf": "jaw",
+    "qualityStatus": "derived-form",
+    "usageNote": "Automatski prepoznat gramatički oblik. Srpsko značenje je nasleđeno od osnovnog oblika; oblik zahteva uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    }
+  },
+  {
+    "word": "jaws",
+    "slug": "jaws",
+    "level": "c1",
+    "partOfSpeech": "množina imenice",
+    "translations": ["vilica"],
+    "examples": [],
+    "relatedWords": ["jaw"],
+    "collocations": [],
+    "definitionEn": "An inflected form of “jaw”.",
+    "formOf": "jaw",
+    "qualityStatus": "derived-form",
+    "usageNote": "Automatski prepoznat gramatički oblik. Srpsko značenje je nasleđeno od osnovnog oblika; oblik zahteva uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    }
+  },
+  {
+    "word": "jay",
+    "slug": "jay",
+    "level": "a2",
+    "partOfSpeech": "imenica",
+    "translations": ["sojka"],
+    "examples": [],
+    "relatedWords": [],
+    "collocations": [],
+    "definitionEn": "crested largely blue bird",
+    "qualityStatus": "translation-source-only",
+    "usageNote": "Srpski prevod potiče iz javnodomenskog istorijskog izvora i zahteva dodatnu savremenu uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    },
+    "lexicalSource": {
+      "name": "Open English WordNet 2025",
+      "url": "https://en-word.net/",
+      "license": "CC BY 4.0"
+    }
+  },
+  {
+    "word": "jay's",
+    "slug": "jay-possessive",
+    "level": "c1",
+    "partOfSpeech": "prisvojni oblik imenice",
+    "translations": ["sojka"],
+    "examples": [],
+    "relatedWords": ["jay"],
+    "collocations": [],
+    "definitionEn": "An inflected form of “jay”.",
+    "formOf": "jay",
+    "qualityStatus": "derived-form",
+    "usageNote": "Automatski prepoznat gramatički oblik. Srpsko značenje je nasleđeno od osnovnog oblika; oblik zahteva uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    }
+  },
+  {
+    "word": "jays",
+    "slug": "jays",
+    "level": "c1",
+    "partOfSpeech": "množina imenice",
+    "translations": ["sojka"],
+    "examples": [],
+    "relatedWords": ["jay"],
+    "collocations": [],
+    "definitionEn": "An inflected form of “jay”.",
+    "formOf": "jay",
+    "qualityStatus": "derived-form",
+    "usageNote": "Automatski prepoznat gramatički oblik. Srpsko značenje je nasleđeno od osnovnog oblika; oblik zahteva uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    }
+  },
+  {
+    "word": "jealous",
+    "slug": "jealous",
+    "level": "a1",
+    "partOfSpeech": "pridev",
+    "translations": ["eavidan"],
+    "examples": [
+      {
+        "en": "Tom is not jealous.",
+        "sr": "Tom nije ljubomoran.",
+        "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #2994202 (AlanF_US) & #13611795 (cafoc64474)"
+      }
+    ],
+    "relatedWords": ["covetous", "envious", "green-eyed", "overjealous"],
+    "collocations": ["not jealous"],
+    "definitionEn": "showing extreme cupidity; painfully desirous of another's advantages",
+    "qualityStatus": "source-backed-example",
+    "usageNote": "Srpski prevod potiče iz javnodomenskog istorijskog izvora i zahteva dodatnu savremenu uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    },
+    "lexicalSource": {
+      "name": "Open English WordNet 2025",
+      "url": "https://en-word.net/",
+      "license": "CC BY 4.0"
+    }
+  },
+  {
+    "word": "jealouser",
+    "slug": "jealouser",
+    "level": "b1",
+    "partOfSpeech": "komparativ prideva",
+    "translations": ["eavidan"],
+    "examples": [],
+    "relatedWords": ["jealous"],
+    "collocations": [],
+    "definitionEn": "An inflected form of “jealous”.",
+    "formOf": "jealous",
+    "qualityStatus": "derived-form",
+    "usageNote": "Automatski prepoznat gramatički oblik. Srpsko značenje je nasleđeno od osnovnog oblika; oblik zahteva uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    }
+  },
+  {
+    "word": "jealousest",
+    "slug": "jealousest",
+    "level": "b1",
+    "partOfSpeech": "superlativ prideva",
+    "translations": ["eavidan"],
+    "examples": [],
+    "relatedWords": ["jealous"],
+    "collocations": [],
+    "definitionEn": "An inflected form of “jealous”.",
+    "formOf": "jealous",
+    "qualityStatus": "derived-form",
+    "usageNote": "Automatski prepoznat gramatički oblik. Srpsko značenje je nasleđeno od osnovnog oblika; oblik zahteva uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    }
+  },
+  {
+    "word": "jealousies",
+    "slug": "jealousies",
+    "level": "c1",
+    "partOfSpeech": "množina imenice",
+    "translations": ["zavist"],
+    "examples": [],
+    "relatedWords": ["jealousy"],
+    "collocations": [],
+    "definitionEn": "An inflected form of “jealousy”.",
+    "formOf": "jealousy",
+    "qualityStatus": "derived-form",
+    "usageNote": "Automatski prepoznat gramatički oblik. Srpsko značenje je nasleđeno od osnovnog oblika; oblik zahteva uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    }
+  },
+  {
+    "word": "jealousy",
+    "slug": "jealousy",
+    "level": "a2",
+    "partOfSpeech": "imenica",
+    "translations": ["zavist"],
+    "examples": [],
+    "relatedWords": ["green-eyed monster"],
+    "collocations": [],
+    "definitionEn": "zealous vigilance",
+    "qualityStatus": "translation-source-only",
+    "usageNote": "Srpski prevod potiče iz javnodomenskog istorijskog izvora i zahteva dodatnu savremenu uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    },
+    "lexicalSource": {
+      "name": "Open English WordNet 2025",
+      "url": "https://en-word.net/",
+      "license": "CC BY 4.0"
+    }
+  },
+  {
+    "word": "jealousy's",
+    "slug": "jealousy-possessive",
+    "level": "c1",
+    "partOfSpeech": "prisvojni oblik imenice",
+    "translations": ["zavist"],
+    "examples": [],
+    "relatedWords": ["jealousy"],
+    "collocations": [],
+    "definitionEn": "An inflected form of “jealousy”.",
+    "formOf": "jealousy",
+    "qualityStatus": "derived-form",
+    "usageNote": "Automatski prepoznat gramatički oblik. Srpsko značenje je nasleđeno od osnovnog oblika; oblik zahteva uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    }
+  },
+  {
+    "word": "jeer",
+    "slug": "jeer",
+    "level": "a2",
+    "partOfSpeech": "glagol",
+    "translations": ["podsmevati se"],
+    "examples": [
+      {
+        "en": "The crowd jeered at the speaker",
+        "attribution": "Open English WordNet 2025, CC BY 4.0"
+      }
+    ],
+    "relatedWords": ["jeering", "mockery", "scoff", "scoffing", "flout"],
+    "collocations": [],
+    "definitionEn": "showing your contempt by derision",
+    "qualityStatus": "translation-source-only",
+    "usageNote": "Srpski prevod potiče iz javnodomenskog istorijskog izvora i zahteva dodatnu savremenu uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    },
+    "lexicalSource": {
+      "name": "Open English WordNet 2025",
+      "url": "https://en-word.net/",
+      "license": "CC BY 4.0"
+    }
+  },
+  {
+    "word": "jeered",
+    "slug": "jeered",
+    "level": "c1",
+    "partOfSpeech": "prošli oblik glagola",
+    "translations": ["podsmevati se"],
+    "examples": [],
+    "relatedWords": ["jeer"],
+    "collocations": [],
+    "definitionEn": "An inflected form of “jeer”.",
+    "formOf": "jeer",
+    "qualityStatus": "derived-form",
+    "usageNote": "Automatski prepoznat gramatički oblik. Srpsko značenje je nasleđeno od osnovnog oblika; oblik zahteva uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    }
+  },
+  {
+    "word": "jeering",
+    "slug": "jeering",
+    "level": "c1",
+    "partOfSpeech": "-ing oblik glagola",
+    "translations": ["podsmevati se"],
+    "examples": [
+      {
+        "en": "derisive laughter",
+        "attribution": "Open English WordNet 2025, CC BY 4.0"
+      }
+    ],
+    "relatedWords": ["jeer"],
+    "collocations": [],
+    "definitionEn": "abusing vocally; expressing contempt or ridicule",
+    "formOf": "jeer",
+    "qualityStatus": "derived-form",
+    "usageNote": "Automatski prepoznat gramatički oblik. Srpsko značenje je nasleđeno od osnovnog oblika; oblik zahteva uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    },
+    "lexicalSource": {
+      "name": "Open English WordNet 2025",
+      "url": "https://en-word.net/",
+      "license": "CC BY 4.0"
+    }
+  },
+  {
+    "word": "jeers",
+    "slug": "jeers",
+    "level": "c1",
+    "partOfSpeech": "treće lice jednine glagola",
+    "translations": ["podsmevati se"],
+    "examples": [],
+    "relatedWords": ["jeer"],
+    "collocations": [],
+    "definitionEn": "An inflected form of “jeer”.",
+    "formOf": "jeer",
+    "qualityStatus": "derived-form",
+    "usageNote": "Automatski prepoznat gramatički oblik. Srpsko značenje je nasleđeno od osnovnog oblika; oblik zahteva uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    }
+  },
+  {
+    "word": "jellies",
+    "slug": "jellies",
+    "level": "c1",
+    "partOfSpeech": "množina imenice",
+    "translations": ["sudzuk"],
+    "examples": [],
+    "relatedWords": ["jelly"],
+    "collocations": [],
+    "definitionEn": "An inflected form of “jelly”.",
+    "formOf": "jelly",
+    "qualityStatus": "derived-form",
+    "usageNote": "Automatski prepoznat gramatički oblik. Srpsko značenje je nasleđeno od osnovnog oblika; oblik zahteva uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    }
+  },
+  {
+    "word": "jelly",
+    "slug": "jelly",
+    "level": "a2",
+    "partOfSpeech": "imenica",
+    "translations": ["sudzuk"],
+    "examples": [
+      {
+        "en": "jellify a liquid",
+        "attribution": "Open English WordNet 2025, CC BY 4.0"
+      }
+    ],
+    "relatedWords": ["gelatin", "jellify"],
+    "collocations": [],
+    "definitionEn": "a preserve made of the jelled juice of fruit",
+    "qualityStatus": "translation-source-only",
+    "usageNote": "Srpski prevod potiče iz javnodomenskog istorijskog izvora i zahteva dodatnu savremenu uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    },
+    "lexicalSource": {
+      "name": "Open English WordNet 2025",
+      "url": "https://en-word.net/",
+      "license": "CC BY 4.0"
+    }
+  },
+  {
+    "word": "jelly's",
+    "slug": "jelly-possessive",
+    "level": "c1",
+    "partOfSpeech": "prisvojni oblik imenice",
+    "translations": ["sudzuk"],
+    "examples": [],
+    "relatedWords": ["jelly"],
+    "collocations": [],
+    "definitionEn": "An inflected form of “jelly”.",
+    "formOf": "jelly",
+    "qualityStatus": "derived-form",
+    "usageNote": "Automatski prepoznat gramatički oblik. Srpsko značenje je nasleđeno od osnovnog oblika; oblik zahteva uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    }
+  },
+  {
+    "word": "jersey",
+    "slug": "jersey",
+    "level": "a2",
+    "partOfSpeech": "imenica",
+    "translations": ["vunena pelena"],
+    "examples": [],
+    "relatedWords": ["t-shirt", "tee shirt"],
+    "collocations": [],
+    "definitionEn": "a breed of dairy cattle developed on the island of Jersey",
+    "qualityStatus": "translation-source-only",
+    "usageNote": "Srpski prevod potiče iz javnodomenskog istorijskog izvora i zahteva dodatnu savremenu uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    },
+    "lexicalSource": {
+      "name": "Open English WordNet 2025",
+      "url": "https://en-word.net/",
+      "license": "CC BY 4.0"
+    }
+  },
+  {
+    "word": "jersey's",
+    "slug": "jersey-possessive",
+    "level": "c1",
+    "partOfSpeech": "prisvojni oblik imenice",
+    "translations": ["vunena pelena"],
+    "examples": [],
+    "relatedWords": ["jersey"],
+    "collocations": [],
+    "definitionEn": "An inflected form of “jersey”.",
+    "formOf": "jersey",
+    "qualityStatus": "derived-form",
+    "usageNote": "Automatski prepoznat gramatički oblik. Srpsko značenje je nasleđeno od osnovnog oblika; oblik zahteva uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    }
+  },
+  {
+    "word": "jerseys",
+    "slug": "jerseys",
+    "level": "c1",
+    "partOfSpeech": "množina imenice",
+    "translations": ["vunena pelena"],
+    "examples": [],
+    "relatedWords": ["jersey"],
+    "collocations": [],
+    "definitionEn": "An inflected form of “jersey”.",
+    "formOf": "jersey",
+    "qualityStatus": "derived-form",
+    "usageNote": "Automatski prepoznat gramatički oblik. Srpsko značenje je nasleđeno od osnovnog oblika; oblik zahteva uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    }
+  },
+  {
+    "word": "jest",
+    "slug": "jest",
+    "level": "a2",
+    "partOfSpeech": "glagol",
+    "translations": ["sala", "ialiti se"],
+    "examples": [
+      {
+        "en": "he told a very funny joke",
+        "attribution": "Open English WordNet 2025, CC BY 4.0"
+      }
+    ],
+    "relatedWords": ["joke", "jocularity", "gag", "laugh", "jape"],
+    "collocations": [],
+    "definitionEn": "activity characterized by good humor",
+    "qualityStatus": "translation-source-only",
+    "usageNote": "Srpski prevod potiče iz javnodomenskog istorijskog izvora i zahteva dodatnu savremenu uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    },
+    "lexicalSource": {
+      "name": "Open English WordNet 2025",
+      "url": "https://en-word.net/",
+      "license": "CC BY 4.0"
+    }
+  },
+  {
+    "word": "jested",
+    "slug": "jested",
+    "level": "c1",
+    "partOfSpeech": "prošli oblik glagola",
+    "translations": ["sala", "ialiti se"],
+    "examples": [],
+    "relatedWords": ["jest"],
+    "collocations": [],
+    "definitionEn": "An inflected form of “jest”.",
+    "formOf": "jest",
+    "qualityStatus": "derived-form",
+    "usageNote": "Automatski prepoznat gramatički oblik. Srpsko značenje je nasleđeno od osnovnog oblika; oblik zahteva uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    }
+  },
+  {
+    "word": "jesting",
+    "slug": "jesting",
+    "level": "c1",
+    "partOfSpeech": "-ing oblik glagola",
+    "translations": ["sala", "ialiti se"],
+    "examples": [],
+    "relatedWords": ["jest"],
+    "collocations": [],
+    "definitionEn": "characterized by jokes and good humor",
+    "formOf": "jest",
+    "qualityStatus": "derived-form",
+    "usageNote": "Automatski prepoznat gramatički oblik. Srpsko značenje je nasleđeno od osnovnog oblika; oblik zahteva uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    },
+    "lexicalSource": {
+      "name": "Open English WordNet 2025",
+      "url": "https://en-word.net/",
+      "license": "CC BY 4.0"
+    }
+  },
+  {
+    "word": "jestingly",
+    "slug": "jestingly",
+    "level": "a2",
+    "partOfSpeech": "prilog",
+    "translations": ["sale"],
+    "examples": [
+      {
+        "en": "I asked him jokingly whether he thought he could drive the Calcutta-Peshawar express",
+        "attribution": "Open English WordNet 2025, CC BY 4.0"
+      }
+    ],
+    "relatedWords": ["jokingly"],
+    "collocations": [],
+    "definitionEn": "in jest",
+    "qualityStatus": "translation-source-only",
+    "usageNote": "Srpski prevod potiče iz javnodomenskog istorijskog izvora i zahteva dodatnu savremenu uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    },
+    "lexicalSource": {
+      "name": "Open English WordNet 2025",
+      "url": "https://en-word.net/",
+      "license": "CC BY 4.0"
+    }
+  },
+  {
+    "word": "jests",
+    "slug": "jests",
+    "level": "c1",
+    "partOfSpeech": "treće lice jednine glagola",
+    "translations": ["sala", "ialiti se"],
+    "examples": [],
+    "relatedWords": ["jest"],
+    "collocations": [],
+    "definitionEn": "An inflected form of “jest”.",
+    "formOf": "jest",
+    "qualityStatus": "derived-form",
+    "usageNote": "Automatski prepoznat gramatički oblik. Srpsko značenje je nasleđeno od osnovnog oblika; oblik zahteva uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    }
+  },
+  {
+    "word": "jesuit",
+    "slug": "jesuit",
+    "level": "a2",
+    "partOfSpeech": "imenica",
+    "translations": ["jezuit"],
+    "examples": [
+      {
+        "en": "Jesuitical education",
+        "attribution": "Open English WordNet 2025, CC BY 4.0"
+      }
+    ],
+    "relatedWords": ["jesuitical", "jesuitic"],
+    "collocations": [],
+    "definitionEn": "having qualities characteristic of Jesuits or Jesuitism",
+    "qualityStatus": "translation-source-only",
+    "usageNote": "Srpski prevod potiče iz javnodomenskog istorijskog izvora i zahteva dodatnu savremenu uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    },
+    "lexicalSource": {
+      "name": "Open English WordNet 2025",
+      "url": "https://en-word.net/",
+      "license": "CC BY 4.0"
+    }
+  },
+  {
+    "word": "jesuit's",
+    "slug": "jesuit-possessive",
+    "level": "c1",
+    "partOfSpeech": "prisvojni oblik imenice",
+    "translations": ["jezuit"],
+    "examples": [],
+    "relatedWords": ["jesuit"],
+    "collocations": [],
+    "definitionEn": "An inflected form of “jesuit”.",
+    "formOf": "jesuit",
+    "qualityStatus": "derived-form",
+    "usageNote": "Automatski prepoznat gramatički oblik. Srpsko značenje je nasleđeno od osnovnog oblika; oblik zahteva uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    }
+  },
+  {
+    "word": "jesuits",
+    "slug": "jesuits",
+    "level": "c1",
+    "partOfSpeech": "množina imenice",
+    "translations": ["jezuit"],
+    "examples": [],
+    "relatedWords": ["jesuit"],
+    "collocations": [],
+    "definitionEn": "An inflected form of “jesuit”.",
+    "formOf": "jesuit",
+    "qualityStatus": "derived-form",
+    "usageNote": "Automatski prepoznat gramatički oblik. Srpsko značenje je nasleđeno od osnovnog oblika; oblik zahteva uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    }
+  },
+  {
+    "word": "jesus",
+    "slug": "jesus",
+    "level": "a1",
+    "partOfSpeech": "imenica",
+    "translations": ["isus"],
+    "examples": [
+      {
+        "en": "Jesus wept.",
+        "sr": "Isus je plakao.",
+        "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #66664 (CM) & #8830045 (Lebad)"
+      }
+    ],
+    "relatedWords": [],
+    "collocations": ["jesus wept"],
+    "qualityStatus": "source-backed-example",
+    "usageNote": "Srpski prevod potiče iz javnodomenskog istorijskog izvora i zahteva dodatnu savremenu uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    }
+  },
+  {
+    "word": "jesus's",
+    "slug": "jesus-possessive",
+    "level": "b1",
+    "partOfSpeech": "prisvojni oblik imenice",
+    "translations": ["isus"],
+    "examples": [],
+    "relatedWords": ["jesus"],
+    "collocations": [],
+    "definitionEn": "An inflected form of “jesus”.",
+    "formOf": "jesus",
+    "qualityStatus": "derived-form",
+    "usageNote": "Automatski prepoznat gramatički oblik. Srpsko značenje je nasleđeno od osnovnog oblika; oblik zahteva uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    }
+  },
+  {
+    "word": "jesuses",
+    "slug": "jesuses",
+    "level": "b1",
+    "partOfSpeech": "množina imenice",
+    "translations": ["isus"],
+    "examples": [],
+    "relatedWords": ["jesus"],
+    "collocations": [],
+    "definitionEn": "An inflected form of “jesus”.",
+    "formOf": "jesus",
+    "qualityStatus": "derived-form",
+    "usageNote": "Automatski prepoznat gramatički oblik. Srpsko značenje je nasleđeno od osnovnog oblika; oblik zahteva uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    }
+  },
+  {
+    "word": "jet",
+    "slug": "jet",
+    "level": "a2",
+    "partOfSpeech": "imenica",
+    "translations": ["hitac"],
+    "examples": [
+      {
+        "en": "Water jetted forth",
+        "attribution": "Open English WordNet 2025, CC BY 4.0"
+      }
+    ],
+    "relatedWords": ["coal-black", "jet-black", "pitchy", "sooty", "fountain"],
+    "collocations": [],
+    "definitionEn": "of the blackest black; similar to the color of jet or coal",
+    "qualityStatus": "translation-source-only",
+    "usageNote": "Srpski prevod potiče iz javnodomenskog istorijskog izvora i zahteva dodatnu savremenu uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    },
+    "lexicalSource": {
+      "name": "Open English WordNet 2025",
+      "url": "https://en-word.net/",
+      "license": "CC BY 4.0"
+    }
+  },
+  {
+    "word": "jet's",
+    "slug": "jet-possessive",
+    "level": "c1",
+    "partOfSpeech": "prisvojni oblik imenice",
+    "translations": ["hitac"],
+    "examples": [],
+    "relatedWords": ["jet"],
+    "collocations": [],
+    "definitionEn": "An inflected form of “jet”.",
+    "formOf": "jet",
+    "qualityStatus": "derived-form",
+    "usageNote": "Automatski prepoznat gramatički oblik. Srpsko značenje je nasleđeno od osnovnog oblika; oblik zahteva uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    }
+  },
+  {
+    "word": "jets",
+    "slug": "jets",
+    "level": "c1",
+    "partOfSpeech": "množina imenice",
+    "translations": ["hitac"],
+    "examples": [],
+    "relatedWords": ["jet"],
+    "collocations": [],
+    "definitionEn": "An inflected form of “jet”.",
+    "formOf": "jet",
+    "qualityStatus": "derived-form",
+    "usageNote": "Automatski prepoznat gramatički oblik. Srpsko značenje je nasleđeno od osnovnog oblika; oblik zahteva uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    }
+  },
+  {
+    "word": "jetties",
+    "slug": "jetties",
+    "level": "c1",
+    "partOfSpeech": "množina imenice",
+    "translations": ["bedem"],
+    "examples": [],
+    "relatedWords": ["jetty"],
+    "collocations": [],
+    "definitionEn": "An inflected form of “jetty”.",
+    "formOf": "jetty",
+    "qualityStatus": "derived-form",
+    "usageNote": "Automatski prepoznat gramatički oblik. Srpsko značenje je nasleđeno od osnovnog oblika; oblik zahteva uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    }
+  },
+  {
+    "word": "jetty",
+    "slug": "jetty",
+    "level": "a2",
+    "partOfSpeech": "imenica",
+    "translations": ["bedem"],
+    "examples": [],
+    "relatedWords": ["breakwater", "groin", "groyne", "mole", "bulwark"],
+    "collocations": [],
+    "definitionEn": "a protective structure of stone or concrete; extends from shore into the water to prevent a beach from washing away",
+    "qualityStatus": "translation-source-only",
+    "usageNote": "Srpski prevod potiče iz javnodomenskog istorijskog izvora i zahteva dodatnu savremenu uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    },
+    "lexicalSource": {
+      "name": "Open English WordNet 2025",
+      "url": "https://en-word.net/",
+      "license": "CC BY 4.0"
+    }
+  },
+  {
+    "word": "jetty's",
+    "slug": "jetty-possessive",
+    "level": "c1",
+    "partOfSpeech": "prisvojni oblik imenice",
+    "translations": ["bedem"],
+    "examples": [],
+    "relatedWords": ["jetty"],
+    "collocations": [],
+    "definitionEn": "An inflected form of “jetty”.",
+    "formOf": "jetty",
+    "qualityStatus": "derived-form",
+    "usageNote": "Automatski prepoznat gramatički oblik. Srpsko značenje je nasleđeno od osnovnog oblika; oblik zahteva uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    }
+  },
+  {
+    "word": "jew",
+    "slug": "jew",
+    "level": "a2",
+    "partOfSpeech": "imenica",
+    "translations": ["jevrejin"],
+    "examples": [],
+    "relatedWords": ["hebrew", "israelite"],
+    "collocations": [],
+    "definitionEn": "a person belonging to the worldwide group claiming descent from Jacob (or converted to it) and connected by cultural or religious ties",
+    "qualityStatus": "translation-source-only",
+    "usageNote": "Srpski prevod potiče iz javnodomenskog istorijskog izvora i zahteva dodatnu savremenu uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    },
+    "lexicalSource": {
+      "name": "Open English WordNet 2025",
+      "url": "https://en-word.net/",
+      "license": "CC BY 4.0"
+    }
+  },
+  {
+    "word": "jew's",
+    "slug": "jew-possessive",
+    "level": "c1",
+    "partOfSpeech": "prisvojni oblik imenice",
+    "translations": ["jevrejin"],
+    "examples": [],
+    "relatedWords": ["jew"],
+    "collocations": [],
+    "definitionEn": "An inflected form of “jew”.",
+    "formOf": "jew",
+    "qualityStatus": "derived-form",
+    "usageNote": "Automatski prepoznat gramatički oblik. Srpsko značenje je nasleđeno od osnovnog oblika; oblik zahteva uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    }
+  },
+  {
+    "word": "jewel",
+    "slug": "jewel",
+    "level": "a2",
+    "partOfSpeech": "imenica",
+    "translations": ["dragocenost"],
+    "examples": [
+      {
+        "en": "jeweled dresses",
+        "attribution": "Open English WordNet 2025, CC BY 4.0"
+      }
+    ],
+    "relatedWords": ["gem", "precious stone", "bejewel"],
+    "collocations": [],
+    "definitionEn": "a precious or semiprecious stone incorporated into a piece of jewelry",
+    "qualityStatus": "translation-source-only",
+    "usageNote": "Srpski prevod potiče iz javnodomenskog istorijskog izvora i zahteva dodatnu savremenu uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    },
+    "lexicalSource": {
+      "name": "Open English WordNet 2025",
+      "url": "https://en-word.net/",
+      "license": "CC BY 4.0"
+    }
+  },
+  {
+    "word": "jewel's",
+    "slug": "jewel-possessive",
+    "level": "c1",
+    "partOfSpeech": "prisvojni oblik imenice",
+    "translations": ["dragocenost"],
+    "examples": [],
+    "relatedWords": ["jewel"],
+    "collocations": [],
+    "definitionEn": "An inflected form of “jewel”.",
+    "formOf": "jewel",
+    "qualityStatus": "derived-form",
+    "usageNote": "Automatski prepoznat gramatički oblik. Srpsko značenje je nasleđeno od osnovnog oblika; oblik zahteva uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    }
+  },
+  {
+    "word": "jeweller",
+    "slug": "jeweller",
+    "level": "a2",
+    "partOfSpeech": "imenica",
+    "translations": ["zlatar"],
+    "examples": [],
+    "relatedWords": ["jeweler", "jewelry maker"],
+    "collocations": [],
+    "definitionEn": "someone in the business of selling jewelry",
+    "qualityStatus": "translation-source-only",
+    "usageNote": "Srpski prevod potiče iz javnodomenskog istorijskog izvora i zahteva dodatnu savremenu uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    },
+    "lexicalSource": {
+      "name": "Open English WordNet 2025",
+      "url": "https://en-word.net/",
+      "license": "CC BY 4.0"
+    }
+  },
+  {
+    "word": "jeweller's",
+    "slug": "jeweller-possessive",
+    "level": "c1",
+    "partOfSpeech": "prisvojni oblik imenice",
+    "translations": ["zlatar"],
+    "examples": [],
+    "relatedWords": ["jeweller"],
+    "collocations": [],
+    "definitionEn": "An inflected form of “jeweller”.",
+    "formOf": "jeweller",
+    "qualityStatus": "derived-form",
+    "usageNote": "Automatski prepoznat gramatički oblik. Srpsko značenje je nasleđeno od osnovnog oblika; oblik zahteva uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    }
+  },
+  {
+    "word": "jewellers",
+    "slug": "jewellers",
+    "level": "c1",
+    "partOfSpeech": "množina imenice",
+    "translations": ["zlatar"],
+    "examples": [],
+    "relatedWords": ["jeweller"],
+    "collocations": [],
+    "definitionEn": "An inflected form of “jeweller”.",
+    "formOf": "jeweller",
+    "qualityStatus": "derived-form",
+    "usageNote": "Automatski prepoznat gramatički oblik. Srpsko značenje je nasleđeno od osnovnog oblika; oblik zahteva uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    }
+  },
+  {
+    "word": "jewels",
+    "slug": "jewels",
+    "level": "c1",
+    "partOfSpeech": "množina imenice",
+    "translations": ["dragocenost"],
+    "examples": [],
+    "relatedWords": ["jewel"],
+    "collocations": [],
+    "definitionEn": "An inflected form of “jewel”.",
+    "formOf": "jewel",
+    "qualityStatus": "derived-form",
+    "usageNote": "Automatski prepoznat gramatički oblik. Srpsko značenje je nasleđeno od osnovnog oblika; oblik zahteva uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    }
+  },
+  {
+    "word": "jewess",
+    "slug": "jewess",
+    "level": "a2",
+    "partOfSpeech": "imenica",
+    "translations": ["jevrejika"],
+    "examples": [],
+    "relatedWords": [],
+    "collocations": [],
+    "definitionEn": "a woman who is a Jew",
+    "qualityStatus": "translation-source-only",
+    "usageNote": "Srpski prevod potiče iz javnodomenskog istorijskog izvora i zahteva dodatnu savremenu uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    },
+    "lexicalSource": {
+      "name": "Open English WordNet 2025",
+      "url": "https://en-word.net/",
+      "license": "CC BY 4.0"
+    }
+  },
+  {
+    "word": "jewess's",
+    "slug": "jewess-possessive",
+    "level": "c1",
+    "partOfSpeech": "prisvojni oblik imenice",
+    "translations": ["jevrejika"],
+    "examples": [],
+    "relatedWords": ["jewess"],
+    "collocations": [],
+    "definitionEn": "An inflected form of “jewess”.",
+    "formOf": "jewess",
+    "qualityStatus": "derived-form",
+    "usageNote": "Automatski prepoznat gramatički oblik. Srpsko značenje je nasleđeno od osnovnog oblika; oblik zahteva uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    }
+  },
+  {
+    "word": "jewesses",
+    "slug": "jewesses",
+    "level": "c1",
+    "partOfSpeech": "množina imenice",
+    "translations": ["jevrejika"],
+    "examples": [],
+    "relatedWords": ["jewess"],
+    "collocations": [],
+    "definitionEn": "An inflected form of “jewess”.",
+    "formOf": "jewess",
+    "qualityStatus": "derived-form",
+    "usageNote": "Automatski prepoznat gramatički oblik. Srpsko značenje je nasleđeno od osnovnog oblika; oblik zahteva uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    }
+  },
+  {
+    "word": "jews",
+    "slug": "jews",
+    "level": "c1",
+    "partOfSpeech": "množina imenice",
+    "translations": ["jevrejin"],
+    "examples": [],
+    "relatedWords": ["jew"],
+    "collocations": [],
+    "definitionEn": "An inflected form of “jew”.",
+    "formOf": "jew",
+    "qualityStatus": "derived-form",
+    "usageNote": "Automatski prepoznat gramatički oblik. Srpsko značenje je nasleđeno od osnovnog oblika; oblik zahteva uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    }
+  },
+  {
+    "word": "jilt",
+    "slug": "jilt",
+    "level": "a2",
+    "partOfSpeech": "glagol",
+    "translations": ["ljubiti pa ostaviti"],
+    "examples": [
+      {
+        "en": "jilt a lover or a bride",
+        "attribution": "Open English WordNet 2025, CC BY 4.0"
+      }
+    ],
+    "relatedWords": [],
+    "collocations": ["jilt a"],
+    "definitionEn": "a woman who jilts a lover",
+    "qualityStatus": "translation-source-only",
+    "usageNote": "Srpski prevod potiče iz javnodomenskog istorijskog izvora i zahteva dodatnu savremenu uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    },
+    "lexicalSource": {
+      "name": "Open English WordNet 2025",
+      "url": "https://en-word.net/",
+      "license": "CC BY 4.0"
+    }
+  },
+  {
+    "word": "jilted",
+    "slug": "jilted",
+    "level": "c1",
+    "partOfSpeech": "prošli oblik glagola",
+    "translations": ["ljubiti pa ostaviti"],
+    "examples": [
+      {
+        "en": "jilted at the altar",
+        "attribution": "Open English WordNet 2025, CC BY 4.0"
+      }
+    ],
+    "relatedWords": ["jilt"],
+    "collocations": [],
+    "definitionEn": "rebuffed (by a lover) without warning",
+    "formOf": "jilt",
+    "qualityStatus": "derived-form",
+    "usageNote": "Automatski prepoznat gramatički oblik. Srpsko značenje je nasleđeno od osnovnog oblika; oblik zahteva uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    },
+    "lexicalSource": {
+      "name": "Open English WordNet 2025",
+      "url": "https://en-word.net/",
+      "license": "CC BY 4.0"
+    }
+  },
+  {
+    "word": "jilting",
+    "slug": "jilting",
+    "level": "c1",
+    "partOfSpeech": "-ing oblik glagola",
+    "translations": ["ljubiti pa ostaviti"],
+    "examples": [],
+    "relatedWords": ["jilt"],
+    "collocations": [],
+    "definitionEn": "An inflected form of “jilt”.",
+    "formOf": "jilt",
+    "qualityStatus": "derived-form",
+    "usageNote": "Automatski prepoznat gramatički oblik. Srpsko značenje je nasleđeno od osnovnog oblika; oblik zahteva uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    }
+  },
+  {
+    "word": "jilts",
+    "slug": "jilts",
+    "level": "c1",
+    "partOfSpeech": "treće lice jednine glagola",
+    "translations": ["ljubiti pa ostaviti"],
+    "examples": [],
+    "relatedWords": ["jilt"],
+    "collocations": [],
+    "definitionEn": "An inflected form of “jilt”.",
+    "formOf": "jilt",
+    "qualityStatus": "derived-form",
+    "usageNote": "Automatski prepoznat gramatički oblik. Srpsko značenje je nasleđeno od osnovnog oblika; oblik zahteva uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    }
+  },
+  {
+    "word": "jingo",
+    "slug": "jingo",
+    "level": "a2",
+    "partOfSpeech": "imenica",
+    "translations": ["sovinista"],
+    "examples": [],
+    "relatedWords": [
+      "chauvinist",
+      "jingoist",
+      "flag-waver",
+      "hundred-percenter",
+      "patrioteer"
+    ],
+    "collocations": [],
+    "definitionEn": "an extreme bellicose nationalist",
+    "qualityStatus": "translation-source-only",
+    "usageNote": "Srpski prevod potiče iz javnodomenskog istorijskog izvora i zahteva dodatnu savremenu uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    },
+    "lexicalSource": {
+      "name": "Open English WordNet 2025",
+      "url": "https://en-word.net/",
+      "license": "CC BY 4.0"
+    }
+  },
+  {
+    "word": "jingo's",
+    "slug": "jingo-possessive",
+    "level": "c1",
+    "partOfSpeech": "prisvojni oblik imenice",
+    "translations": ["sovinista"],
+    "examples": [],
+    "relatedWords": ["jingo"],
+    "collocations": [],
+    "definitionEn": "An inflected form of “jingo”.",
+    "formOf": "jingo",
+    "qualityStatus": "derived-form",
+    "usageNote": "Automatski prepoznat gramatički oblik. Srpsko značenje je nasleđeno od osnovnog oblika; oblik zahteva uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    }
+  },
+  {
+    "word": "jingoism",
+    "slug": "jingoism",
+    "level": "a2",
+    "partOfSpeech": "imenica",
+    "translations": ["sovinizam"],
+    "examples": [],
+    "relatedWords": [
+      "chauvinism",
+      "superpatriotism",
+      "ultranationalism",
+      "flag waving"
+    ],
+    "collocations": [],
+    "definitionEn": "fanatical patriotism",
+    "qualityStatus": "translation-source-only",
+    "usageNote": "Srpski prevod potiče iz javnodomenskog istorijskog izvora i zahteva dodatnu savremenu uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    },
+    "lexicalSource": {
+      "name": "Open English WordNet 2025",
+      "url": "https://en-word.net/",
+      "license": "CC BY 4.0"
+    }
+  },
+  {
+    "word": "jingoism's",
+    "slug": "jingoism-possessive",
+    "level": "c1",
+    "partOfSpeech": "prisvojni oblik imenice",
+    "translations": ["sovinizam"],
+    "examples": [],
+    "relatedWords": ["jingoism"],
+    "collocations": [],
+    "definitionEn": "An inflected form of “jingoism”.",
+    "formOf": "jingoism",
+    "qualityStatus": "derived-form",
+    "usageNote": "Automatski prepoznat gramatički oblik. Srpsko značenje je nasleđeno od osnovnog oblika; oblik zahteva uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    }
+  },
+  {
+    "word": "jingoisms",
+    "slug": "jingoisms",
+    "level": "c1",
+    "partOfSpeech": "množina imenice",
+    "translations": ["sovinizam"],
+    "examples": [],
+    "relatedWords": ["jingoism"],
+    "collocations": [],
+    "definitionEn": "An inflected form of “jingoism”.",
+    "formOf": "jingoism",
+    "qualityStatus": "derived-form",
+    "usageNote": "Automatski prepoznat gramatički oblik. Srpsko značenje je nasleđeno od osnovnog oblika; oblik zahteva uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    }
+  },
+  {
+    "word": "jingos",
+    "slug": "jingos",
+    "level": "c1",
+    "partOfSpeech": "množina imenice",
+    "translations": ["sovinista"],
+    "examples": [],
+    "relatedWords": ["jingo"],
+    "collocations": [],
+    "definitionEn": "An inflected form of “jingo”.",
+    "formOf": "jingo",
+    "qualityStatus": "derived-form",
+    "usageNote": "Automatski prepoznat gramatički oblik. Srpsko značenje je nasleđeno od osnovnog oblika; oblik zahteva uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    }
+  },
+  {
+    "word": "job",
+    "slug": "job",
+    "level": "pre-a1",
+    "partOfSpeech": "imenica",
+    "translations": ["rad"],
+    "examples": [
+      {
+        "en": "Nice job!",
+        "sr": "Svaka čast!",
+        "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #7901238 (Kamilla) & #6535590 (Lebad)"
+      }
+    ],
+    "relatedWords": ["occupation", "business", "line of work", "line", "task"],
+    "collocations": ["nice job"],
+    "definitionEn": "a damaging piece of work",
+    "qualityStatus": "source-backed-example",
+    "source": {
+      "name": "FreeDict English–Serbian",
+      "url": "https://github.com/freedict/fd-dictionaries",
+      "license": "GPL-2.0-or-later"
+    },
+    "lexicalSource": {
+      "name": "Open English WordNet 2025",
+      "url": "https://en-word.net/",
+      "license": "CC BY 4.0"
+    }
+  },
+  {
+    "word": "job's",
+    "slug": "job-possessive",
+    "level": "b1",
+    "partOfSpeech": "prisvojni oblik imenice",
+    "translations": ["rad"],
+    "examples": [],
+    "relatedWords": ["job"],
+    "collocations": [],
+    "definitionEn": "An inflected form of “job”.",
+    "formOf": "job",
+    "qualityStatus": "derived-form",
+    "usageNote": "Automatski prepoznat gramatički oblik. Srpsko značenje je nasleđeno od osnovnog oblika; oblik zahteva uredničku proveru.",
+    "source": {
+      "name": "FreeDict English–Serbian",
+      "url": "https://github.com/freedict/fd-dictionaries",
+      "license": "GPL-2.0-or-later"
+    }
+  },
+  {
+    "word": "jobs",
+    "slug": "jobs",
+    "level": "b1",
+    "partOfSpeech": "množina imenice",
+    "translations": ["rad"],
+    "examples": [],
+    "relatedWords": ["job"],
+    "collocations": [],
+    "definitionEn": "An inflected form of “job”.",
+    "formOf": "job",
+    "qualityStatus": "derived-form",
+    "usageNote": "Automatski prepoznat gramatički oblik. Srpsko značenje je nasleđeno od osnovnog oblika; oblik zahteva uredničku proveru.",
+    "source": {
+      "name": "FreeDict English–Serbian",
+      "url": "https://github.com/freedict/fd-dictionaries",
+      "license": "GPL-2.0-or-later"
+    }
+  },
+  {
+    "word": "jocular",
+    "slug": "jocular",
+    "level": "a2",
+    "partOfSpeech": "pridev",
+    "translations": ["saljiv"],
+    "examples": [
+      {
+        "en": "they tried to deal with this painful subject jocularly",
+        "attribution": "Open English WordNet 2025, CC BY 4.0"
+      }
+    ],
+    "relatedWords": ["jesting", "jocose", "joking", "jocosely"],
+    "collocations": [],
+    "definitionEn": "characterized by jokes and good humor",
+    "qualityStatus": "translation-source-only",
+    "usageNote": "Srpski prevod potiče iz javnodomenskog istorijskog izvora i zahteva dodatnu savremenu uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    },
+    "lexicalSource": {
+      "name": "Open English WordNet 2025",
+      "url": "https://en-word.net/",
+      "license": "CC BY 4.0"
+    }
+  },
+  {
+    "word": "jocularer",
+    "slug": "jocularer",
+    "level": "c1",
+    "partOfSpeech": "komparativ prideva",
+    "translations": ["saljiv"],
+    "examples": [],
+    "relatedWords": ["jocular"],
+    "collocations": [],
+    "definitionEn": "An inflected form of “jocular”.",
+    "formOf": "jocular",
+    "qualityStatus": "derived-form",
+    "usageNote": "Automatski prepoznat gramatički oblik. Srpsko značenje je nasleđeno od osnovnog oblika; oblik zahteva uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    }
+  },
+  {
+    "word": "jocularest",
+    "slug": "jocularest",
+    "level": "c1",
+    "partOfSpeech": "superlativ prideva",
+    "translations": ["saljiv"],
+    "examples": [],
+    "relatedWords": ["jocular"],
+    "collocations": [],
+    "definitionEn": "An inflected form of “jocular”.",
+    "formOf": "jocular",
+    "qualityStatus": "derived-form",
+    "usageNote": "Automatski prepoznat gramatički oblik. Srpsko značenje je nasleđeno od osnovnog oblika; oblik zahteva uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    }
+  },
+  {
+    "word": "joiner",
+    "slug": "joiner",
+    "level": "a2",
+    "partOfSpeech": "imenica",
+    "translations": ["stolar"],
+    "examples": [],
+    "relatedWords": [],
+    "collocations": [],
+    "definitionEn": "a woodworker whose work involves making things by joining pieces of wood",
+    "qualityStatus": "translation-source-only",
+    "usageNote": "Srpski prevod potiče iz javnodomenskog istorijskog izvora i zahteva dodatnu savremenu uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    },
+    "lexicalSource": {
+      "name": "Open English WordNet 2025",
+      "url": "https://en-word.net/",
+      "license": "CC BY 4.0"
+    }
+  },
+  {
+    "word": "joiner's",
+    "slug": "joiner-possessive",
+    "level": "c1",
+    "partOfSpeech": "prisvojni oblik imenice",
+    "translations": ["stolar"],
+    "examples": [],
+    "relatedWords": ["joiner"],
+    "collocations": [],
+    "definitionEn": "An inflected form of “joiner”.",
+    "formOf": "joiner",
+    "qualityStatus": "derived-form",
+    "usageNote": "Automatski prepoznat gramatički oblik. Srpsko značenje je nasleđeno od osnovnog oblika; oblik zahteva uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    }
+  },
+  {
+    "word": "joiners",
+    "slug": "joiners",
+    "level": "c1",
+    "partOfSpeech": "množina imenice",
+    "translations": ["stolar"],
+    "examples": [],
+    "relatedWords": ["joiner"],
+    "collocations": [],
+    "definitionEn": "An inflected form of “joiner”.",
+    "formOf": "joiner",
+    "qualityStatus": "derived-form",
+    "usageNote": "Automatski prepoznat gramatički oblik. Srpsko značenje je nasleđeno od osnovnog oblika; oblik zahteva uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    }
+  },
+  {
+    "word": "joint",
+    "slug": "joint",
+    "level": "a2",
+    "partOfSpeech": "imenica",
+    "translations": ["zglob"],
+    "examples": [
+      {
+        "en": "a joint session of Congress",
+        "attribution": "Open English WordNet 2025, CC BY 4.0"
+      }
+    ],
+    "relatedWords": [
+      "marijuana cigarette",
+      "reefer",
+      "stick",
+      "spliff",
+      "articulation"
+    ],
+    "collocations": ["a joint", "joint session"],
+    "definitionEn": "involving both houses of a legislature",
+    "qualityStatus": "translation-source-only",
+    "usageNote": "Srpski prevod potiče iz javnodomenskog istorijskog izvora i zahteva dodatnu savremenu uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    },
+    "lexicalSource": {
+      "name": "Open English WordNet 2025",
+      "url": "https://en-word.net/",
+      "license": "CC BY 4.0"
+    }
+  },
+  {
+    "word": "joint's",
+    "slug": "joint-possessive",
+    "level": "c1",
+    "partOfSpeech": "prisvojni oblik imenice",
+    "translations": ["zglob"],
+    "examples": [],
+    "relatedWords": ["joint"],
+    "collocations": [],
+    "definitionEn": "An inflected form of “joint”.",
+    "formOf": "joint",
+    "qualityStatus": "derived-form",
+    "usageNote": "Automatski prepoznat gramatički oblik. Srpsko značenje je nasleđeno od osnovnog oblika; oblik zahteva uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    }
+  },
+  {
+    "word": "jointly",
+    "slug": "jointly",
+    "level": "a2",
+    "partOfSpeech": "prilog",
+    "translations": ["zajedno"],
+    "examples": [
+      {
+        "en": "our salaries collectively couldn't pay for the damage",
+        "attribution": "Open English WordNet 2025, CC BY 4.0"
+      }
+    ],
+    "relatedWords": ["collectively", "conjointly", "together with"],
+    "collocations": [],
+    "definitionEn": "in conjunction with; combined",
+    "qualityStatus": "translation-source-only",
+    "usageNote": "Srpski prevod potiče iz javnodomenskog istorijskog izvora i zahteva dodatnu savremenu uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    },
+    "lexicalSource": {
+      "name": "Open English WordNet 2025",
+      "url": "https://en-word.net/",
+      "license": "CC BY 4.0"
+    }
+  },
+  {
+    "word": "joints",
+    "slug": "joints",
+    "level": "c1",
+    "partOfSpeech": "množina imenice",
+    "translations": ["zglob"],
+    "examples": [],
+    "relatedWords": ["joint"],
+    "collocations": [],
+    "definitionEn": "An inflected form of “joint”.",
+    "formOf": "joint",
+    "qualityStatus": "derived-form",
+    "usageNote": "Automatski prepoznat gramatički oblik. Srpsko značenje je nasleđeno od osnovnog oblika; oblik zahteva uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    }
+  },
+  {
+    "word": "joist",
+    "slug": "joist",
+    "level": "a2",
+    "partOfSpeech": "imenica",
+    "translations": ["greda"],
+    "examples": [],
+    "relatedWords": [],
+    "collocations": [],
+    "definitionEn": "beam used to support floors or roofs",
+    "qualityStatus": "translation-source-only",
+    "usageNote": "Srpski prevod potiče iz javnodomenskog istorijskog izvora i zahteva dodatnu savremenu uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    },
+    "lexicalSource": {
+      "name": "Open English WordNet 2025",
+      "url": "https://en-word.net/",
+      "license": "CC BY 4.0"
+    }
+  },
+  {
+    "word": "joist's",
+    "slug": "joist-possessive",
+    "level": "c1",
+    "partOfSpeech": "prisvojni oblik imenice",
+    "translations": ["greda"],
+    "examples": [],
+    "relatedWords": ["joist"],
+    "collocations": [],
+    "definitionEn": "An inflected form of “joist”.",
+    "formOf": "joist",
+    "qualityStatus": "derived-form",
+    "usageNote": "Automatski prepoznat gramatički oblik. Srpsko značenje je nasleđeno od osnovnog oblika; oblik zahteva uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    }
+  },
+  {
+    "word": "joists",
+    "slug": "joists",
+    "level": "c1",
+    "partOfSpeech": "množina imenice",
+    "translations": ["greda"],
+    "examples": [],
+    "relatedWords": ["joist"],
+    "collocations": [],
+    "definitionEn": "An inflected form of “joist”.",
+    "formOf": "joist",
+    "qualityStatus": "derived-form",
+    "usageNote": "Automatski prepoznat gramatički oblik. Srpsko značenje je nasleđeno od osnovnog oblika; oblik zahteva uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    }
+  },
+  {
+    "word": "joke",
+    "slug": "joke",
+    "level": "a1",
+    "partOfSpeech": "glagol",
+    "translations": ["sala", "saliti"],
+    "examples": [
+      {
+        "en": "That's a good joke.",
+        "sr": "To je dobar vic.",
+        "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #8763632 (deniko) & #8849238 (Lebad)"
+      }
+    ],
+    "relatedWords": ["antic", "prank", "trick", "caper", "put-on"],
+    "collocations": ["good joke"],
+    "definitionEn": "a ludicrous or grotesque act done for fun and amusement",
+    "qualityStatus": "source-backed-example",
+    "usageNote": "Srpski prevod potiče iz javnodomenskog istorijskog izvora i zahteva dodatnu savremenu uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    },
+    "lexicalSource": {
+      "name": "Open English WordNet 2025",
+      "url": "https://en-word.net/",
+      "license": "CC BY 4.0"
+    }
+  },
+  {
+    "word": "joked",
+    "slug": "joked",
+    "level": "b1",
+    "partOfSpeech": "prošli oblik glagola",
+    "translations": ["sala", "saliti"],
+    "examples": [],
+    "relatedWords": ["joke"],
+    "collocations": [],
+    "definitionEn": "An inflected form of “joke”.",
+    "formOf": "joke",
+    "qualityStatus": "derived-form",
+    "usageNote": "Automatski prepoznat gramatički oblik. Srpsko značenje je nasleđeno od osnovnog oblika; oblik zahteva uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    }
+  },
+  {
+    "word": "jokes",
+    "slug": "jokes",
+    "level": "b1",
+    "partOfSpeech": "treće lice jednine glagola",
+    "translations": ["sala", "saliti"],
+    "examples": [],
+    "relatedWords": ["joke"],
+    "collocations": [],
+    "definitionEn": "An inflected form of “joke”.",
+    "formOf": "joke",
+    "qualityStatus": "derived-form",
+    "usageNote": "Automatski prepoznat gramatički oblik. Srpsko značenje je nasleđeno od osnovnog oblika; oblik zahteva uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    }
+  },
+  {
+    "word": "joking",
+    "slug": "joking",
+    "level": "a1",
+    "partOfSpeech": "prilog",
+    "translations": ["sale"],
+    "examples": [
+      {
+        "en": "I'm joking.",
+        "sr": "Šalim se.",
+        "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #2111716 (CK) & #5043551 (Lebad)"
+      }
+    ],
+    "relatedWords": ["jesting", "jocose", "jocular"],
+    "collocations": ["i'm joking"],
+    "definitionEn": "characterized by jokes and good humor",
+    "qualityStatus": "source-backed-example",
+    "usageNote": "Srpski prevod potiče iz javnodomenskog istorijskog izvora i zahteva dodatnu savremenu uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    },
+    "lexicalSource": {
+      "name": "Open English WordNet 2025",
+      "url": "https://en-word.net/",
+      "license": "CC BY 4.0"
+    }
+  },
+  {
+    "word": "jollier",
+    "slug": "jollier",
+    "level": "c1",
+    "partOfSpeech": "komparativ prideva",
+    "translations": ["radostan"],
+    "examples": [],
+    "relatedWords": ["jolly"],
+    "collocations": [],
+    "definitionEn": "An inflected form of “jolly”.",
+    "formOf": "jolly",
+    "qualityStatus": "derived-form",
+    "usageNote": "Automatski prepoznat gramatički oblik. Srpsko značenje je nasleđeno od osnovnog oblika; oblik zahteva uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    }
+  },
+  {
+    "word": "jolliest",
+    "slug": "jolliest",
+    "level": "c1",
+    "partOfSpeech": "superlativ prideva",
+    "translations": ["radostan"],
+    "examples": [],
+    "relatedWords": ["jolly"],
+    "collocations": [],
+    "definitionEn": "An inflected form of “jolly”.",
+    "formOf": "jolly",
+    "qualityStatus": "derived-form",
+    "usageNote": "Automatski prepoznat gramatički oblik. Srpsko značenje je nasleđeno od osnovnog oblika; oblik zahteva uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    }
+  },
+  {
+    "word": "jolly",
+    "slug": "jolly",
+    "level": "a2",
+    "partOfSpeech": "pridev",
+    "translations": ["radostan"],
+    "examples": [
+      {
+        "en": "when hearts were young and gay",
+        "attribution": "Open English WordNet 2025, CC BY 4.0"
+      }
+    ],
+    "relatedWords": ["gay", "jocund", "jovial", "merry", "mirthful"],
+    "collocations": [],
+    "definitionEn": "full of or showing high-spirited merriment",
+    "qualityStatus": "translation-source-only",
+    "usageNote": "Srpski prevod potiče iz javnodomenskog istorijskog izvora i zahteva dodatnu savremenu uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    },
+    "lexicalSource": {
+      "name": "Open English WordNet 2025",
+      "url": "https://en-word.net/",
+      "license": "CC BY 4.0"
+    }
+  },
+  {
+    "word": "jolt",
+    "slug": "jolt",
+    "level": "a2",
+    "partOfSpeech": "imenica",
+    "translations": ["truskanje"],
+    "examples": [
+      {
+        "en": "the door closed with a jolt",
+        "attribution": "Open English WordNet 2025, CC BY 4.0"
+      }
+    ],
+    "relatedWords": ["jerk", "jerking", "saccade", "jar", "jounce"],
+    "collocations": ["a jolt"],
+    "definitionEn": "an abrupt spasmodic movement",
+    "qualityStatus": "translation-source-only",
+    "usageNote": "Srpski prevod potiče iz javnodomenskog istorijskog izvora i zahteva dodatnu savremenu uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    },
+    "lexicalSource": {
+      "name": "Open English WordNet 2025",
+      "url": "https://en-word.net/",
+      "license": "CC BY 4.0"
+    }
+  },
+  {
+    "word": "jolt's",
+    "slug": "jolt-possessive",
+    "level": "c1",
+    "partOfSpeech": "prisvojni oblik imenice",
+    "translations": ["truskanje"],
+    "examples": [],
+    "relatedWords": ["jolt"],
+    "collocations": [],
+    "definitionEn": "An inflected form of “jolt”.",
+    "formOf": "jolt",
+    "qualityStatus": "derived-form",
+    "usageNote": "Automatski prepoznat gramatički oblik. Srpsko značenje je nasleđeno od osnovnog oblika; oblik zahteva uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    }
+  },
+  {
+    "word": "jolts",
+    "slug": "jolts",
+    "level": "c1",
+    "partOfSpeech": "množina imenice",
+    "translations": ["truskanje"],
+    "examples": [],
+    "relatedWords": ["jolt"],
+    "collocations": [],
+    "definitionEn": "An inflected form of “jolt”.",
+    "formOf": "jolt",
+    "qualityStatus": "derived-form",
+    "usageNote": "Automatski prepoznat gramatički oblik. Srpsko značenje je nasleđeno od osnovnog oblika; oblik zahteva uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    }
+  },
+  {
+    "word": "journal",
+    "slug": "journal",
+    "level": "a2",
+    "partOfSpeech": "imenica",
+    "translations": ["novine"],
+    "examples": [
+      {
+        "en": "he reads the medical journals",
+        "attribution": "Open English WordNet 2025, CC BY 4.0"
+      }
+    ],
+    "relatedWords": ["diary", "daybook"],
+    "collocations": [],
+    "definitionEn": "the part of the axle contained by a bearing",
+    "qualityStatus": "translation-source-only",
+    "usageNote": "Srpski prevod potiče iz javnodomenskog istorijskog izvora i zahteva dodatnu savremenu uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    },
+    "lexicalSource": {
+      "name": "Open English WordNet 2025",
+      "url": "https://en-word.net/",
+      "license": "CC BY 4.0"
+    }
+  },
+  {
+    "word": "journal's",
+    "slug": "journal-possessive",
+    "level": "c1",
+    "partOfSpeech": "prisvojni oblik imenice",
+    "translations": ["novine"],
+    "examples": [],
+    "relatedWords": ["journal"],
+    "collocations": [],
+    "definitionEn": "An inflected form of “journal”.",
+    "formOf": "journal",
+    "qualityStatus": "derived-form",
+    "usageNote": "Automatski prepoznat gramatički oblik. Srpsko značenje je nasleđeno od osnovnog oblika; oblik zahteva uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    }
+  },
+  {
+    "word": "journalism",
+    "slug": "journalism",
+    "level": "a2",
+    "partOfSpeech": "imenica",
+    "translations": ["novinarstvo"],
+    "examples": [],
+    "relatedWords": ["news media"],
+    "collocations": [],
+    "definitionEn": "the profession of reporting or photographing or editing news stories for one of the media",
+    "qualityStatus": "translation-source-only",
+    "usageNote": "Srpski prevod potiče iz javnodomenskog istorijskog izvora i zahteva dodatnu savremenu uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    },
+    "lexicalSource": {
+      "name": "Open English WordNet 2025",
+      "url": "https://en-word.net/",
+      "license": "CC BY 4.0"
+    }
+  },
+  {
+    "word": "journalism's",
+    "slug": "journalism-possessive",
+    "level": "c1",
+    "partOfSpeech": "prisvojni oblik imenice",
+    "translations": ["novinarstvo"],
+    "examples": [],
+    "relatedWords": ["journalism"],
+    "collocations": [],
+    "definitionEn": "An inflected form of “journalism”.",
+    "formOf": "journalism",
+    "qualityStatus": "derived-form",
+    "usageNote": "Automatski prepoznat gramatički oblik. Srpsko značenje je nasleđeno od osnovnog oblika; oblik zahteva uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    }
+  },
+  {
+    "word": "journalisms",
+    "slug": "journalisms",
+    "level": "c1",
+    "partOfSpeech": "množina imenice",
+    "translations": ["novinarstvo"],
+    "examples": [],
+    "relatedWords": ["journalism"],
+    "collocations": [],
+    "definitionEn": "An inflected form of “journalism”.",
+    "formOf": "journalism",
+    "qualityStatus": "derived-form",
+    "usageNote": "Automatski prepoznat gramatički oblik. Srpsko značenje je nasleđeno od osnovnog oblika; oblik zahteva uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    }
+  },
+  {
+    "word": "journals",
+    "slug": "journals",
+    "level": "c1",
+    "partOfSpeech": "množina imenice",
+    "translations": ["novine"],
+    "examples": [],
+    "relatedWords": ["journal"],
+    "collocations": [],
+    "definitionEn": "An inflected form of “journal”.",
+    "formOf": "journal",
+    "qualityStatus": "derived-form",
+    "usageNote": "Automatski prepoznat gramatički oblik. Srpsko značenje je nasleđeno od osnovnog oblika; oblik zahteva uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    }
+  },
+  {
+    "word": "journey",
+    "slug": "journey",
+    "level": "a2",
+    "partOfSpeech": "glagol",
+    "translations": ["put", "putovati"],
+    "examples": [
+      {
+        "en": "travel the oceans",
+        "attribution": "Open English WordNet 2025, CC BY 4.0"
+      }
+    ],
+    "relatedWords": ["journeying", "travel"],
+    "collocations": [],
+    "definitionEn": "the act of traveling from one place to another",
+    "qualityStatus": "translation-source-only",
+    "usageNote": "Srpski prevod potiče iz javnodomenskog istorijskog izvora i zahteva dodatnu savremenu uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    },
+    "lexicalSource": {
+      "name": "Open English WordNet 2025",
+      "url": "https://en-word.net/",
+      "license": "CC BY 4.0"
+    }
+  },
+  {
+    "word": "journeyed",
+    "slug": "journeyed",
+    "level": "c1",
+    "partOfSpeech": "prošli oblik glagola",
+    "translations": ["put", "putovati"],
+    "examples": [],
+    "relatedWords": ["journey"],
+    "collocations": [],
+    "definitionEn": "An inflected form of “journey”.",
+    "formOf": "journey",
+    "qualityStatus": "derived-form",
+    "usageNote": "Automatski prepoznat gramatički oblik. Srpsko značenje je nasleđeno od osnovnog oblika; oblik zahteva uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    }
+  },
+  {
+    "word": "journeying",
+    "slug": "journeying",
+    "level": "c1",
+    "partOfSpeech": "-ing oblik glagola",
+    "translations": ["put", "putovati"],
+    "examples": [],
+    "relatedWords": ["journey"],
+    "collocations": [],
+    "definitionEn": "the act of traveling from one place to another",
+    "formOf": "journey",
+    "qualityStatus": "derived-form",
+    "usageNote": "Automatski prepoznat gramatički oblik. Srpsko značenje je nasleđeno od osnovnog oblika; oblik zahteva uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    },
+    "lexicalSource": {
+      "name": "Open English WordNet 2025",
+      "url": "https://en-word.net/",
+      "license": "CC BY 4.0"
+    }
+  },
+  {
+    "word": "journeys",
+    "slug": "journeys",
+    "level": "c1",
+    "partOfSpeech": "treće lice jednine glagola",
+    "translations": ["put", "putovati"],
+    "examples": [],
+    "relatedWords": ["journey"],
+    "collocations": [],
+    "definitionEn": "An inflected form of “journey”.",
+    "formOf": "journey",
+    "qualityStatus": "derived-form",
+    "usageNote": "Automatski prepoznat gramatički oblik. Srpsko značenje je nasleđeno od osnovnog oblika; oblik zahteva uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    }
+  },
+  {
+    "word": "jovial",
+    "slug": "jovial",
+    "level": "a2",
+    "partOfSpeech": "glagol",
+    "translations": ["jolly"],
+    "examples": [
+      {
+        "en": "when hearts were young and gay",
+        "attribution": "Open English WordNet 2025, CC BY 4.0"
+      }
+    ],
+    "relatedWords": ["gay", "jocund", "jolly", "merry", "mirthful"],
+    "collocations": [],
+    "definitionEn": "full of or showing high-spirited merriment",
+    "qualityStatus": "translation-source-only",
+    "usageNote": "Srpski prevod potiče iz javnodomenskog istorijskog izvora i zahteva dodatnu savremenu uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    },
+    "lexicalSource": {
+      "name": "Open English WordNet 2025",
+      "url": "https://en-word.net/",
+      "license": "CC BY 4.0"
+    }
+  },
+  {
+    "word": "jovialed",
+    "slug": "jovialed",
+    "level": "c1",
+    "partOfSpeech": "prošli oblik glagola",
+    "translations": ["jolly"],
+    "examples": [],
+    "relatedWords": ["jovial"],
+    "collocations": [],
+    "definitionEn": "An inflected form of “jovial”.",
+    "formOf": "jovial",
+    "qualityStatus": "derived-form",
+    "usageNote": "Automatski prepoznat gramatički oblik. Srpsko značenje je nasleđeno od osnovnog oblika; oblik zahteva uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    }
+  },
+  {
+    "word": "jovialing",
+    "slug": "jovialing",
+    "level": "c1",
+    "partOfSpeech": "-ing oblik glagola",
+    "translations": ["jolly"],
+    "examples": [],
+    "relatedWords": ["jovial"],
+    "collocations": [],
+    "definitionEn": "An inflected form of “jovial”.",
+    "formOf": "jovial",
+    "qualityStatus": "derived-form",
+    "usageNote": "Automatski prepoznat gramatički oblik. Srpsko značenje je nasleđeno od osnovnog oblika; oblik zahteva uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    }
+  },
+  {
+    "word": "jovials",
+    "slug": "jovials",
+    "level": "c1",
+    "partOfSpeech": "treće lice jednine glagola",
+    "translations": ["jolly"],
+    "examples": [],
+    "relatedWords": ["jovial"],
+    "collocations": [],
+    "definitionEn": "An inflected form of “jovial”.",
+    "formOf": "jovial",
+    "qualityStatus": "derived-form",
+    "usageNote": "Automatski prepoznat gramatički oblik. Srpsko značenje je nasleđeno od osnovnog oblika; oblik zahteva uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    }
+  },
+  {
+    "word": "joy",
+    "slug": "joy",
+    "level": "a1",
+    "partOfSpeech": "imenica",
+    "translations": ["radost"],
+    "examples": [
+      {
+        "en": "My heart was filled with joy.",
+        "sr": "Srce mi je bilo ispunjeno radošću.",
+        "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #4945663 (Hybrid) & #4983287 (Lebad)"
+      }
+    ],
+    "relatedWords": [
+      "delight",
+      "pleasure",
+      "joyousness",
+      "joyfulness",
+      "gladden"
+    ],
+    "collocations": ["with joy"],
+    "definitionEn": "something or someone that provides a source of happiness",
+    "qualityStatus": "source-backed-example",
+    "source": {
+      "name": "FreeDict English–Serbian",
+      "url": "https://github.com/freedict/fd-dictionaries",
+      "license": "GPL-2.0-or-later"
+    },
+    "lexicalSource": {
+      "name": "Open English WordNet 2025",
+      "url": "https://en-word.net/",
+      "license": "CC BY 4.0"
+    }
+  },
+  {
+    "word": "joy's",
+    "slug": "joy-possessive",
+    "level": "b1",
+    "partOfSpeech": "prisvojni oblik imenice",
+    "translations": ["radost"],
+    "examples": [],
+    "relatedWords": ["joy"],
+    "collocations": [],
+    "definitionEn": "An inflected form of “joy”.",
+    "formOf": "joy",
+    "qualityStatus": "derived-form",
+    "usageNote": "Automatski prepoznat gramatički oblik. Srpsko značenje je nasleđeno od osnovnog oblika; oblik zahteva uredničku proveru.",
+    "source": {
+      "name": "FreeDict English–Serbian",
+      "url": "https://github.com/freedict/fd-dictionaries",
+      "license": "GPL-2.0-or-later"
+    }
+  },
+  {
+    "word": "joyful",
+    "slug": "joyful",
+    "level": "a2",
+    "partOfSpeech": "pridev",
+    "translations": ["radostan"],
+    "examples": [
+      {
+        "en": "make a joyful noise",
+        "attribution": "Open English WordNet 2025, CC BY 4.0"
+      }
+    ],
+    "relatedWords": ["elated", "gleeful", "jubilant"],
+    "collocations": ["a joyful", "joyful noise"],
+    "definitionEn": "full of or producing joy",
+    "qualityStatus": "translation-source-only",
+    "usageNote": "Srpski prevod potiče iz javnodomenskog istorijskog izvora i zahteva dodatnu savremenu uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    },
+    "lexicalSource": {
+      "name": "Open English WordNet 2025",
+      "url": "https://en-word.net/",
+      "license": "CC BY 4.0"
+    }
+  },
+  {
+    "word": "joyfuler",
+    "slug": "joyfuler",
+    "level": "c1",
+    "partOfSpeech": "komparativ prideva",
+    "translations": ["radostan"],
+    "examples": [],
+    "relatedWords": ["joyful"],
+    "collocations": [],
+    "definitionEn": "An inflected form of “joyful”.",
+    "formOf": "joyful",
+    "qualityStatus": "derived-form",
+    "usageNote": "Automatski prepoznat gramatički oblik. Srpsko značenje je nasleđeno od osnovnog oblika; oblik zahteva uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    }
+  },
+  {
+    "word": "joyfulest",
+    "slug": "joyfulest",
+    "level": "c1",
+    "partOfSpeech": "superlativ prideva",
+    "translations": ["radostan"],
+    "examples": [],
+    "relatedWords": ["joyful"],
+    "collocations": [],
+    "definitionEn": "An inflected form of “joyful”.",
+    "formOf": "joyful",
+    "qualityStatus": "derived-form",
+    "usageNote": "Automatski prepoznat gramatički oblik. Srpsko značenje je nasleđeno od osnovnog oblika; oblik zahteva uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    }
+  },
+  {
+    "word": "joys",
+    "slug": "joys",
+    "level": "b1",
+    "partOfSpeech": "množina imenice",
+    "translations": ["radost"],
+    "examples": [],
+    "relatedWords": ["joy"],
+    "collocations": [],
+    "definitionEn": "An inflected form of “joy”.",
+    "formOf": "joy",
+    "qualityStatus": "derived-form",
+    "usageNote": "Automatski prepoznat gramatički oblik. Srpsko značenje je nasleđeno od osnovnog oblika; oblik zahteva uredničku proveru.",
+    "source": {
+      "name": "FreeDict English–Serbian",
+      "url": "https://github.com/freedict/fd-dictionaries",
+      "license": "GPL-2.0-or-later"
+    }
+  },
+  {
+    "word": "jubilation",
+    "slug": "jubilation",
+    "level": "a2",
+    "partOfSpeech": "imenica",
+    "translations": ["radovanje"],
+    "examples": [],
+    "relatedWords": [
+      "exultation",
+      "rejoicing",
+      "celebration",
+      "jubilance",
+      "jubilancy"
+    ],
+    "collocations": [],
+    "definitionEn": "the utterance of sounds expressing great joy",
+    "qualityStatus": "translation-source-only",
+    "usageNote": "Srpski prevod potiče iz javnodomenskog istorijskog izvora i zahteva dodatnu savremenu uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    },
+    "lexicalSource": {
+      "name": "Open English WordNet 2025",
+      "url": "https://en-word.net/",
+      "license": "CC BY 4.0"
+    }
+  },
+  {
+    "word": "jubilation's",
+    "slug": "jubilation-possessive",
+    "level": "c1",
+    "partOfSpeech": "prisvojni oblik imenice",
+    "translations": ["radovanje"],
+    "examples": [],
+    "relatedWords": ["jubilation"],
+    "collocations": [],
+    "definitionEn": "An inflected form of “jubilation”.",
+    "formOf": "jubilation",
+    "qualityStatus": "derived-form",
+    "usageNote": "Automatski prepoznat gramatički oblik. Srpsko značenje je nasleđeno od osnovnog oblika; oblik zahteva uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    }
+  },
+  {
+    "word": "jubilations",
+    "slug": "jubilations",
+    "level": "c1",
+    "partOfSpeech": "množina imenice",
+    "translations": ["radovanje"],
+    "examples": [],
+    "relatedWords": ["jubilation"],
+    "collocations": [],
+    "definitionEn": "An inflected form of “jubilation”.",
+    "formOf": "jubilation",
+    "qualityStatus": "derived-form",
+    "usageNote": "Automatski prepoznat gramatički oblik. Srpsko značenje je nasleđeno od osnovnog oblika; oblik zahteva uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    }
+  },
+  {
+    "word": "judge",
+    "slug": "judge",
+    "level": "a1",
+    "partOfSpeech": "glagol",
+    "translations": ["sudac", "sudija", "suditi"],
+    "examples": [
+      {
+        "en": "The judge banged his gavel.",
+        "sr": "Sudija je lupio čekićem.",
+        "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #2544030 (CK) & #6984965 (dzoja)"
+      }
+    ],
+    "relatedWords": [
+      "evaluator",
+      "justice",
+      "jurist",
+      "evaluate",
+      "pass judgment"
+    ],
+    "collocations": ["the judge", "judge banged"],
+    "definitionEn": "an authority who is able to estimate worth or quality",
+    "qualityStatus": "source-backed-example",
+    "source": {
+      "name": "FreeDict English–Serbian",
+      "url": "https://github.com/freedict/fd-dictionaries",
+      "license": "GPL-2.0-or-later"
+    },
+    "lexicalSource": {
+      "name": "Open English WordNet 2025",
+      "url": "https://en-word.net/",
+      "license": "CC BY 4.0"
+    }
+  },
+  {
+    "word": "judged",
+    "slug": "judged",
+    "level": "b1",
+    "partOfSpeech": "prošli oblik glagola",
+    "translations": ["sudac", "sudija", "suditi"],
+    "examples": [],
+    "relatedWords": ["judge"],
+    "collocations": [],
+    "definitionEn": "An inflected form of “judge”.",
+    "formOf": "judge",
+    "qualityStatus": "derived-form",
+    "usageNote": "Automatski prepoznat gramatički oblik. Srpsko značenje je nasleđeno od osnovnog oblika; oblik zahteva uredničku proveru.",
+    "source": {
+      "name": "FreeDict English–Serbian",
+      "url": "https://github.com/freedict/fd-dictionaries",
+      "license": "GPL-2.0-or-later"
+    }
+  },
+  {
+    "word": "judges",
+    "slug": "judges",
+    "level": "b1",
+    "partOfSpeech": "treće lice jednine glagola",
+    "translations": ["sudac", "sudija", "suditi"],
+    "examples": [],
+    "relatedWords": ["judge"],
+    "collocations": [],
+    "definitionEn": "An inflected form of “judge”.",
+    "formOf": "judge",
+    "qualityStatus": "derived-form",
+    "usageNote": "Automatski prepoznat gramatički oblik. Srpsko značenje je nasleđeno od osnovnog oblika; oblik zahteva uredničku proveru.",
+    "source": {
+      "name": "FreeDict English–Serbian",
+      "url": "https://github.com/freedict/fd-dictionaries",
+      "license": "GPL-2.0-or-later"
+    }
+  },
+  {
+    "word": "judging",
+    "slug": "judging",
+    "level": "b1",
+    "partOfSpeech": "-ing oblik glagola",
+    "translations": ["sudac", "sudija", "suditi"],
+    "examples": [],
+    "relatedWords": ["judge"],
+    "collocations": [],
+    "definitionEn": "the cognitive process of reaching a decision or drawing conclusions",
+    "formOf": "judge",
+    "qualityStatus": "derived-form",
+    "usageNote": "Automatski prepoznat gramatički oblik. Srpsko značenje je nasleđeno od osnovnog oblika; oblik zahteva uredničku proveru.",
+    "source": {
+      "name": "FreeDict English–Serbian",
+      "url": "https://github.com/freedict/fd-dictionaries",
+      "license": "GPL-2.0-or-later"
+    },
+    "lexicalSource": {
+      "name": "Open English WordNet 2025",
+      "url": "https://en-word.net/",
+      "license": "CC BY 4.0"
+    }
+  },
+  {
+    "word": "judgment",
+    "slug": "judgment",
+    "level": "a1",
+    "partOfSpeech": "imenica",
+    "translations": ["sudjenje"],
+    "examples": [
+      {
+        "en": "Does Tom trust your judgment?",
+        "sr": "Da li Tom veruje tvojoj proceni?",
+        "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #8838804 (CK) & #8869963 (Lebad)"
+      }
+    ],
+    "relatedWords": [
+      "judgement",
+      "assessment",
+      "judicial decision",
+      "sound judgment",
+      "sound judgement"
+    ],
+    "collocations": ["your judgment"],
+    "definitionEn": "the act of judging or assessing a person or situation or event",
+    "qualityStatus": "source-backed-example",
+    "usageNote": "Srpski prevod potiče iz javnodomenskog istorijskog izvora i zahteva dodatnu savremenu uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    },
+    "lexicalSource": {
+      "name": "Open English WordNet 2025",
+      "url": "https://en-word.net/",
+      "license": "CC BY 4.0"
+    }
+  },
+  {
+    "word": "judgment's",
+    "slug": "judgment-possessive",
+    "level": "b1",
+    "partOfSpeech": "prisvojni oblik imenice",
+    "translations": ["sudjenje"],
+    "examples": [],
+    "relatedWords": ["judgment"],
+    "collocations": [],
+    "definitionEn": "An inflected form of “judgment”.",
+    "formOf": "judgment",
+    "qualityStatus": "derived-form",
+    "usageNote": "Automatski prepoznat gramatički oblik. Srpsko značenje je nasleđeno od osnovnog oblika; oblik zahteva uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    }
+  },
+  {
+    "word": "judgments",
+    "slug": "judgments",
+    "level": "b1",
+    "partOfSpeech": "množina imenice",
+    "translations": ["sudjenje"],
+    "examples": [],
+    "relatedWords": ["judgment"],
+    "collocations": [],
+    "definitionEn": "An inflected form of “judgment”.",
+    "formOf": "judgment",
+    "qualityStatus": "derived-form",
+    "usageNote": "Automatski prepoznat gramatički oblik. Srpsko značenje je nasleđeno od osnovnog oblika; oblik zahteva uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    }
+  },
+  {
+    "word": "judicial",
+    "slug": "judicial",
+    "level": "a2",
+    "partOfSpeech": "pridev",
+    "translations": ["sudski"],
+    "examples": [
+      {
+        "en": "discriminative censure",
+        "attribution": "Open English WordNet 2025, CC BY 4.0"
+      }
+    ],
+    "relatedWords": ["discriminative", "juridical", "juridic"],
+    "collocations": [],
+    "definitionEn": "expressing careful judgment",
+    "qualityStatus": "translation-source-only",
+    "usageNote": "Srpski prevod potiče iz javnodomenskog istorijskog izvora i zahteva dodatnu savremenu uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    },
+    "lexicalSource": {
+      "name": "Open English WordNet 2025",
+      "url": "https://en-word.net/",
+      "license": "CC BY 4.0"
+    }
+  },
+  {
+    "word": "judicialer",
+    "slug": "judicialer",
+    "level": "c1",
+    "partOfSpeech": "komparativ prideva",
+    "translations": ["sudski"],
+    "examples": [],
+    "relatedWords": ["judicial"],
+    "collocations": [],
+    "definitionEn": "An inflected form of “judicial”.",
+    "formOf": "judicial",
+    "qualityStatus": "derived-form",
+    "usageNote": "Automatski prepoznat gramatički oblik. Srpsko značenje je nasleđeno od osnovnog oblika; oblik zahteva uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    }
+  },
+  {
+    "word": "judicialest",
+    "slug": "judicialest",
+    "level": "c1",
+    "partOfSpeech": "superlativ prideva",
+    "translations": ["sudski"],
+    "examples": [],
+    "relatedWords": ["judicial"],
+    "collocations": [],
+    "definitionEn": "An inflected form of “judicial”.",
+    "formOf": "judicial",
+    "qualityStatus": "derived-form",
+    "usageNote": "Automatski prepoznat gramatički oblik. Srpsko značenje je nasleđeno od osnovnog oblika; oblik zahteva uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    }
+  },
+  {
+    "word": "jug",
+    "slug": "jug",
+    "level": "a2",
+    "partOfSpeech": "imenica",
+    "translations": ["testija"],
+    "examples": [
+      {
+        "en": "jug the rabbit",
+        "attribution": "Open English WordNet 2025, CC BY 4.0"
+      }
+    ],
+    "relatedWords": ["jugful", "imprison", "incarcerate", "lag", "immure"],
+    "collocations": ["jug the"],
+    "definitionEn": "a large bottle with a narrow mouth",
+    "qualityStatus": "translation-source-only",
+    "usageNote": "Srpski prevod potiče iz javnodomenskog istorijskog izvora i zahteva dodatnu savremenu uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    },
+    "lexicalSource": {
+      "name": "Open English WordNet 2025",
+      "url": "https://en-word.net/",
+      "license": "CC BY 4.0"
+    }
+  },
+  {
+    "word": "jug's",
+    "slug": "jug-possessive",
+    "level": "c1",
+    "partOfSpeech": "prisvojni oblik imenice",
+    "translations": ["testija"],
+    "examples": [],
+    "relatedWords": ["jug"],
+    "collocations": [],
+    "definitionEn": "An inflected form of “jug”.",
+    "formOf": "jug",
+    "qualityStatus": "derived-form",
+    "usageNote": "Automatski prepoznat gramatički oblik. Srpsko značenje je nasleđeno od osnovnog oblika; oblik zahteva uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    }
+  },
+  {
+    "word": "jugs",
+    "slug": "jugs",
+    "level": "c1",
+    "partOfSpeech": "množina imenice",
+    "translations": ["testija"],
+    "examples": [],
+    "relatedWords": ["jug"],
+    "collocations": [],
+    "definitionEn": "An inflected form of “jug”.",
+    "formOf": "jug",
+    "qualityStatus": "derived-form",
+    "usageNote": "Automatski prepoznat gramatički oblik. Srpsko značenje je nasleđeno od osnovnog oblika; oblik zahteva uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    }
+  },
+  {
+    "word": "juice",
+    "slug": "juice",
+    "level": "a1",
+    "partOfSpeech": "imenica",
+    "translations": ["sok"],
+    "examples": [
+      {
+        "en": "I want more juice.",
+        "sr": "Hoću još soka.",
+        "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #9201015 (CK) & #12405098 (Lebad)"
+      }
+    ],
+    "relatedWords": ["succus"],
+    "collocations": ["more juice"],
+    "definitionEn": "any of several liquids of the body",
+    "qualityStatus": "source-backed-example",
+    "usageNote": "Srpski prevod potiče iz javnodomenskog istorijskog izvora i zahteva dodatnu savremenu uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    },
+    "lexicalSource": {
+      "name": "Open English WordNet 2025",
+      "url": "https://en-word.net/",
+      "license": "CC BY 4.0"
+    }
+  },
+  {
+    "word": "juice's",
+    "slug": "juice-possessive",
+    "level": "b1",
+    "partOfSpeech": "prisvojni oblik imenice",
+    "translations": ["sok"],
+    "examples": [],
+    "relatedWords": ["juice"],
+    "collocations": [],
+    "definitionEn": "An inflected form of “juice”.",
+    "formOf": "juice",
+    "qualityStatus": "derived-form",
+    "usageNote": "Automatski prepoznat gramatički oblik. Srpsko značenje je nasleđeno od osnovnog oblika; oblik zahteva uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    }
+  },
+  {
+    "word": "juices",
+    "slug": "juices",
+    "level": "b1",
+    "partOfSpeech": "množina imenice",
+    "translations": ["sok"],
+    "examples": [],
+    "relatedWords": ["juice"],
+    "collocations": [],
+    "definitionEn": "An inflected form of “juice”.",
+    "formOf": "juice",
+    "qualityStatus": "derived-form",
+    "usageNote": "Automatski prepoznat gramatički oblik. Srpsko značenje je nasleđeno od osnovnog oblika; oblik zahteva uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    }
+  },
+  {
+    "word": "jujube",
+    "slug": "jujube",
+    "level": "a2",
+    "partOfSpeech": "imenica",
+    "translations": ["sirka"],
+    "examples": [],
+    "relatedWords": [
+      "chinese date",
+      "chinese jujube",
+      "jujube bush",
+      "christ's-thorn",
+      "jerusalem thorn"
+    ],
+    "collocations": [],
+    "definitionEn": "chewy fruit-flavored jellied candy (sometimes medicated to soothe a sore throat)",
+    "qualityStatus": "translation-source-only",
+    "usageNote": "Srpski prevod potiče iz javnodomenskog istorijskog izvora i zahteva dodatnu savremenu uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    },
+    "lexicalSource": {
+      "name": "Open English WordNet 2025",
+      "url": "https://en-word.net/",
+      "license": "CC BY 4.0"
+    }
+  },
+  {
+    "word": "jujube's",
+    "slug": "jujube-possessive",
+    "level": "c1",
+    "partOfSpeech": "prisvojni oblik imenice",
+    "translations": ["sirka"],
+    "examples": [],
+    "relatedWords": ["jujube"],
+    "collocations": [],
+    "definitionEn": "An inflected form of “jujube”.",
+    "formOf": "jujube",
+    "qualityStatus": "derived-form",
+    "usageNote": "Automatski prepoznat gramatički oblik. Srpsko značenje je nasleđeno od osnovnog oblika; oblik zahteva uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    }
+  },
+  {
+    "word": "jujubes",
+    "slug": "jujubes",
+    "level": "c1",
+    "partOfSpeech": "množina imenice",
+    "translations": ["sirka"],
+    "examples": [],
+    "relatedWords": ["jujube"],
+    "collocations": [],
+    "definitionEn": "An inflected form of “jujube”.",
+    "formOf": "jujube",
+    "qualityStatus": "derived-form",
+    "usageNote": "Automatski prepoznat gramatički oblik. Srpsko značenje je nasleđeno od osnovnog oblika; oblik zahteva uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    }
+  },
+  {
+    "word": "julies",
+    "slug": "julies",
+    "level": "b1",
+    "partOfSpeech": "množina imenice",
+    "translations": ["jul", "srpanj", "juli"],
+    "examples": [],
+    "relatedWords": ["july"],
+    "collocations": [],
+    "definitionEn": "An inflected form of “july”.",
+    "formOf": "july",
+    "qualityStatus": "derived-form",
+    "usageNote": "Automatski prepoznat gramatički oblik. Srpsko značenje je nasleđeno od osnovnog oblika; oblik zahteva uredničku proveru.",
+    "source": {
+      "name": "FreeDict English–Serbian",
+      "url": "https://github.com/freedict/fd-dictionaries",
+      "license": "GPL-2.0-or-later"
+    }
+  },
+  {
+    "word": "july",
+    "slug": "july",
+    "level": "a1",
+    "partOfSpeech": "imenica",
+    "translations": ["jul", "srpanj", "juli"],
+    "examples": [
+      {
+        "en": "The months with the most rain are May, June, July and August.",
+        "sr": "Meseci sa najviše kiše su maj, jun, jul i avgust.",
+        "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #4212807 (CK) & #4246579 (Lebad)"
+      }
+    ],
+    "relatedWords": [],
+    "collocations": ["june july", "july and"],
+    "definitionEn": "the month following June and preceding August",
+    "qualityStatus": "source-backed-example",
+    "source": {
+      "name": "FreeDict English–Serbian",
+      "url": "https://github.com/freedict/fd-dictionaries",
+      "license": "GPL-2.0-or-later"
+    },
+    "lexicalSource": {
+      "name": "Open English WordNet 2025",
+      "url": "https://en-word.net/",
+      "license": "CC BY 4.0"
+    }
+  },
+  {
+    "word": "july's",
+    "slug": "july-possessive",
+    "level": "b1",
+    "partOfSpeech": "prisvojni oblik imenice",
+    "translations": ["jul", "srpanj", "juli"],
+    "examples": [],
+    "relatedWords": ["july"],
+    "collocations": [],
+    "definitionEn": "An inflected form of “july”.",
+    "formOf": "july",
+    "qualityStatus": "derived-form",
+    "usageNote": "Automatski prepoznat gramatički oblik. Srpsko značenje je nasleđeno od osnovnog oblika; oblik zahteva uredničku proveru.",
+    "source": {
+      "name": "FreeDict English–Serbian",
+      "url": "https://github.com/freedict/fd-dictionaries",
+      "license": "GPL-2.0-or-later"
+    }
+  },
+  {
+    "word": "jump",
+    "slug": "jump",
+    "level": "pre-a1",
+    "partOfSpeech": "imenica",
+    "translations": ["skok"],
+    "examples": [
+      {
+        "en": "Jump.",
+        "sr": "Skoči.",
+        "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #631038 (Shishir) & #8830022 (Lebad)"
+      }
+    ],
+    "relatedWords": ["jumping", "parachuting", "startle", "start", "leap"],
+    "collocations": [],
+    "definitionEn": "the act of jumping; propelling yourself off the ground",
+    "qualityStatus": "source-backed-example",
+    "usageNote": "Srpski prevod potiče iz javnodomenskog istorijskog izvora i zahteva dodatnu savremenu uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    },
+    "lexicalSource": {
+      "name": "Open English WordNet 2025",
+      "url": "https://en-word.net/",
+      "license": "CC BY 4.0"
+    }
+  },
+  {
+    "word": "jump's",
+    "slug": "jump-possessive",
+    "level": "b1",
+    "partOfSpeech": "prisvojni oblik imenice",
+    "translations": ["skok"],
+    "examples": [],
+    "relatedWords": ["jump"],
+    "collocations": [],
+    "definitionEn": "An inflected form of “jump”.",
+    "formOf": "jump",
+    "qualityStatus": "derived-form",
+    "usageNote": "Automatski prepoznat gramatički oblik. Srpsko značenje je nasleđeno od osnovnog oblika; oblik zahteva uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    }
+  },
+  {
+    "word": "jumps",
+    "slug": "jumps",
+    "level": "b1",
+    "partOfSpeech": "množina imenice",
+    "translations": ["skok"],
+    "examples": [],
+    "relatedWords": ["jump"],
+    "collocations": [],
+    "definitionEn": "An inflected form of “jump”.",
+    "formOf": "jump",
+    "qualityStatus": "derived-form",
+    "usageNote": "Automatski prepoznat gramatički oblik. Srpsko značenje je nasleđeno od osnovnog oblika; oblik zahteva uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    }
+  },
+  {
+    "word": "june",
+    "slug": "june",
+    "level": "a1",
+    "partOfSpeech": "imenica",
+    "translations": ["jun", "lispanj"],
+    "examples": [
+      {
+        "en": "Rainy season begins in June.",
+        "sr": "Kišna sezona počinje u junu.",
+        "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #4211981 (CK) & #4246592 (Lebad)"
+      }
+    ],
+    "relatedWords": [],
+    "collocations": ["in june"],
+    "definitionEn": "the month following May and preceding July",
+    "qualityStatus": "source-backed-example",
+    "source": {
+      "name": "FreeDict English–Serbian",
+      "url": "https://github.com/freedict/fd-dictionaries",
+      "license": "GPL-2.0-or-later"
+    },
+    "lexicalSource": {
+      "name": "Open English WordNet 2025",
+      "url": "https://en-word.net/",
+      "license": "CC BY 4.0"
+    }
+  },
+  {
+    "word": "june's",
+    "slug": "june-possessive",
+    "level": "b1",
+    "partOfSpeech": "prisvojni oblik imenice",
+    "translations": ["jun", "lispanj"],
+    "examples": [],
+    "relatedWords": ["june"],
+    "collocations": [],
+    "definitionEn": "An inflected form of “june”.",
+    "formOf": "june",
+    "qualityStatus": "derived-form",
+    "usageNote": "Automatski prepoznat gramatički oblik. Srpsko značenje je nasleđeno od osnovnog oblika; oblik zahteva uredničku proveru.",
+    "source": {
+      "name": "FreeDict English–Serbian",
+      "url": "https://github.com/freedict/fd-dictionaries",
+      "license": "GPL-2.0-or-later"
+    }
+  },
+  {
+    "word": "junes",
+    "slug": "junes",
+    "level": "b1",
+    "partOfSpeech": "množina imenice",
+    "translations": ["jun", "lispanj"],
+    "examples": [],
+    "relatedWords": ["june"],
+    "collocations": [],
+    "definitionEn": "An inflected form of “june”.",
+    "formOf": "june",
+    "qualityStatus": "derived-form",
+    "usageNote": "Automatski prepoznat gramatički oblik. Srpsko značenje je nasleđeno od osnovnog oblika; oblik zahteva uredničku proveru.",
+    "source": {
+      "name": "FreeDict English–Serbian",
+      "url": "https://github.com/freedict/fd-dictionaries",
+      "license": "GPL-2.0-or-later"
+    }
+  },
+  {
+    "word": "junior",
+    "slug": "junior",
+    "level": "a2",
+    "partOfSpeech": "pridev",
+    "translations": ["mladji"],
+    "examples": [
+      {
+        "en": "the junior class",
+        "attribution": "Open English WordNet 2025, CC BY 4.0"
+      }
+    ],
+    "relatedWords": ["third-year", "next-to-last", "younger", "jr.", "jr"],
+    "collocations": ["the junior", "junior class"],
+    "definitionEn": "used of the third or next to final year in United States high school or college",
+    "qualityStatus": "translation-source-only",
+    "usageNote": "Srpski prevod potiče iz javnodomenskog istorijskog izvora i zahteva dodatnu savremenu uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    },
+    "lexicalSource": {
+      "name": "Open English WordNet 2025",
+      "url": "https://en-word.net/",
+      "license": "CC BY 4.0"
+    }
+  },
+  {
+    "word": "juniorer",
+    "slug": "juniorer",
+    "level": "c1",
+    "partOfSpeech": "komparativ prideva",
+    "translations": ["mladji"],
+    "examples": [],
+    "relatedWords": ["junior"],
+    "collocations": [],
+    "definitionEn": "An inflected form of “junior”.",
+    "formOf": "junior",
+    "qualityStatus": "derived-form",
+    "usageNote": "Automatski prepoznat gramatički oblik. Srpsko značenje je nasleđeno od osnovnog oblika; oblik zahteva uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    }
+  },
+  {
+    "word": "juniorest",
+    "slug": "juniorest",
+    "level": "c1",
+    "partOfSpeech": "superlativ prideva",
+    "translations": ["mladji"],
+    "examples": [],
+    "relatedWords": ["junior"],
+    "collocations": [],
+    "definitionEn": "An inflected form of “junior”.",
+    "formOf": "junior",
+    "qualityStatus": "derived-form",
+    "usageNote": "Automatski prepoznat gramatički oblik. Srpsko značenje je nasleđeno od osnovnog oblika; oblik zahteva uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    }
+  },
+  {
+    "word": "juniper",
+    "slug": "juniper",
+    "level": "a2",
+    "partOfSpeech": "imenica",
+    "translations": ["borovica"],
+    "examples": [],
+    "relatedWords": [
+      "retem",
+      "raetam",
+      "juniper bush",
+      "retama raetam",
+      "genista raetam"
+    ],
+    "collocations": [],
+    "definitionEn": "desert shrub of Syria and Arabia having small white flowers; constitutes the juniper of the Old Testament; sometimes placed in genus Genista",
+    "qualityStatus": "translation-source-only",
+    "usageNote": "Srpski prevod potiče iz javnodomenskog istorijskog izvora i zahteva dodatnu savremenu uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    },
+    "lexicalSource": {
+      "name": "Open English WordNet 2025",
+      "url": "https://en-word.net/",
+      "license": "CC BY 4.0"
+    }
+  },
+  {
+    "word": "juniper's",
+    "slug": "juniper-possessive",
+    "level": "c1",
+    "partOfSpeech": "prisvojni oblik imenice",
+    "translations": ["borovica"],
+    "examples": [],
+    "relatedWords": ["juniper"],
+    "collocations": [],
+    "definitionEn": "An inflected form of “juniper”.",
+    "formOf": "juniper",
+    "qualityStatus": "derived-form",
+    "usageNote": "Automatski prepoznat gramatički oblik. Srpsko značenje je nasleđeno od osnovnog oblika; oblik zahteva uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    }
+  },
+  {
+    "word": "junipers",
+    "slug": "junipers",
+    "level": "c1",
+    "partOfSpeech": "množina imenice",
+    "translations": ["borovica"],
+    "examples": [],
+    "relatedWords": ["juniper"],
+    "collocations": [],
+    "definitionEn": "An inflected form of “juniper”.",
+    "formOf": "juniper",
+    "qualityStatus": "derived-form",
+    "usageNote": "Automatski prepoznat gramatički oblik. Srpsko značenje je nasleđeno od osnovnog oblika; oblik zahteva uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    }
+  },
+  {
+    "word": "juries",
+    "slug": "juries",
+    "level": "b1",
+    "partOfSpeech": "množina imenice",
+    "translations": ["porota"],
+    "examples": [],
+    "relatedWords": ["jury"],
+    "collocations": [],
+    "definitionEn": "An inflected form of “jury”.",
+    "formOf": "jury",
+    "qualityStatus": "derived-form",
+    "usageNote": "Automatski prepoznat gramatički oblik. Srpsko značenje je nasleđeno od osnovnog oblika; oblik zahteva uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    }
+  },
+  {
+    "word": "jurisprudence",
+    "slug": "jurisprudence",
+    "level": "a2",
+    "partOfSpeech": "imenica",
+    "translations": ["pravo"],
+    "examples": [
+      {
+        "en": "civilization presupposes respect for the law",
+        "attribution": "Open English WordNet 2025, CC BY 4.0"
+      }
+    ],
+    "relatedWords": ["law", "legal philosophy"],
+    "collocations": [],
+    "definitionEn": "the branch of philosophy concerned with the law and the principles that lead courts to make the decisions they do",
+    "qualityStatus": "translation-source-only",
+    "usageNote": "Srpski prevod potiče iz javnodomenskog istorijskog izvora i zahteva dodatnu savremenu uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    },
+    "lexicalSource": {
+      "name": "Open English WordNet 2025",
+      "url": "https://en-word.net/",
+      "license": "CC BY 4.0"
+    }
+  },
+  {
+    "word": "jurisprudence's",
+    "slug": "jurisprudence-possessive",
+    "level": "c1",
+    "partOfSpeech": "prisvojni oblik imenice",
+    "translations": ["pravo"],
+    "examples": [],
+    "relatedWords": ["jurisprudence"],
+    "collocations": [],
+    "definitionEn": "An inflected form of “jurisprudence”.",
+    "formOf": "jurisprudence",
+    "qualityStatus": "derived-form",
+    "usageNote": "Automatski prepoznat gramatički oblik. Srpsko značenje je nasleđeno od osnovnog oblika; oblik zahteva uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    }
+  },
+  {
+    "word": "jurisprudences",
+    "slug": "jurisprudences",
+    "level": "c1",
+    "partOfSpeech": "množina imenice",
+    "translations": ["pravo"],
+    "examples": [],
+    "relatedWords": ["jurisprudence"],
+    "collocations": [],
+    "definitionEn": "An inflected form of “jurisprudence”.",
+    "formOf": "jurisprudence",
+    "qualityStatus": "derived-form",
+    "usageNote": "Automatski prepoznat gramatički oblik. Srpsko značenje je nasleđeno od osnovnog oblika; oblik zahteva uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    }
+  },
+  {
+    "word": "jurist",
+    "slug": "jurist",
+    "level": "a2",
+    "partOfSpeech": "imenica",
+    "translations": ["pravnik"],
+    "examples": [],
+    "relatedWords": ["judge", "justice", "legal expert"],
+    "collocations": [],
+    "definitionEn": "a public official authorized to decide questions brought before a court of justice",
+    "qualityStatus": "translation-source-only",
+    "usageNote": "Srpski prevod potiče iz javnodomenskog istorijskog izvora i zahteva dodatnu savremenu uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    },
+    "lexicalSource": {
+      "name": "Open English WordNet 2025",
+      "url": "https://en-word.net/",
+      "license": "CC BY 4.0"
+    }
+  },
+  {
+    "word": "jurist's",
+    "slug": "jurist-possessive",
+    "level": "c1",
+    "partOfSpeech": "prisvojni oblik imenice",
+    "translations": ["pravnik"],
+    "examples": [],
+    "relatedWords": ["jurist"],
+    "collocations": [],
+    "definitionEn": "An inflected form of “jurist”.",
+    "formOf": "jurist",
+    "qualityStatus": "derived-form",
+    "usageNote": "Automatski prepoznat gramatički oblik. Srpsko značenje je nasleđeno od osnovnog oblika; oblik zahteva uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    }
+  },
+  {
+    "word": "jurists",
+    "slug": "jurists",
+    "level": "c1",
+    "partOfSpeech": "množina imenice",
+    "translations": ["pravnik"],
+    "examples": [],
+    "relatedWords": ["jurist"],
+    "collocations": [],
+    "definitionEn": "An inflected form of “jurist”.",
+    "formOf": "jurist",
+    "qualityStatus": "derived-form",
+    "usageNote": "Automatski prepoznat gramatički oblik. Srpsko značenje je nasleđeno od osnovnog oblika; oblik zahteva uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    }
+  },
+  {
+    "word": "juror",
+    "slug": "juror",
+    "level": "a2",
+    "partOfSpeech": "imenica",
+    "translations": ["porotnik"],
+    "examples": [],
+    "relatedWords": [],
+    "collocations": [],
+    "definitionEn": "someone who serves (or waits to be called to serve) on a jury",
+    "qualityStatus": "translation-source-only",
+    "usageNote": "Srpski prevod potiče iz javnodomenskog istorijskog izvora i zahteva dodatnu savremenu uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    },
+    "lexicalSource": {
+      "name": "Open English WordNet 2025",
+      "url": "https://en-word.net/",
+      "license": "CC BY 4.0"
+    }
+  },
+  {
+    "word": "juror's",
+    "slug": "juror-possessive",
+    "level": "c1",
+    "partOfSpeech": "prisvojni oblik imenice",
+    "translations": ["porotnik"],
+    "examples": [],
+    "relatedWords": ["juror"],
+    "collocations": [],
+    "definitionEn": "An inflected form of “juror”.",
+    "formOf": "juror",
+    "qualityStatus": "derived-form",
+    "usageNote": "Automatski prepoznat gramatički oblik. Srpsko značenje je nasleđeno od osnovnog oblika; oblik zahteva uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    }
+  },
+  {
+    "word": "jurors",
+    "slug": "jurors",
+    "level": "c1",
+    "partOfSpeech": "množina imenice",
+    "translations": ["porotnik"],
+    "examples": [],
+    "relatedWords": ["juror"],
+    "collocations": [],
+    "definitionEn": "An inflected form of “juror”.",
+    "formOf": "juror",
+    "qualityStatus": "derived-form",
+    "usageNote": "Automatski prepoznat gramatički oblik. Srpsko značenje je nasleđeno od osnovnog oblika; oblik zahteva uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    }
+  },
+  {
+    "word": "jury",
+    "slug": "jury",
+    "level": "a1",
+    "partOfSpeech": "imenica",
+    "translations": ["porota"],
+    "examples": [
+      {
+        "en": "The jury found the man guilty of murder.",
+        "sr": "Sudija je osudio čoveka krivim za ubistvo.",
+        "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #2163160 (Source_VOA) & #4967494 (Lebad)"
+      }
+    ],
+    "relatedWords": ["panel"],
+    "collocations": ["the jury", "jury found"],
+    "definitionEn": "a body of citizens sworn to give a true verdict according to the evidence presented in a court of law",
+    "qualityStatus": "source-backed-example",
+    "usageNote": "Srpski prevod potiče iz javnodomenskog istorijskog izvora i zahteva dodatnu savremenu uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    },
+    "lexicalSource": {
+      "name": "Open English WordNet 2025",
+      "url": "https://en-word.net/",
+      "license": "CC BY 4.0"
+    }
+  },
+  {
+    "word": "jury's",
+    "slug": "jury-possessive",
+    "level": "b1",
+    "partOfSpeech": "prisvojni oblik imenice",
+    "translations": ["porota"],
+    "examples": [],
+    "relatedWords": ["jury"],
+    "collocations": [],
+    "definitionEn": "An inflected form of “jury”.",
+    "formOf": "jury",
+    "qualityStatus": "derived-form",
+    "usageNote": "Automatski prepoznat gramatički oblik. Srpsko značenje je nasleđeno od osnovnog oblika; oblik zahteva uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    }
+  },
+  {
+    "word": "just",
+    "slug": "just",
+    "level": "pre-a1",
+    "partOfSpeech": "prilog",
+    "translations": ["uphvo"],
+    "examples": [
+      {
+        "en": "Just swim.",
+        "sr": "Samo plivaj.",
+        "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #5576193 (CK) & #8844203 (Lebad)"
+      }
+    ],
+    "relatedWords": ["fair", "equitable", "good", "upright", "barely"],
+    "collocations": ["just swim"],
+    "definitionEn": "free from favoritism or self-interest or bias or deception; conforming with established standards or rules",
+    "qualityStatus": "source-backed-example",
+    "usageNote": "Srpski prevod potiče iz javnodomenskog istorijskog izvora i zahteva dodatnu savremenu uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    },
+    "lexicalSource": {
+      "name": "Open English WordNet 2025",
+      "url": "https://en-word.net/",
+      "license": "CC BY 4.0"
+    }
+  },
+  {
+    "word": "justice",
+    "slug": "justice",
+    "level": "a2",
+    "partOfSpeech": "imenica",
+    "translations": ["pravda"],
+    "examples": [],
+    "relatedWords": [
+      "justness",
+      "department of justice",
+      "justice department",
+      "doj",
+      "judge"
+    ],
+    "collocations": [],
+    "definitionEn": "judgment involved in the determination of rights and the assignment of rewards and punishments",
+    "qualityStatus": "translation-source-only",
+    "usageNote": "Srpski prevod potiče iz javnodomenskog istorijskog izvora i zahteva dodatnu savremenu uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    },
+    "lexicalSource": {
+      "name": "Open English WordNet 2025",
+      "url": "https://en-word.net/",
+      "license": "CC BY 4.0"
+    }
+  },
+  {
+    "word": "justice's",
+    "slug": "justice-possessive",
+    "level": "c1",
+    "partOfSpeech": "prisvojni oblik imenice",
+    "translations": ["pravda"],
+    "examples": [],
+    "relatedWords": ["justice"],
+    "collocations": [],
+    "definitionEn": "An inflected form of “justice”.",
+    "formOf": "justice",
+    "qualityStatus": "derived-form",
+    "usageNote": "Automatski prepoznat gramatički oblik. Srpsko značenje je nasleđeno od osnovnog oblika; oblik zahteva uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    }
+  },
+  {
+    "word": "justices",
+    "slug": "justices",
+    "level": "c1",
+    "partOfSpeech": "množina imenice",
+    "translations": ["pravda"],
+    "examples": [],
+    "relatedWords": ["justice"],
+    "collocations": [],
+    "definitionEn": "An inflected form of “justice”.",
+    "formOf": "justice",
+    "qualityStatus": "derived-form",
+    "usageNote": "Automatski prepoznat gramatički oblik. Srpsko značenje je nasleđeno od osnovnog oblika; oblik zahteva uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    }
+  },
+  {
+    "word": "justified",
+    "slug": "justified",
+    "level": "b1",
+    "partOfSpeech": "prošli oblik glagola",
+    "translations": ["opravdati"],
+    "examples": [],
+    "relatedWords": ["justify"],
+    "collocations": [],
+    "definitionEn": "having words so spaced that lines have straight even margins",
+    "formOf": "justify",
+    "qualityStatus": "derived-form",
+    "usageNote": "Automatski prepoznat gramatički oblik. Srpsko značenje je nasleđeno od osnovnog oblika; oblik zahteva uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    },
+    "lexicalSource": {
+      "name": "Open English WordNet 2025",
+      "url": "https://en-word.net/",
+      "license": "CC BY 4.0"
+    }
+  },
+  {
+    "word": "justify",
+    "slug": "justify",
+    "level": "a1",
+    "partOfSpeech": "glagol",
+    "translations": ["opravdati"],
+    "examples": [
+      {
+        "en": "Can you justify that?",
+        "sr": "Možeš li da opravdaš to?",
+        "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #5753480 (CM) & #12404027 (Lebad)"
+      }
+    ],
+    "relatedWords": ["vindicate"],
+    "collocations": ["you justify", "justify that"],
+    "definitionEn": "adjust the spaces between words",
+    "qualityStatus": "source-backed-example",
+    "usageNote": "Srpski prevod potiče iz javnodomenskog istorijskog izvora i zahteva dodatnu savremenu uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    },
+    "lexicalSource": {
+      "name": "Open English WordNet 2025",
+      "url": "https://en-word.net/",
+      "license": "CC BY 4.0"
+    }
+  },
+  {
+    "word": "justifying",
+    "slug": "justifying",
+    "level": "b1",
+    "partOfSpeech": "-ing oblik glagola",
+    "translations": ["opravdati"],
+    "examples": [],
+    "relatedWords": ["justify"],
+    "collocations": [],
+    "definitionEn": "An inflected form of “justify”.",
+    "formOf": "justify",
+    "qualityStatus": "derived-form",
+    "usageNote": "Automatski prepoznat gramatički oblik. Srpsko značenje je nasleđeno od osnovnog oblika; oblik zahteva uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    }
+  },
+  {
+    "word": "justifys",
+    "slug": "justifys",
+    "level": "b1",
+    "partOfSpeech": "treće lice jednine glagola",
+    "translations": ["opravdati"],
+    "examples": [],
+    "relatedWords": ["justify"],
+    "collocations": [],
+    "definitionEn": "An inflected form of “justify”.",
+    "formOf": "justify",
+    "qualityStatus": "derived-form",
+    "usageNote": "Automatski prepoznat gramatički oblik. Srpsko značenje je nasleđeno od osnovnog oblika; oblik zahteva uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    }
+  },
+  {
+    "word": "justness",
+    "slug": "justness",
+    "level": "a2",
+    "partOfSpeech": "imenica",
+    "translations": ["pravednost"],
+    "examples": [
+      {
+        "en": "it was performed with justness and beauty",
+        "attribution": "Open English WordNet 2025, CC BY 4.0"
+      }
+    ],
+    "relatedWords": ["rightness", "nicety", "justice"],
+    "collocations": ["with justness", "justness and"],
+    "definitionEn": "conformity with some esthetic standard of correctness or propriety",
+    "qualityStatus": "translation-source-only",
+    "usageNote": "Srpski prevod potiče iz javnodomenskog istorijskog izvora i zahteva dodatnu savremenu uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    },
+    "lexicalSource": {
+      "name": "Open English WordNet 2025",
+      "url": "https://en-word.net/",
+      "license": "CC BY 4.0"
+    }
+  },
+  {
+    "word": "justness's",
+    "slug": "justness-possessive",
+    "level": "c1",
+    "partOfSpeech": "prisvojni oblik imenice",
+    "translations": ["pravednost"],
+    "examples": [],
+    "relatedWords": ["justness"],
+    "collocations": [],
+    "definitionEn": "An inflected form of “justness”.",
+    "formOf": "justness",
+    "qualityStatus": "derived-form",
+    "usageNote": "Automatski prepoznat gramatički oblik. Srpsko značenje je nasleđeno od osnovnog oblika; oblik zahteva uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    }
+  },
+  {
+    "word": "justnesses",
+    "slug": "justnesses",
+    "level": "c1",
+    "partOfSpeech": "množina imenice",
+    "translations": ["pravednost"],
+    "examples": [],
+    "relatedWords": ["justness"],
+    "collocations": [],
+    "definitionEn": "An inflected form of “justness”.",
+    "formOf": "justness",
+    "qualityStatus": "derived-form",
+    "usageNote": "Automatski prepoznat gramatički oblik. Srpsko značenje je nasleđeno od osnovnog oblika; oblik zahteva uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    }
+  },
+  {
+    "word": "jute",
+    "slug": "jute",
+    "level": "a2",
+    "partOfSpeech": "imenica",
+    "translations": ["juta"],
+    "examples": [],
+    "relatedWords": [],
+    "collocations": [],
+    "definitionEn": "a member of a Germanic people who conquered England and merged with the Angles and Saxons to become Anglo-Saxons",
+    "qualityStatus": "translation-source-only",
+    "usageNote": "Srpski prevod potiče iz javnodomenskog istorijskog izvora i zahteva dodatnu savremenu uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    },
+    "lexicalSource": {
+      "name": "Open English WordNet 2025",
+      "url": "https://en-word.net/",
+      "license": "CC BY 4.0"
+    }
+  },
+  {
+    "word": "jute's",
+    "slug": "jute-possessive",
+    "level": "c1",
+    "partOfSpeech": "prisvojni oblik imenice",
+    "translations": ["juta"],
+    "examples": [],
+    "relatedWords": ["jute"],
+    "collocations": [],
+    "definitionEn": "An inflected form of “jute”.",
+    "formOf": "jute",
+    "qualityStatus": "derived-form",
+    "usageNote": "Automatski prepoznat gramatički oblik. Srpsko značenje je nasleđeno od osnovnog oblika; oblik zahteva uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    }
+  },
+  {
+    "word": "jutes",
+    "slug": "jutes",
+    "level": "c1",
+    "partOfSpeech": "množina imenice",
+    "translations": ["juta"],
+    "examples": [],
+    "relatedWords": ["jute"],
+    "collocations": [],
+    "definitionEn": "An inflected form of “jute”.",
+    "formOf": "jute",
+    "qualityStatus": "derived-form",
+    "usageNote": "Automatski prepoznat gramatički oblik. Srpsko značenje je nasleđeno od osnovnog oblika; oblik zahteva uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    }
+  }
+]

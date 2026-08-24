@@ -1,0 +1,125 @@
+{
+  "id": "pre-a1-05",
+  "slug": "porodica",
+  "level": "pre-a1",
+  "order": 5,
+  "title": "My family",
+  "titleSr": "Moja porodica",
+  "description": "Predstavi članove porodice kratkim i jasnim rečenicama.",
+  "prerequisites": [
+    "pre-a1-04"
+  ],
+  "tags": [
+    "Moja porodica",
+    "program"
+  ],
+  "grammarTopics": [
+    "porodica"
+  ],
+  "sections": [
+    {
+      "type": "introduction",
+      "title": "Šta ćeš naučiti",
+      "body": [
+        "Predstavi članove porodice kratkim i jasnim rečenicama."
+      ]
+    },
+    {
+      "type": "explanation",
+      "title": "Pravilo i značenje",
+      "body": [
+        "Za predstavljanje koristi This is ...; za odnos prema sebi koristi my: my mother, my brother. This is se ne prevodi uvek doslovno kao ovo je."
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "Obrazac",
+      "formula": "This is my + član porodice."
+    },
+    {
+      "type": "examples",
+      "title": "Primer u kontekstu",
+      "examples": [
+        {
+          "en": "This is my sister, Lena.",
+          "sr": "Ovo je moja sestra Lena."
+        }
+      ]
+    },
+    {
+      "type": "serbian-speaker-note",
+      "title": "Obrati pažnju",
+      "body": [
+        "Engleskoj rečenici je potreban glagol is između this i imenske dopune."
+      ]
+    },
+    {
+      "type": "common-mistakes",
+      "title": "Česta greška",
+      "mistakes": [
+        {
+          "wrong": "This my sister Lena.",
+          "correct": "This is my sister Lena.",
+          "explanation": "Engleskoj rečenici je potreban glagol is između this i imenske dopune."
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "title": "Proveri razumevanje",
+      "questions": [
+        {
+          "id": "q1",
+          "prompt": "Izaberi pravilnu rečenicu.",
+          "options": [
+            "This my sister Lena.",
+            "This is my sister Lena."
+          ],
+          "correctAnswer": "This is my sister Lena.",
+          "explanation": "Engleskoj rečenici je potreban glagol is između this i imenske dopune."
+        },
+        {
+          "id": "q2",
+          "prompt": "Koji obrazac pripada ovoj temi?",
+          "options": [
+            "This is my + član porodice.",
+            "Pogrešan obrazac: This my sister Lena."
+          ],
+          "correctAnswer": "This is my + član porodice.",
+          "explanation": "Za temu „Moja porodica” koristi se obrazac: This is my + član porodice."
+        },
+        {
+          "id": "q3",
+          "prompt": "Koje objašnjenje pravila je tačno?",
+          "options": [
+            "Za predstavljanje koristi This is ...; za odnos prema sebi koristi my: my mother, my brother. This is se ne prevodi uvek doslovno kao ovo je.",
+            "Ova konstrukcija se ne koristi u savremenom engleskom jeziku."
+          ],
+          "correctAnswer": "Za predstavljanje koristi This is ...; za odnos prema sebi koristi my: my mother, my brother. This is se ne prevodi uvek doslovno kao ovo je.",
+          "explanation": "Za predstavljanje koristi This is ...; za odnos prema sebi koristi my: my mother, my brother. This is se ne prevodi uvek doslovno kao ovo je."
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "title": "Zapamti",
+      "items": [
+        "Za predstavljanje koristi This is ...; za odnos prema sebi koristi my: my mother, my brother. This is se ne prevodi uvek doslovno kao ovo je.",
+        "This is my + član porodice."
+      ]
+    }
+  ],
+  "previousLesson": "pre-a1-04",
+  "nextLesson": "pre-a1-06",
+  "relatedWords": [],
+  "seo": {
+    "title": "Moja porodica — engleski PRE-A1",
+    "description": "Predstavi članove porodice kratkim i jasnim rečenicama. Jasno objašnjenje na srpskom sa prirodnim primerom, čestom greškom i kratkom proverom znanja."
+  },
+  "status": "published",
+  "review": {
+    "contentReviewed": true,
+    "reviewedBy": "Automatska sadržajna provera portala",
+    "reviewedAt": "2026-08-24"
+  }
+}

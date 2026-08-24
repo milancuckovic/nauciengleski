@@ -1,0 +1,125 @@
+{
+  "id": "a1-13",
+  "slug": "prisvojno-s",
+  "level": "a1",
+  "order": 34,
+  "title": "Possessive 's",
+  "titleSr": "Prisvojno 's",
+  "description": "Pokaži kome pripada osoba, predmet ili mesto.",
+  "prerequisites": [
+    "a1-12"
+  ],
+  "tags": [
+    "Prisvojno 's",
+    "program"
+  ],
+  "grammarTopics": [
+    "prisvojno-s"
+  ],
+  "sections": [
+    {
+      "type": "introduction",
+      "title": "Šta ćeš naučiti",
+      "body": [
+        "Pokaži kome pripada osoba, predmet ili mesto."
+      ]
+    },
+    {
+      "type": "explanation",
+      "title": "Pravilo i značenje",
+      "body": [
+        "Dodaj 's vlasniku u jednini; kod pravilne množine na -s dodaj samo apostrof."
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "Obrazac",
+      "formula": "owner + 's + thing"
+    },
+    {
+      "type": "examples",
+      "title": "Primer u kontekstu",
+      "examples": [
+        {
+          "en": "This is Mark's bicycle.",
+          "sr": "Ovo je Markov bicikl."
+        }
+      ]
+    },
+    {
+      "type": "serbian-speaker-note",
+      "title": "Obrati pažnju",
+      "body": [
+        "Za osobe je prirodnija prisvojna konstrukcija sa 's."
+      ]
+    },
+    {
+      "type": "common-mistakes",
+      "title": "Česta greška",
+      "mistakes": [
+        {
+          "wrong": "This is the bicycle of Mark.",
+          "correct": "This is Mark's bicycle.",
+          "explanation": "Za osobe je prirodnija prisvojna konstrukcija sa 's."
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "title": "Proveri razumevanje",
+      "questions": [
+        {
+          "id": "q1",
+          "prompt": "Izaberi pravilnu rečenicu.",
+          "options": [
+            "This is the bicycle of Mark.",
+            "This is Mark's bicycle."
+          ],
+          "correctAnswer": "This is Mark's bicycle.",
+          "explanation": "Za osobe je prirodnija prisvojna konstrukcija sa 's."
+        },
+        {
+          "id": "q2",
+          "prompt": "Koji obrazac pripada ovoj temi?",
+          "options": [
+            "owner + 's + thing",
+            "Pogrešan obrazac: This is the bicycle of Mark."
+          ],
+          "correctAnswer": "owner + 's + thing",
+          "explanation": "Za temu „Prisvojno 's” koristi se obrazac: owner + 's + thing"
+        },
+        {
+          "id": "q3",
+          "prompt": "Koje objašnjenje pravila je tačno?",
+          "options": [
+            "Dodaj 's vlasniku u jednini; kod pravilne množine na -s dodaj samo apostrof.",
+            "Ova konstrukcija se ne koristi u savremenom engleskom jeziku."
+          ],
+          "correctAnswer": "Dodaj 's vlasniku u jednini; kod pravilne množine na -s dodaj samo apostrof.",
+          "explanation": "Dodaj 's vlasniku u jednini; kod pravilne množine na -s dodaj samo apostrof."
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "title": "Zapamti",
+      "items": [
+        "Dodaj 's vlasniku u jednini; kod pravilne množine na -s dodaj samo apostrof.",
+        "owner + 's + thing"
+      ]
+    }
+  ],
+  "previousLesson": "a1-12",
+  "nextLesson": "a1-14",
+  "relatedWords": [],
+  "seo": {
+    "title": "Prisvojno 's — engleski A1",
+    "description": "Pokaži kome pripada osoba, predmet ili mesto. Jasno objašnjenje na srpskom sa prirodnim primerom, čestom greškom i kratkom proverom znanja."
+  },
+  "status": "published",
+  "review": {
+    "contentReviewed": true,
+    "reviewedBy": "Automatska sadržajna provera portala",
+    "reviewedAt": "2026-08-24"
+  }
+}

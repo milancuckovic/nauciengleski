@@ -1,0 +1,125 @@
+{
+  "id": "c1-07",
+  "slug": "ellipsis-and-substitution",
+  "level": "c1",
+  "order": 109,
+  "title": "Ellipsis and substitution",
+  "titleSr": "Elipsa i zamena",
+  "description": "Izbegni neprirodno ponavljanje pomoću do so, so/not, one/ones i izostavljanja razumljivih delova.",
+  "prerequisites": [
+    "c1-06"
+  ],
+  "tags": [
+    "Elipsa i zamena",
+    "program"
+  ],
+  "grammarTopics": [
+    "ellipsis-and-substitution"
+  ],
+  "sections": [
+    {
+      "type": "introduction",
+      "title": "Šta ćeš naučiti",
+      "body": [
+        "Izbegni neprirodno ponavljanje pomoću do so, so/not, one/ones i izostavljanja razumljivih delova."
+      ]
+    },
+    {
+      "type": "explanation",
+      "title": "Pravilo i značenje",
+      "body": [
+        "Zamenski oblik mora imati jasan prethodni izraz. Do so menja glagolsku frazu, one/ones brojivu imenicu, a so čitavu ideju."
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "Obrazac",
+      "formula": "do so | I think so | the blue one"
+    },
+    {
+      "type": "examples",
+      "title": "Primer u kontekstu",
+      "examples": [
+        {
+          "en": "Some forecasts predict growth, while others do not.",
+          "sr": "Neke prognoze predviđaju rast, dok druge to ne čine."
+        }
+      ]
+    },
+    {
+      "type": "serbian-speaker-note",
+      "title": "Obrati pažnju",
+      "body": [
+        "One zamenjuje već pomenutu brojivu imenicu laptop; uz prefer standardno koristimo to."
+      ]
+    },
+    {
+      "type": "common-mistakes",
+      "title": "Česta greška",
+      "mistakes": [
+        {
+          "wrong": "I prefer the blue than the red laptop.",
+          "correct": "I prefer the blue one to the red one.",
+          "explanation": "One zamenjuje već pomenutu brojivu imenicu laptop; uz prefer standardno koristimo to."
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "title": "Proveri razumevanje",
+      "questions": [
+        {
+          "id": "q1",
+          "prompt": "Izaberi pravilnu rečenicu.",
+          "options": [
+            "I prefer the blue than the red laptop.",
+            "I prefer the blue one to the red one."
+          ],
+          "correctAnswer": "I prefer the blue one to the red one.",
+          "explanation": "One zamenjuje već pomenutu brojivu imenicu laptop; uz prefer standardno koristimo to."
+        },
+        {
+          "id": "q2",
+          "prompt": "Koji obrazac pripada ovoj temi?",
+          "options": [
+            "do so | I think so | the blue one",
+            "Pogrešan obrazac: I prefer the blue than the red laptop."
+          ],
+          "correctAnswer": "do so | I think so | the blue one",
+          "explanation": "Za temu „Elipsa i zamena” koristi se obrazac: do so | I think so | the blue one"
+        },
+        {
+          "id": "q3",
+          "prompt": "Koje objašnjenje pravila je tačno?",
+          "options": [
+            "Zamenski oblik mora imati jasan prethodni izraz. Do so menja glagolsku frazu, one/ones brojivu imenicu, a so čitavu ideju.",
+            "Ova konstrukcija se ne koristi u savremenom engleskom jeziku."
+          ],
+          "correctAnswer": "Zamenski oblik mora imati jasan prethodni izraz. Do so menja glagolsku frazu, one/ones brojivu imenicu, a so čitavu ideju.",
+          "explanation": "Zamenski oblik mora imati jasan prethodni izraz. Do so menja glagolsku frazu, one/ones brojivu imenicu, a so čitavu ideju."
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "title": "Zapamti",
+      "items": [
+        "Zamenski oblik mora imati jasan prethodni izraz. Do so menja glagolsku frazu, one/ones brojivu imenicu, a so čitavu ideju.",
+        "do so | I think so | the blue one"
+      ]
+    }
+  ],
+  "previousLesson": "c1-06",
+  "nextLesson": "c1-08",
+  "relatedWords": [],
+  "seo": {
+    "title": "Elipsa i zamena — engleski C1",
+    "description": "Izbegni neprirodno ponavljanje pomoću do so, so/not, one/ones i izostavljanja razumljivih delova. Jasno objašnjenje na srpskom sa prirodnim primerom, čestom greškom "
+  },
+  "status": "published",
+  "review": {
+    "contentReviewed": true,
+    "reviewedBy": "Automatska sadržajna provera portala",
+    "reviewedAt": "2026-08-24"
+  }
+}

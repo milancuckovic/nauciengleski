@@ -1,0 +1,125 @@
+{
+  "id": "a1-05",
+  "slug": "present-simple",
+  "level": "a1",
+  "order": 26,
+  "title": "Present Simple",
+  "titleSr": "Present Simple vreme",
+  "description": "Opiši navike, rutine i činjenice u sadašnjosti.",
+  "prerequisites": [
+    "a1-04"
+  ],
+  "tags": [
+    "Present Simple vreme",
+    "program"
+  ],
+  "grammarTopics": [
+    "present-simple"
+  ],
+  "sections": [
+    {
+      "type": "introduction",
+      "title": "Šta ćeš naučiti",
+      "body": [
+        "Opiši navike, rutine i činjenice u sadašnjosti."
+      ]
+    },
+    {
+      "type": "explanation",
+      "title": "Pravilo i značenje",
+      "body": [
+        "U potvrdnoj rečenici dodaj -s glagolu uz he/she/it. U odričnom i upitnom obliku koristi do/does i osnovni oblik glagola."
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "Obrazac",
+      "formula": "S + V(s) | S + don't/doesn't + V | Do/Does + S + V?"
+    },
+    {
+      "type": "examples",
+      "title": "Primer u kontekstu",
+      "examples": [
+        {
+          "en": "Mila works from home twice a week.",
+          "sr": "Mila radi od kuće dva puta nedeljno."
+        }
+      ]
+    },
+    {
+      "type": "serbian-speaker-note",
+      "title": "Obrati pažnju",
+      "body": [
+        "U trećem licu jednine Present Simple vremena glagol dobija nastavak -s."
+      ]
+    },
+    {
+      "type": "common-mistakes",
+      "title": "Česta greška",
+      "mistakes": [
+        {
+          "wrong": "Mila work from home.",
+          "correct": "Mila works from home.",
+          "explanation": "U trećem licu jednine Present Simple vremena glagol dobija nastavak -s."
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "title": "Proveri razumevanje",
+      "questions": [
+        {
+          "id": "q1",
+          "prompt": "Izaberi pravilnu rečenicu.",
+          "options": [
+            "Mila work from home.",
+            "Mila works from home."
+          ],
+          "correctAnswer": "Mila works from home.",
+          "explanation": "U trećem licu jednine Present Simple vremena glagol dobija nastavak -s."
+        },
+        {
+          "id": "q2",
+          "prompt": "Koji obrazac pripada ovoj temi?",
+          "options": [
+            "S + V(s) | S + don't/doesn't + V | Do/Does + S + V?",
+            "Pogrešan obrazac: Mila work from home."
+          ],
+          "correctAnswer": "S + V(s) | S + don't/doesn't + V | Do/Does + S + V?",
+          "explanation": "Za temu „Present Simple vreme” koristi se obrazac: S + V(s) | S + don't/doesn't + V | Do/Does + S + V?"
+        },
+        {
+          "id": "q3",
+          "prompt": "Koje objašnjenje pravila je tačno?",
+          "options": [
+            "U potvrdnoj rečenici dodaj -s glagolu uz he/she/it. U odričnom i upitnom obliku koristi do/does i osnovni oblik glagola.",
+            "Ova konstrukcija se ne koristi u savremenom engleskom jeziku."
+          ],
+          "correctAnswer": "U potvrdnoj rečenici dodaj -s glagolu uz he/she/it. U odričnom i upitnom obliku koristi do/does i osnovni oblik glagola.",
+          "explanation": "U potvrdnoj rečenici dodaj -s glagolu uz he/she/it. U odričnom i upitnom obliku koristi do/does i osnovni oblik glagola."
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "title": "Zapamti",
+      "items": [
+        "U potvrdnoj rečenici dodaj -s glagolu uz he/she/it. U odričnom i upitnom obliku koristi do/does i osnovni oblik glagola.",
+        "S + V(s) | S + don't/doesn't + V | Do/Does + S + V?"
+      ]
+    }
+  ],
+  "previousLesson": "a1-04",
+  "nextLesson": "a1-06",
+  "relatedWords": [],
+  "seo": {
+    "title": "Present Simple vreme — engleski A1",
+    "description": "Opiši navike, rutine i činjenice u sadašnjosti. Jasno objašnjenje na srpskom sa prirodnim primerom, čestom greškom i kratkom proverom znanja."
+  },
+  "status": "published",
+  "review": {
+    "contentReviewed": true,
+    "reviewedBy": "Automatska sadržajna provera portala",
+    "reviewedAt": "2026-08-24"
+  }
+}

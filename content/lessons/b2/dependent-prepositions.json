@@ -1,0 +1,125 @@
+{
+  "id": "b2-19",
+  "slug": "dependent-prepositions",
+  "level": "b2",
+  "order": 101,
+  "title": "Dependent prepositions",
+  "titleSr": "Predlozi vezani za reči",
+  "description": "Uči ustaljene spojeve kao responsible for, interested in i depend on.",
+  "prerequisites": [
+    "b2-18"
+  ],
+  "tags": [
+    "Predlozi vezani za reči",
+    "program"
+  ],
+  "grammarTopics": [
+    "dependent-prepositions"
+  ],
+  "sections": [
+    {
+      "type": "introduction",
+      "title": "Šta ćeš naučiti",
+      "body": [
+        "Uči ustaljene spojeve kao responsible for, interested in i depend on."
+      ]
+    },
+    {
+      "type": "explanation",
+      "title": "Pravilo i značenje",
+      "body": [
+        "Predlog je deo leksičkog obrasca i ne može se pouzdano prevesti doslovno iz srpskog."
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "Obrazac",
+      "formula": "word + fixed preposition"
+    },
+    {
+      "type": "examples",
+      "title": "Primer u kontekstu",
+      "examples": [
+        {
+          "en": "She is responsible for training new staff.",
+          "sr": "Ona je odgovorna za obuku novih zaposlenih."
+        }
+      ]
+    },
+    {
+      "type": "serbian-speaker-note",
+      "title": "Obrati pažnju",
+      "body": [
+        "Pridev responsible standardno prati predlog for."
+      ]
+    },
+    {
+      "type": "common-mistakes",
+      "title": "Česta greška",
+      "mistakes": [
+        {
+          "wrong": "She is responsible of training staff.",
+          "correct": "She is responsible for training staff.",
+          "explanation": "Pridev responsible standardno prati predlog for."
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "title": "Proveri razumevanje",
+      "questions": [
+        {
+          "id": "q1",
+          "prompt": "Izaberi pravilnu rečenicu.",
+          "options": [
+            "She is responsible of training staff.",
+            "She is responsible for training staff."
+          ],
+          "correctAnswer": "She is responsible for training staff.",
+          "explanation": "Pridev responsible standardno prati predlog for."
+        },
+        {
+          "id": "q2",
+          "prompt": "Koji obrazac pripada ovoj temi?",
+          "options": [
+            "word + fixed preposition",
+            "Pogrešan obrazac: She is responsible of training staff."
+          ],
+          "correctAnswer": "word + fixed preposition",
+          "explanation": "Za temu „Predlozi vezani za reči” koristi se obrazac: word + fixed preposition"
+        },
+        {
+          "id": "q3",
+          "prompt": "Koje objašnjenje pravila je tačno?",
+          "options": [
+            "Predlog je deo leksičkog obrasca i ne može se pouzdano prevesti doslovno iz srpskog.",
+            "Ova konstrukcija se ne koristi u savremenom engleskom jeziku."
+          ],
+          "correctAnswer": "Predlog je deo leksičkog obrasca i ne može se pouzdano prevesti doslovno iz srpskog.",
+          "explanation": "Predlog je deo leksičkog obrasca i ne može se pouzdano prevesti doslovno iz srpskog."
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "title": "Zapamti",
+      "items": [
+        "Predlog je deo leksičkog obrasca i ne može se pouzdano prevesti doslovno iz srpskog.",
+        "word + fixed preposition"
+      ]
+    }
+  ],
+  "previousLesson": "b2-18",
+  "nextLesson": "b2-20",
+  "relatedWords": [],
+  "seo": {
+    "title": "Predlozi vezani za reči — engleski B2",
+    "description": "Uči ustaljene spojeve kao responsible for, interested in i depend on. Jasno objašnjenje na srpskom sa prirodnim primerom, čestom greškom i kratkom proverom znanja."
+  },
+  "status": "published",
+  "review": {
+    "contentReviewed": true,
+    "reviewedBy": "Automatska sadržajna provera portala",
+    "reviewedAt": "2026-08-24"
+  }
+}

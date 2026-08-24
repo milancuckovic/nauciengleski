@@ -1,0 +1,125 @@
+{
+  "id": "b1-03",
+  "slug": "relative-clauses",
+  "level": "b1",
+  "order": 65,
+  "title": "Relative clauses",
+  "titleSr": "Odnosne rečenice",
+  "description": "Dodaj informaciju o osobi, stvari ili mestu pomoću who, which, that i where.",
+  "prerequisites": [
+    "b1-02"
+  ],
+  "tags": [
+    "Odnosne rečenice",
+    "program"
+  ],
+  "grammarTopics": [
+    "relative-clauses"
+  ],
+  "sections": [
+    {
+      "type": "introduction",
+      "title": "Šta ćeš naučiti",
+      "body": [
+        "Dodaj informaciju o osobi, stvari ili mestu pomoću who, which, that i where."
+      ]
+    },
+    {
+      "type": "explanation",
+      "title": "Pravilo i značenje",
+      "body": [
+        "Who se odnosi na ljude, which na stvari, where na mesta; that često može zameniti who/which u određujućoj rečenici."
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "Obrazac",
+      "formula": "imenica + who/which/that/where + rečenica"
+    },
+    {
+      "type": "examples",
+      "title": "Primer u kontekstu",
+      "examples": [
+        {
+          "en": "The colleague who helped me works in finance.",
+          "sr": "Kolega koji mi je pomogao radi u finansijama."
+        }
+      ]
+    },
+    {
+      "type": "serbian-speaker-note",
+      "title": "Obrati pažnju",
+      "body": [
+        "Za osobu u ovom kontekstu koristimo who, ne which."
+      ]
+    },
+    {
+      "type": "common-mistakes",
+      "title": "Česta greška",
+      "mistakes": [
+        {
+          "wrong": "The colleague which helped me...",
+          "correct": "The colleague who helped me...",
+          "explanation": "Za osobu u ovom kontekstu koristimo who, ne which."
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "title": "Proveri razumevanje",
+      "questions": [
+        {
+          "id": "q1",
+          "prompt": "Izaberi pravilnu rečenicu.",
+          "options": [
+            "The colleague which helped me...",
+            "The colleague who helped me..."
+          ],
+          "correctAnswer": "The colleague who helped me...",
+          "explanation": "Za osobu u ovom kontekstu koristimo who, ne which."
+        },
+        {
+          "id": "q2",
+          "prompt": "Koji obrazac pripada ovoj temi?",
+          "options": [
+            "imenica + who/which/that/where + rečenica",
+            "Pogrešan obrazac: The colleague which helped me..."
+          ],
+          "correctAnswer": "imenica + who/which/that/where + rečenica",
+          "explanation": "Za temu „Odnosne rečenice” koristi se obrazac: imenica + who/which/that/where + rečenica"
+        },
+        {
+          "id": "q3",
+          "prompt": "Koje objašnjenje pravila je tačno?",
+          "options": [
+            "Who se odnosi na ljude, which na stvari, where na mesta; that često može zameniti who/which u određujućoj rečenici.",
+            "Ova konstrukcija se ne koristi u savremenom engleskom jeziku."
+          ],
+          "correctAnswer": "Who se odnosi na ljude, which na stvari, where na mesta; that često može zameniti who/which u određujućoj rečenici.",
+          "explanation": "Who se odnosi na ljude, which na stvari, where na mesta; that često može zameniti who/which u određujućoj rečenici."
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "title": "Zapamti",
+      "items": [
+        "Who se odnosi na ljude, which na stvari, where na mesta; that često može zameniti who/which u određujućoj rečenici.",
+        "imenica + who/which/that/where + rečenica"
+      ]
+    }
+  ],
+  "previousLesson": "b1-02",
+  "nextLesson": "b1-04",
+  "relatedWords": [],
+  "seo": {
+    "title": "Odnosne rečenice — engleski B1",
+    "description": "Dodaj informaciju o osobi, stvari ili mestu pomoću who, which, that i where. Jasno objašnjenje na srpskom sa prirodnim primerom, čestom greškom i kratkom proverom zn"
+  },
+  "status": "published",
+  "review": {
+    "contentReviewed": true,
+    "reviewedBy": "Automatska sadržajna provera portala",
+    "reviewedAt": "2026-08-24"
+  }
+}

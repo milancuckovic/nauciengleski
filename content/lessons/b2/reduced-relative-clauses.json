@@ -1,0 +1,125 @@
+{
+  "id": "b2-13",
+  "slug": "reduced-relative-clauses",
+  "level": "b2",
+  "order": 95,
+  "title": "Reduced relative clauses",
+  "titleSr": "Skraćene odnosne rečenice",
+  "description": "Sažmi odnosnu rečenicu participom kada je značenje jasno.",
+  "prerequisites": [
+    "b2-12"
+  ],
+  "tags": [
+    "Skraćene odnosne rečenice",
+    "program"
+  ],
+  "grammarTopics": [
+    "reduced-relative-clauses"
+  ],
+  "sections": [
+    {
+      "type": "introduction",
+      "title": "Šta ćeš naučiti",
+      "body": [
+        "Sažmi odnosnu rečenicu participom kada je značenje jasno."
+      ]
+    },
+    {
+      "type": "explanation",
+      "title": "Pravilo i značenje",
+      "body": [
+        "Aktivna odnosna rečenica može postati -ing fraza, a pasivna past participle fraza."
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "Obrazac",
+      "formula": "noun + V-ing | noun + past participle"
+    },
+    {
+      "type": "examples",
+      "title": "Primer u kontekstu",
+      "examples": [
+        {
+          "en": "Students applying late may miss the deadline.",
+          "sr": "Studenti koji se kasno prijavljuju mogu propustiti rok."
+        }
+      ]
+    },
+    {
+      "type": "serbian-speaker-note",
+      "title": "Obrati pažnju",
+      "body": [
+        "U skraćenoj verziji uklanjaju se who i pomoćni glagol."
+      ]
+    },
+    {
+      "type": "common-mistakes",
+      "title": "Česta greška",
+      "mistakes": [
+        {
+          "wrong": "Students who applying late may miss the deadline.",
+          "correct": "Students applying late may miss the deadline.",
+          "explanation": "U skraćenoj verziji uklanjaju se who i pomoćni glagol."
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "title": "Proveri razumevanje",
+      "questions": [
+        {
+          "id": "q1",
+          "prompt": "Izaberi pravilnu rečenicu.",
+          "options": [
+            "Students who applying late may miss the deadline.",
+            "Students applying late may miss the deadline."
+          ],
+          "correctAnswer": "Students applying late may miss the deadline.",
+          "explanation": "U skraćenoj verziji uklanjaju se who i pomoćni glagol."
+        },
+        {
+          "id": "q2",
+          "prompt": "Koji obrazac pripada ovoj temi?",
+          "options": [
+            "noun + V-ing | noun + past participle",
+            "Pogrešan obrazac: Students who applying late may miss the deadline."
+          ],
+          "correctAnswer": "noun + V-ing | noun + past participle",
+          "explanation": "Za temu „Skraćene odnosne rečenice” koristi se obrazac: noun + V-ing | noun + past participle"
+        },
+        {
+          "id": "q3",
+          "prompt": "Koje objašnjenje pravila je tačno?",
+          "options": [
+            "Aktivna odnosna rečenica može postati -ing fraza, a pasivna past participle fraza.",
+            "Ova konstrukcija se ne koristi u savremenom engleskom jeziku."
+          ],
+          "correctAnswer": "Aktivna odnosna rečenica može postati -ing fraza, a pasivna past participle fraza.",
+          "explanation": "Aktivna odnosna rečenica može postati -ing fraza, a pasivna past participle fraza."
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "title": "Zapamti",
+      "items": [
+        "Aktivna odnosna rečenica može postati -ing fraza, a pasivna past participle fraza.",
+        "noun + V-ing | noun + past participle"
+      ]
+    }
+  ],
+  "previousLesson": "b2-12",
+  "nextLesson": "b2-14",
+  "relatedWords": [],
+  "seo": {
+    "title": "Skraćene odnosne rečenice — engleski B2",
+    "description": "Sažmi odnosnu rečenicu participom kada je značenje jasno. Jasno objašnjenje na srpskom sa prirodnim primerom, čestom greškom i kratkom proverom znanja."
+  },
+  "status": "published",
+  "review": {
+    "contentReviewed": true,
+    "reviewedBy": "Automatska sadržajna provera portala",
+    "reviewedAt": "2026-08-24"
+  }
+}

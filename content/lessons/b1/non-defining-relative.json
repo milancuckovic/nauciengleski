@@ -1,0 +1,125 @@
+{
+  "id": "b1-15",
+  "slug": "non-defining-relative",
+  "level": "b1",
+  "order": 77,
+  "title": "Non-defining relative clauses",
+  "titleSr": "Dopunske odnosne rečenice",
+  "description": "Dodaj neobaveznu informaciju odvojenu zarezima.",
+  "prerequisites": [
+    "b1-14"
+  ],
+  "tags": [
+    "Dopunske odnosne rečenice",
+    "program"
+  ],
+  "grammarTopics": [
+    "non-defining-relative"
+  ],
+  "sections": [
+    {
+      "type": "introduction",
+      "title": "Šta ćeš naučiti",
+      "body": [
+        "Dodaj neobaveznu informaciju odvojenu zarezima."
+      ]
+    },
+    {
+      "type": "explanation",
+      "title": "Pravilo i značenje",
+      "body": [
+        "Dopunska odnosna rečenica odvaja se zarezima i ne koristi that."
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "Obrazac",
+      "formula": "noun, who/which ..., main clause"
+    },
+    {
+      "type": "examples",
+      "title": "Primer u kontekstu",
+      "examples": [
+        {
+          "en": "My sister, who lives in Niš, is visiting us.",
+          "sr": "Moja sestra, koja živi u Nišu, dolazi nam u posetu."
+        }
+      ]
+    },
+    {
+      "type": "serbian-speaker-note",
+      "title": "Obrati pažnju",
+      "body": [
+        "U dopunskoj odnosnoj rečenici o osobi koristi who, ne that."
+      ]
+    },
+    {
+      "type": "common-mistakes",
+      "title": "Česta greška",
+      "mistakes": [
+        {
+          "wrong": "My sister, that lives in Niš, is visiting us.",
+          "correct": "My sister, who lives in Niš, is visiting us.",
+          "explanation": "U dopunskoj odnosnoj rečenici o osobi koristi who, ne that."
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "title": "Proveri razumevanje",
+      "questions": [
+        {
+          "id": "q1",
+          "prompt": "Izaberi pravilnu rečenicu.",
+          "options": [
+            "My sister, that lives in Niš, is visiting us.",
+            "My sister, who lives in Niš, is visiting us."
+          ],
+          "correctAnswer": "My sister, who lives in Niš, is visiting us.",
+          "explanation": "U dopunskoj odnosnoj rečenici o osobi koristi who, ne that."
+        },
+        {
+          "id": "q2",
+          "prompt": "Koji obrazac pripada ovoj temi?",
+          "options": [
+            "noun, who/which ..., main clause",
+            "Pogrešan obrazac: My sister, that lives in Niš, is visiting us."
+          ],
+          "correctAnswer": "noun, who/which ..., main clause",
+          "explanation": "Za temu „Dopunske odnosne rečenice” koristi se obrazac: noun, who/which ..., main clause"
+        },
+        {
+          "id": "q3",
+          "prompt": "Koje objašnjenje pravila je tačno?",
+          "options": [
+            "Dopunska odnosna rečenica odvaja se zarezima i ne koristi that.",
+            "Ova konstrukcija se ne koristi u savremenom engleskom jeziku."
+          ],
+          "correctAnswer": "Dopunska odnosna rečenica odvaja se zarezima i ne koristi that.",
+          "explanation": "Dopunska odnosna rečenica odvaja se zarezima i ne koristi that."
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "title": "Zapamti",
+      "items": [
+        "Dopunska odnosna rečenica odvaja se zarezima i ne koristi that.",
+        "noun, who/which ..., main clause"
+      ]
+    }
+  ],
+  "previousLesson": "b1-14",
+  "nextLesson": "b1-16",
+  "relatedWords": [],
+  "seo": {
+    "title": "Dopunske odnosne rečenice — engleski B1",
+    "description": "Dodaj neobaveznu informaciju odvojenu zarezima. Jasno objašnjenje na srpskom sa prirodnim primerom, čestom greškom i kratkom proverom znanja."
+  },
+  "status": "published",
+  "review": {
+    "contentReviewed": true,
+    "reviewedBy": "Automatska sadržajna provera portala",
+    "reviewedAt": "2026-08-24"
+  }
+}

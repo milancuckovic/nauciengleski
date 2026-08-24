@@ -1,0 +1,125 @@
+{
+  "id": "c2-17",
+  "slug": "proverbs-allusions",
+  "level": "c2",
+  "order": 139,
+  "title": "Proverbs and allusions",
+  "titleSr": "Poslovice i kulturne aluzije",
+  "description": "Prepoznaj skraćene poslovice i kulturne reference koje nose dodatno značenje.",
+  "prerequisites": [
+    "c2-16"
+  ],
+  "tags": [
+    "Poslovice i kulturne aluzije",
+    "program"
+  ],
+  "grammarTopics": [
+    "proverbs-allusions"
+  ],
+  "sections": [
+    {
+      "type": "introduction",
+      "title": "Šta ćeš naučiti",
+      "body": [
+        "Prepoznaj skraćene poslovice i kulturne reference koje nose dodatno značenje."
+      ]
+    },
+    {
+      "type": "explanation",
+      "title": "Pravilo i značenje",
+      "body": [
+        "Aluzija često izostavlja deo poznatog izraza; tumačenje zavisi od zajedničkog kulturnog znanja."
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "Obrazac",
+      "formula": "partial familiar phrase → implied full reference"
+    },
+    {
+      "type": "examples",
+      "title": "Primer u kontekstu",
+      "examples": [
+        {
+          "en": "Their rushed decision proved that haste makes waste.",
+          "sr": "Njihova ishitrena odluka potvrdila je da brzina donosi greške."
+        }
+      ]
+    },
+    {
+      "type": "serbian-speaker-note",
+      "title": "Obrati pažnju",
+      "body": [
+        "Ustaljena poslovica se ne prevodi doslovnim sinonimima unutar engleskog."
+      ]
+    },
+    {
+      "type": "common-mistakes",
+      "title": "Česta greška",
+      "mistakes": [
+        {
+          "wrong": "Their decision proved that speed manufactures rubbish.",
+          "correct": "Their decision proved that haste makes waste.",
+          "explanation": "Ustaljena poslovica se ne prevodi doslovnim sinonimima unutar engleskog."
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "title": "Proveri razumevanje",
+      "questions": [
+        {
+          "id": "q1",
+          "prompt": "Izaberi pravilnu rečenicu.",
+          "options": [
+            "Their decision proved that speed manufactures rubbish.",
+            "Their decision proved that haste makes waste."
+          ],
+          "correctAnswer": "Their decision proved that haste makes waste.",
+          "explanation": "Ustaljena poslovica se ne prevodi doslovnim sinonimima unutar engleskog."
+        },
+        {
+          "id": "q2",
+          "prompt": "Koji obrazac pripada ovoj temi?",
+          "options": [
+            "partial familiar phrase → implied full reference",
+            "Pogrešan obrazac: Their decision proved that speed manufactures rubbish."
+          ],
+          "correctAnswer": "partial familiar phrase → implied full reference",
+          "explanation": "Za temu „Poslovice i kulturne aluzije” koristi se obrazac: partial familiar phrase → implied full reference"
+        },
+        {
+          "id": "q3",
+          "prompt": "Koje objašnjenje pravila je tačno?",
+          "options": [
+            "Aluzija često izostavlja deo poznatog izraza; tumačenje zavisi od zajedničkog kulturnog znanja.",
+            "Ova konstrukcija se ne koristi u savremenom engleskom jeziku."
+          ],
+          "correctAnswer": "Aluzija često izostavlja deo poznatog izraza; tumačenje zavisi od zajedničkog kulturnog znanja.",
+          "explanation": "Aluzija često izostavlja deo poznatog izraza; tumačenje zavisi od zajedničkog kulturnog znanja."
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "title": "Zapamti",
+      "items": [
+        "Aluzija često izostavlja deo poznatog izraza; tumačenje zavisi od zajedničkog kulturnog znanja.",
+        "partial familiar phrase → implied full reference"
+      ]
+    }
+  ],
+  "previousLesson": "c2-16",
+  "nextLesson": "c2-18",
+  "relatedWords": [],
+  "seo": {
+    "title": "Poslovice i kulturne aluzije — engleski C2",
+    "description": "Prepoznaj skraćene poslovice i kulturne reference koje nose dodatno značenje. Jasno objašnjenje na srpskom sa prirodnim primerom, čestom greškom i kratkom proverom z"
+  },
+  "status": "published",
+  "review": {
+    "contentReviewed": true,
+    "reviewedBy": "Automatska sadržajna provera portala",
+    "reviewedAt": "2026-08-24"
+  }
+}

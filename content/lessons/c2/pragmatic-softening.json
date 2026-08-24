@@ -1,0 +1,125 @@
+{
+  "id": "c2-06",
+  "slug": "pragmatic-softening",
+  "level": "c2",
+  "order": 128,
+  "title": "Pragmatic softening",
+  "titleSr": "Pragmatičko ublažavanje",
+  "description": "Ublaži neslaganje i zahtev bez gubitka jasnoće ili skrivanja odgovornosti.",
+  "prerequisites": [
+    "c2-05"
+  ],
+  "tags": [
+    "Pragmatičko ublažavanje",
+    "program"
+  ],
+  "grammarTopics": [
+    "pragmatic-softening"
+  ],
+  "sections": [
+    {
+      "type": "introduction",
+      "title": "Šta ćeš naučiti",
+      "body": [
+        "Ublaži neslaganje i zahtev bez gubitka jasnoće ili skrivanja odgovornosti."
+      ]
+    },
+    {
+      "type": "explanation",
+      "title": "Pravilo i značenje",
+      "body": [
+        "Past forms, modals, tentative verbs i priznanje tuđe perspektive mogu smanjiti direktnost. Previše ublažavanja, međutim, zamagljuje poruku."
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "Obrazac",
+      "formula": "acknowledgement + measured disagreement/request"
+    },
+    {
+      "type": "examples",
+      "title": "Primer u kontekstu",
+      "examples": [
+        {
+          "en": "I see the rationale, though I wonder whether the timeline is realistic.",
+          "sr": "Razumem obrazloženje, mada se pitam da li je rok realističan."
+        }
+      ]
+    },
+    {
+      "type": "serbian-speaker-note",
+      "title": "Obrati pažnju",
+      "body": [
+        "Druga verzija otvara prostor za razgovor i kritikuje plan bez nepotrebnog napada na sagovornika."
+      ]
+    },
+    {
+      "type": "common-mistakes",
+      "title": "Česta greška",
+      "mistakes": [
+        {
+          "wrong": "Your timeline is obviously impossible.",
+          "correct": "I wonder whether the timeline is realistic.",
+          "explanation": "Druga verzija otvara prostor za razgovor i kritikuje plan bez nepotrebnog napada na sagovornika."
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "title": "Proveri razumevanje",
+      "questions": [
+        {
+          "id": "q1",
+          "prompt": "Izaberi pravilnu rečenicu.",
+          "options": [
+            "Your timeline is obviously impossible.",
+            "I wonder whether the timeline is realistic."
+          ],
+          "correctAnswer": "I wonder whether the timeline is realistic.",
+          "explanation": "Druga verzija otvara prostor za razgovor i kritikuje plan bez nepotrebnog napada na sagovornika."
+        },
+        {
+          "id": "q2",
+          "prompt": "Koji obrazac pripada ovoj temi?",
+          "options": [
+            "acknowledgement + measured disagreement/request",
+            "Pogrešan obrazac: Your timeline is obviously impossible."
+          ],
+          "correctAnswer": "acknowledgement + measured disagreement/request",
+          "explanation": "Za temu „Pragmatičko ublažavanje” koristi se obrazac: acknowledgement + measured disagreement/request"
+        },
+        {
+          "id": "q3",
+          "prompt": "Koje objašnjenje pravila je tačno?",
+          "options": [
+            "Past forms, modals, tentative verbs i priznanje tuđe perspektive mogu smanjiti direktnost. Previše ublažavanja, međutim, zamagljuje poruku.",
+            "Ova konstrukcija se ne koristi u savremenom engleskom jeziku."
+          ],
+          "correctAnswer": "Past forms, modals, tentative verbs i priznanje tuđe perspektive mogu smanjiti direktnost. Previše ublažavanja, međutim, zamagljuje poruku.",
+          "explanation": "Past forms, modals, tentative verbs i priznanje tuđe perspektive mogu smanjiti direktnost. Previše ublažavanja, međutim, zamagljuje poruku."
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "title": "Zapamti",
+      "items": [
+        "Past forms, modals, tentative verbs i priznanje tuđe perspektive mogu smanjiti direktnost. Previše ublažavanja, međutim, zamagljuje poruku.",
+        "acknowledgement + measured disagreement/request"
+      ]
+    }
+  ],
+  "previousLesson": "c2-05",
+  "nextLesson": "c2-07",
+  "relatedWords": [],
+  "seo": {
+    "title": "Pragmatičko ublažavanje — engleski C2",
+    "description": "Ublaži neslaganje i zahtev bez gubitka jasnoće ili skrivanja odgovornosti. Jasno objašnjenje na srpskom sa prirodnim primerom, čestom greškom i kratkom proverom znan"
+  },
+  "status": "published",
+  "review": {
+    "contentReviewed": true,
+    "reviewedBy": "Automatska sadržajna provera portala",
+    "reviewedAt": "2026-08-24"
+  }
+}

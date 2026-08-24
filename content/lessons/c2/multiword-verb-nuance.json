@@ -1,0 +1,125 @@
+{
+  "id": "c2-16",
+  "slug": "multiword-verb-nuance",
+  "level": "c2",
+  "order": 138,
+  "title": "Multi-word verb nuance",
+  "titleSr": "Nijanse višerečnih glagola",
+  "description": "Razlikuj bliske phrasal i prepositional verbs prema registru i značenju.",
+  "prerequisites": [
+    "c2-15"
+  ],
+  "tags": [
+    "Nijanse višerečnih glagola",
+    "program"
+  ],
+  "grammarTopics": [
+    "multiword-verb-nuance"
+  ],
+  "sections": [
+    {
+      "type": "introduction",
+      "title": "Šta ćeš naučiti",
+      "body": [
+        "Razlikuj bliske phrasal i prepositional verbs prema registru i značenju."
+      ]
+    },
+    {
+      "type": "explanation",
+      "title": "Pravilo i značenje",
+      "body": [
+        "Čestica može menjati aspekt ili idiomatsko značenje; zamena sinonimom nije uvek neutralna."
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "Obrazac",
+      "formula": "verb + particle/preposition → lexical meaning"
+    },
+    {
+      "type": "examples",
+      "title": "Primer u kontekstu",
+      "examples": [
+        {
+          "en": "The committee eventually backed down from its original position.",
+          "sr": "Odbor je na kraju odustao od prvobitnog stava."
+        }
+      ]
+    },
+    {
+      "type": "serbian-speaker-note",
+      "title": "Obrati pažnju",
+      "body": [
+        "Back down znači povući stav, dok back up ima druga značenja."
+      ]
+    },
+    {
+      "type": "common-mistakes",
+      "title": "Česta greška",
+      "mistakes": [
+        {
+          "wrong": "The committee backed up from its position.",
+          "correct": "The committee backed down from its position.",
+          "explanation": "Back down znači povući stav, dok back up ima druga značenja."
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "title": "Proveri razumevanje",
+      "questions": [
+        {
+          "id": "q1",
+          "prompt": "Izaberi pravilnu rečenicu.",
+          "options": [
+            "The committee backed up from its position.",
+            "The committee backed down from its position."
+          ],
+          "correctAnswer": "The committee backed down from its position.",
+          "explanation": "Back down znači povući stav, dok back up ima druga značenja."
+        },
+        {
+          "id": "q2",
+          "prompt": "Koji obrazac pripada ovoj temi?",
+          "options": [
+            "verb + particle/preposition → lexical meaning",
+            "Pogrešan obrazac: The committee backed up from its position."
+          ],
+          "correctAnswer": "verb + particle/preposition → lexical meaning",
+          "explanation": "Za temu „Nijanse višerečnih glagola” koristi se obrazac: verb + particle/preposition → lexical meaning"
+        },
+        {
+          "id": "q3",
+          "prompt": "Koje objašnjenje pravila je tačno?",
+          "options": [
+            "Čestica može menjati aspekt ili idiomatsko značenje; zamena sinonimom nije uvek neutralna.",
+            "Ova konstrukcija se ne koristi u savremenom engleskom jeziku."
+          ],
+          "correctAnswer": "Čestica može menjati aspekt ili idiomatsko značenje; zamena sinonimom nije uvek neutralna.",
+          "explanation": "Čestica može menjati aspekt ili idiomatsko značenje; zamena sinonimom nije uvek neutralna."
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "title": "Zapamti",
+      "items": [
+        "Čestica može menjati aspekt ili idiomatsko značenje; zamena sinonimom nije uvek neutralna.",
+        "verb + particle/preposition → lexical meaning"
+      ]
+    }
+  ],
+  "previousLesson": "c2-15",
+  "nextLesson": "c2-17",
+  "relatedWords": [],
+  "seo": {
+    "title": "Nijanse višerečnih glagola — engleski C2",
+    "description": "Razlikuj bliske phrasal i prepositional verbs prema registru i značenju. Jasno objašnjenje na srpskom sa prirodnim primerom, čestom greškom i kratkom proverom znanja"
+  },
+  "status": "published",
+  "review": {
+    "contentReviewed": true,
+    "reviewedBy": "Automatska sadržajna provera portala",
+    "reviewedAt": "2026-08-24"
+  }
+}

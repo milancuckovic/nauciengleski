@@ -1,0 +1,125 @@
+{
+  "id": "b2-14",
+  "slug": "advanced-gerund-infinitive",
+  "level": "b2",
+  "order": 96,
+  "title": "Advanced gerund and infinitive",
+  "titleSr": "Napredni gerund i infinitiv",
+  "description": "Razlikuj značenje posle remember, regret, try i mean.",
+  "prerequisites": [
+    "b2-13"
+  ],
+  "tags": [
+    "Napredni gerund i infinitiv",
+    "program"
+  ],
+  "grammarTopics": [
+    "advanced-gerund-infinitive"
+  ],
+  "sections": [
+    {
+      "type": "introduction",
+      "title": "Šta ćeš naučiti",
+      "body": [
+        "Razlikuj značenje posle remember, regret, try i mean."
+      ]
+    },
+    {
+      "type": "explanation",
+      "title": "Pravilo i značenje",
+      "body": [
+        "Gerund se često odnosi na raniji događaj, a to-infinitive na radnju koja tek treba da se izvrši."
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "Obrazac",
+      "formula": "remember V-ing ≠ remember to V"
+    },
+    {
+      "type": "examples",
+      "title": "Primer u kontekstu",
+      "examples": [
+        {
+          "en": "Remember to lock the door before you leave.",
+          "sr": "Seti se da zaključaš vrata pre nego što odeš."
+        }
+      ]
+    },
+    {
+      "type": "serbian-speaker-note",
+      "title": "Obrati pažnju",
+      "body": [
+        "To lock označava obavezu koja tek treba da se izvrši."
+      ]
+    },
+    {
+      "type": "common-mistakes",
+      "title": "Česta greška",
+      "mistakes": [
+        {
+          "wrong": "Remember locking the door before you leave.",
+          "correct": "Remember to lock the door before you leave.",
+          "explanation": "To lock označava obavezu koja tek treba da se izvrši."
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "title": "Proveri razumevanje",
+      "questions": [
+        {
+          "id": "q1",
+          "prompt": "Izaberi pravilnu rečenicu.",
+          "options": [
+            "Remember locking the door before you leave.",
+            "Remember to lock the door before you leave."
+          ],
+          "correctAnswer": "Remember to lock the door before you leave.",
+          "explanation": "To lock označava obavezu koja tek treba da se izvrši."
+        },
+        {
+          "id": "q2",
+          "prompt": "Koji obrazac pripada ovoj temi?",
+          "options": [
+            "remember V-ing ≠ remember to V",
+            "Pogrešan obrazac: Remember locking the door before you leave."
+          ],
+          "correctAnswer": "remember V-ing ≠ remember to V",
+          "explanation": "Za temu „Napredni gerund i infinitiv” koristi se obrazac: remember V-ing ≠ remember to V"
+        },
+        {
+          "id": "q3",
+          "prompt": "Koje objašnjenje pravila je tačno?",
+          "options": [
+            "Gerund se često odnosi na raniji događaj, a to-infinitive na radnju koja tek treba da se izvrši.",
+            "Ova konstrukcija se ne koristi u savremenom engleskom jeziku."
+          ],
+          "correctAnswer": "Gerund se često odnosi na raniji događaj, a to-infinitive na radnju koja tek treba da se izvrši.",
+          "explanation": "Gerund se često odnosi na raniji događaj, a to-infinitive na radnju koja tek treba da se izvrši."
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "title": "Zapamti",
+      "items": [
+        "Gerund se često odnosi na raniji događaj, a to-infinitive na radnju koja tek treba da se izvrši.",
+        "remember V-ing ≠ remember to V"
+      ]
+    }
+  ],
+  "previousLesson": "b2-13",
+  "nextLesson": "b2-15",
+  "relatedWords": [],
+  "seo": {
+    "title": "Napredni gerund i infinitiv — engleski B2",
+    "description": "Razlikuj značenje posle remember, regret, try i mean. Jasno objašnjenje na srpskom sa prirodnim primerom, čestom greškom i kratkom proverom znanja."
+  },
+  "status": "published",
+  "review": {
+    "contentReviewed": true,
+    "reviewedBy": "Automatska sadržajna provera portala",
+    "reviewedAt": "2026-08-24"
+  }
+}

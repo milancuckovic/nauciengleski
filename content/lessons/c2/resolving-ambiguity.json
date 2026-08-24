@@ -1,0 +1,125 @@
+{
+  "id": "c2-07",
+  "slug": "resolving-ambiguity",
+  "level": "c2",
+  "order": 129,
+  "title": "Resolving ambiguity",
+  "titleSr": "Prepoznavanje i uklanjanje dvosmislenosti",
+  "description": "Uoči nejasan referent, opseg negacije i sintaksičku dvosmislenost pre nego što izazovu pogrešno tumačenje.",
+  "prerequisites": [
+    "c2-06"
+  ],
+  "tags": [
+    "Prepoznavanje i uklanjanje dvosmislenosti",
+    "program"
+  ],
+  "grammarTopics": [
+    "resolving-ambiguity"
+  ],
+  "sections": [
+    {
+      "type": "introduction",
+      "title": "Šta ćeš naučiti",
+      "body": [
+        "Uoči nejasan referent, opseg negacije i sintaksičku dvosmislenost pre nego što izazovu pogrešno tumačenje."
+      ]
+    },
+    {
+      "type": "explanation",
+      "title": "Pravilo i značenje",
+      "body": [
+        "Zamenica mora imati očigledan referent; modifikator treba da stoji uz ono što opisuje; opseg only i not menjaj promišljeno."
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "Obrazac",
+      "formula": "jasan referent + blizak modifikator + kontrolisan fokus"
+    },
+    {
+      "type": "examples",
+      "title": "Primer u kontekstu",
+      "examples": [
+        {
+          "en": "After Sara spoke to Mina, Sara revised the proposal.",
+          "sr": "Nakon razgovora sa Minom, Sara je izmenila predlog."
+        }
+      ]
+    },
+    {
+      "type": "serbian-speaker-note",
+      "title": "Obrati pažnju",
+      "body": [
+        "She može označavati bilo koju od dve osobe; ponavljanje imena je ovde jasnije od elegantne, ali dvosmislene zamenice."
+      ]
+    },
+    {
+      "type": "common-mistakes",
+      "title": "Česta greška",
+      "mistakes": [
+        {
+          "wrong": "After Sara spoke to Mina, she revised the proposal.",
+          "correct": "After Sara spoke to Mina, Sara revised the proposal.",
+          "explanation": "She može označavati bilo koju od dve osobe; ponavljanje imena je ovde jasnije od elegantne, ali dvosmislene zamenice."
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "title": "Proveri razumevanje",
+      "questions": [
+        {
+          "id": "q1",
+          "prompt": "Izaberi pravilnu rečenicu.",
+          "options": [
+            "After Sara spoke to Mina, she revised the proposal.",
+            "After Sara spoke to Mina, Sara revised the proposal."
+          ],
+          "correctAnswer": "After Sara spoke to Mina, Sara revised the proposal.",
+          "explanation": "She može označavati bilo koju od dve osobe; ponavljanje imena je ovde jasnije od elegantne, ali dvosmislene zamenice."
+        },
+        {
+          "id": "q2",
+          "prompt": "Koji obrazac pripada ovoj temi?",
+          "options": [
+            "jasan referent + blizak modifikator + kontrolisan fokus",
+            "Pogrešan obrazac: After Sara spoke to Mina, she revised the proposal."
+          ],
+          "correctAnswer": "jasan referent + blizak modifikator + kontrolisan fokus",
+          "explanation": "Za temu „Prepoznavanje i uklanjanje dvosmislenosti” koristi se obrazac: jasan referent + blizak modifikator + kontrolisan fokus"
+        },
+        {
+          "id": "q3",
+          "prompt": "Koje objašnjenje pravila je tačno?",
+          "options": [
+            "Zamenica mora imati očigledan referent; modifikator treba da stoji uz ono što opisuje; opseg only i not menjaj promišljeno.",
+            "Ova konstrukcija se ne koristi u savremenom engleskom jeziku."
+          ],
+          "correctAnswer": "Zamenica mora imati očigledan referent; modifikator treba da stoji uz ono što opisuje; opseg only i not menjaj promišljeno.",
+          "explanation": "Zamenica mora imati očigledan referent; modifikator treba da stoji uz ono što opisuje; opseg only i not menjaj promišljeno."
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "title": "Zapamti",
+      "items": [
+        "Zamenica mora imati očigledan referent; modifikator treba da stoji uz ono što opisuje; opseg only i not menjaj promišljeno.",
+        "jasan referent + blizak modifikator + kontrolisan fokus"
+      ]
+    }
+  ],
+  "previousLesson": "c2-06",
+  "nextLesson": "c2-08",
+  "relatedWords": [],
+  "seo": {
+    "title": "Prepoznavanje i uklanjanje dvosmislenosti — engleski C2",
+    "description": "Uoči nejasan referent, opseg negacije i sintaksičku dvosmislenost pre nego što izazovu pogrešno tumačenje. Jasno objašnjenje na srpskom sa prirodnim primerom, čestom"
+  },
+  "status": "published",
+  "review": {
+    "contentReviewed": true,
+    "reviewedBy": "Automatska sadržajna provera portala",
+    "reviewedAt": "2026-08-24"
+  }
+}

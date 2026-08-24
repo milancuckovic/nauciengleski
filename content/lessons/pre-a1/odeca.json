@@ -1,0 +1,125 @@
+{
+  "id": "pre-a1-15",
+  "slug": "odeca",
+  "level": "pre-a1",
+  "order": 15,
+  "title": "Clothes",
+  "titleSr": "Odeća",
+  "description": "Imenuj odeću i kaži šta neko nosi.",
+  "prerequisites": [
+    "pre-a1-14"
+  ],
+  "tags": [
+    "Odeća",
+    "program"
+  ],
+  "grammarTopics": [
+    "odeca"
+  ],
+  "sections": [
+    {
+      "type": "introduction",
+      "title": "Šta ćeš naučiti",
+      "body": [
+        "Imenuj odeću i kaži šta neko nosi."
+      ]
+    },
+    {
+      "type": "explanation",
+      "title": "Pravilo i značenje",
+      "body": [
+        "Za ono što je neko obukao sada koristi be wearing; trousers i jeans gramatički su množina."
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "Obrazac",
+      "formula": "S + am/is/are + wearing + clothes"
+    },
+    {
+      "type": "examples",
+      "title": "Primer u kontekstu",
+      "examples": [
+        {
+          "en": "He is wearing a blue jacket.",
+          "sr": "On nosi plavu jaknu."
+        }
+      ]
+    },
+    {
+      "type": "serbian-speaker-note",
+      "title": "Obrati pažnju",
+      "body": [
+        "Present Continuous zahteva oblik glagola be ispred wearing."
+      ]
+    },
+    {
+      "type": "common-mistakes",
+      "title": "Česta greška",
+      "mistakes": [
+        {
+          "wrong": "He wearing a blue jacket.",
+          "correct": "He is wearing a blue jacket.",
+          "explanation": "Present Continuous zahteva oblik glagola be ispred wearing."
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "title": "Proveri razumevanje",
+      "questions": [
+        {
+          "id": "q1",
+          "prompt": "Izaberi pravilnu rečenicu.",
+          "options": [
+            "He wearing a blue jacket.",
+            "He is wearing a blue jacket."
+          ],
+          "correctAnswer": "He is wearing a blue jacket.",
+          "explanation": "Present Continuous zahteva oblik glagola be ispred wearing."
+        },
+        {
+          "id": "q2",
+          "prompt": "Koji obrazac pripada ovoj temi?",
+          "options": [
+            "S + am/is/are + wearing + clothes",
+            "Pogrešan obrazac: He wearing a blue jacket."
+          ],
+          "correctAnswer": "S + am/is/are + wearing + clothes",
+          "explanation": "Za temu „Odeća” koristi se obrazac: S + am/is/are + wearing + clothes"
+        },
+        {
+          "id": "q3",
+          "prompt": "Koje objašnjenje pravila je tačno?",
+          "options": [
+            "Za ono što je neko obukao sada koristi be wearing; trousers i jeans gramatički su množina.",
+            "Ova konstrukcija se ne koristi u savremenom engleskom jeziku."
+          ],
+          "correctAnswer": "Za ono što je neko obukao sada koristi be wearing; trousers i jeans gramatički su množina.",
+          "explanation": "Za ono što je neko obukao sada koristi be wearing; trousers i jeans gramatički su množina."
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "title": "Zapamti",
+      "items": [
+        "Za ono što je neko obukao sada koristi be wearing; trousers i jeans gramatički su množina.",
+        "S + am/is/are + wearing + clothes"
+      ]
+    }
+  ],
+  "previousLesson": "pre-a1-14",
+  "nextLesson": "pre-a1-16",
+  "relatedWords": [],
+  "seo": {
+    "title": "Odeća — engleski PRE-A1",
+    "description": "Imenuj odeću i kaži šta neko nosi. Jasno objašnjenje na srpskom sa prirodnim primerom, čestom greškom i kratkom proverom znanja."
+  },
+  "status": "published",
+  "review": {
+    "contentReviewed": true,
+    "reviewedBy": "Automatska sadržajna provera portala",
+    "reviewedAt": "2026-08-24"
+  }
+}

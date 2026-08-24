@@ -1,0 +1,55 @@
+{
+  "version": 1,
+  "updatedAt": "2026-08-24",
+  "storage": "localStorage only",
+  "placementTest": {
+    "levels": [
+      "pre-a1",
+      "a1",
+      "a2",
+      "b1",
+      "b2",
+      "c1",
+      "c2"
+    ],
+    "questionsPerLevel": 2,
+    "totalQuestions": 14
+  },
+  "levelQuizzes": {
+    "pre-a1": {
+      "availableQuestions": 62,
+      "testLength": 15,
+      "href": "/kvizovi/pre-a1/"
+    },
+    "a1": {
+      "availableQuestions": 62,
+      "testLength": 15,
+      "href": "/kvizovi/a1/"
+    },
+    "a2": {
+      "availableQuestions": 60,
+      "testLength": 15,
+      "href": "/kvizovi/a2/"
+    },
+    "b1": {
+      "availableQuestions": 59,
+      "testLength": 15,
+      "href": "/kvizovi/b1/"
+    },
+    "b2": {
+      "availableQuestions": 60,
+      "testLength": 15,
+      "href": "/kvizovi/b2/"
+    },
+    "c1": {
+      "availableQuestions": 59,
+      "testLength": 15,
+      "href": "/kvizovi/c1/"
+    },
+    "c2": {
+      "availableQuestions": 60,
+      "testLength": 15,
+      "href": "/kvizovi/c2/"
+    }
+  }
+}

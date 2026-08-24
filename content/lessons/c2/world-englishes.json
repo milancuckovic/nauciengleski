@@ -1,0 +1,125 @@
+{
+  "id": "c2-08",
+  "slug": "world-englishes",
+  "level": "c2",
+  "order": 130,
+  "title": "World Englishes",
+  "titleSr": "Britanski, američki i svetski engleski",
+  "description": "Razumi standardne razlike u pravopisu, vokabularu, gramatici i pragmatičkim očekivanjima.",
+  "prerequisites": [
+    "c2-07"
+  ],
+  "tags": [
+    "Britanski, američki i svetski engleski",
+    "program"
+  ],
+  "grammarTopics": [
+    "world-englishes"
+  ],
+  "sections": [
+    {
+      "type": "introduction",
+      "title": "Šta ćeš naučiti",
+      "body": [
+        "Razumi standardne razlike u pravopisu, vokabularu, gramatici i pragmatičkim očekivanjima."
+      ]
+    },
+    {
+      "type": "explanation",
+      "title": "Pravilo i značenje",
+      "body": [
+        "Varijante nisu hijerarhija ispravnog i pogrešnog. Budi dosledan/na u formalnom tekstu i prilagodi reči publici kada razlika može izazvati zabunu."
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "Obrazac",
+      "formula": "BrE flat/holiday | AmE apartment/vacation"
+    },
+    {
+      "type": "examples",
+      "title": "Primer u kontekstu",
+      "examples": [
+        {
+          "en": "The US office will be closed during the vacation period; the UK notice refers to the same dates as holidays.",
+          "sr": "Američka kancelarija koristi vacation, dok britansko obaveštenje za isti period koristi holidays."
+        }
+      ]
+    },
+    {
+      "type": "serbian-speaker-note",
+      "title": "Obrati pažnju",
+      "body": [
+        "Obe varijante imaju standardne norme; važni su publika, kontekst i doslednost."
+      ]
+    },
+    {
+      "type": "common-mistakes",
+      "title": "Česta greška",
+      "mistakes": [
+        {
+          "wrong": "Only British English is grammatically correct.",
+          "correct": "British and American English are both standard varieties.",
+          "explanation": "Obe varijante imaju standardne norme; važni su publika, kontekst i doslednost."
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "title": "Proveri razumevanje",
+      "questions": [
+        {
+          "id": "q1",
+          "prompt": "Izaberi pravilnu rečenicu.",
+          "options": [
+            "Only British English is grammatically correct.",
+            "British and American English are both standard varieties."
+          ],
+          "correctAnswer": "British and American English are both standard varieties.",
+          "explanation": "Obe varijante imaju standardne norme; važni su publika, kontekst i doslednost."
+        },
+        {
+          "id": "q2",
+          "prompt": "Koji obrazac pripada ovoj temi?",
+          "options": [
+            "BrE flat/holiday | AmE apartment/vacation",
+            "Pogrešan obrazac: Only British English is grammatically correct."
+          ],
+          "correctAnswer": "BrE flat/holiday | AmE apartment/vacation",
+          "explanation": "Za temu „Britanski, američki i svetski engleski” koristi se obrazac: BrE flat/holiday | AmE apartment/vacation"
+        },
+        {
+          "id": "q3",
+          "prompt": "Koje objašnjenje pravila je tačno?",
+          "options": [
+            "Varijante nisu hijerarhija ispravnog i pogrešnog. Budi dosledan/na u formalnom tekstu i prilagodi reči publici kada razlika može izazvati zabunu.",
+            "Ova konstrukcija se ne koristi u savremenom engleskom jeziku."
+          ],
+          "correctAnswer": "Varijante nisu hijerarhija ispravnog i pogrešnog. Budi dosledan/na u formalnom tekstu i prilagodi reči publici kada razlika može izazvati zabunu.",
+          "explanation": "Varijante nisu hijerarhija ispravnog i pogrešnog. Budi dosledan/na u formalnom tekstu i prilagodi reči publici kada razlika može izazvati zabunu."
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "title": "Zapamti",
+      "items": [
+        "Varijante nisu hijerarhija ispravnog i pogrešnog. Budi dosledan/na u formalnom tekstu i prilagodi reči publici kada razlika može izazvati zabunu.",
+        "BrE flat/holiday | AmE apartment/vacation"
+      ]
+    }
+  ],
+  "previousLesson": "c2-07",
+  "nextLesson": "c2-09",
+  "relatedWords": [],
+  "seo": {
+    "title": "Britanski, američki i svetski engleski — engleski C2",
+    "description": "Razumi standardne razlike u pravopisu, vokabularu, gramatici i pragmatičkim očekivanjima. Jasno objašnjenje na srpskom sa prirodnim primerom, čestom greškom i kratko"
+  },
+  "status": "published",
+  "review": {
+    "contentReviewed": true,
+    "reviewedBy": "Automatska sadržajna provera portala",
+    "reviewedAt": "2026-08-24"
+  }
+}

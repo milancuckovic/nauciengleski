@@ -1,0 +1,125 @@
+{
+  "id": "c2-10",
+  "slug": "precision-editing",
+  "level": "c2",
+  "order": 132,
+  "title": "Editing for precision",
+  "titleSr": "Uređivanje teksta radi preciznosti",
+  "description": "Ukloni nejasnoće, višak reči, lažne parove i neželjene promene tona u završnoj redakturi.",
+  "prerequisites": [
+    "c2-09"
+  ],
+  "tags": [
+    "Uređivanje teksta radi preciznosti",
+    "program"
+  ],
+  "grammarTopics": [
+    "precision-editing"
+  ],
+  "sections": [
+    {
+      "type": "introduction",
+      "title": "Šta ćeš naučiti",
+      "body": [
+        "Ukloni nejasnoće, višak reči, lažne parove i neželjene promene tona u završnoj redakturi."
+      ]
+    },
+    {
+      "type": "explanation",
+      "title": "Pravilo i značenje",
+      "body": [
+        "Prvo proveri značenje i logiku, zatim strukturu pasusa, pa tek onda gramatiku i stil. Kraće nije uvek bolje; preciznije jeste."
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "Obrazac",
+      "formula": "meaning → structure → sentence → word → punctuation"
+    },
+    {
+      "type": "examples",
+      "title": "Primer u kontekstu",
+      "examples": [
+        {
+          "en": "The change reduced processing time by 18%, although the sample was too small to establish causation.",
+          "sr": "Promena je skratila vreme obrade za 18%, iako je uzorak bio premali da bi se utvrdila uzročnost."
+        }
+      ]
+    },
+    {
+      "type": "serbian-speaker-note",
+      "title": "Obrati pažnju",
+      "body": [
+        "Merljiv glagol reduced i ograda o uzročnosti precizniji su od neodređenog impactful i neopravdanog definitely."
+      ]
+    },
+    {
+      "type": "common-mistakes",
+      "title": "Česta greška",
+      "mistakes": [
+        {
+          "wrong": "The change was very impactful and definitely caused a better result.",
+          "correct": "The change reduced processing time, although causation remains uncertain.",
+          "explanation": "Merljiv glagol reduced i ograda o uzročnosti precizniji su od neodređenog impactful i neopravdanog definitely."
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "title": "Proveri razumevanje",
+      "questions": [
+        {
+          "id": "q1",
+          "prompt": "Izaberi pravilnu rečenicu.",
+          "options": [
+            "The change was very impactful and definitely caused a better result.",
+            "The change reduced processing time, although causation remains uncertain."
+          ],
+          "correctAnswer": "The change reduced processing time, although causation remains uncertain.",
+          "explanation": "Merljiv glagol reduced i ograda o uzročnosti precizniji su od neodređenog impactful i neopravdanog definitely."
+        },
+        {
+          "id": "q2",
+          "prompt": "Koji obrazac pripada ovoj temi?",
+          "options": [
+            "meaning → structure → sentence → word → punctuation",
+            "Pogrešan obrazac: The change was very impactful and definitely caused a better result."
+          ],
+          "correctAnswer": "meaning → structure → sentence → word → punctuation",
+          "explanation": "Za temu „Uređivanje teksta radi preciznosti” koristi se obrazac: meaning → structure → sentence → word → punctuation"
+        },
+        {
+          "id": "q3",
+          "prompt": "Koje objašnjenje pravila je tačno?",
+          "options": [
+            "Prvo proveri značenje i logiku, zatim strukturu pasusa, pa tek onda gramatiku i stil. Kraće nije uvek bolje; preciznije jeste.",
+            "Ova konstrukcija se ne koristi u savremenom engleskom jeziku."
+          ],
+          "correctAnswer": "Prvo proveri značenje i logiku, zatim strukturu pasusa, pa tek onda gramatiku i stil. Kraće nije uvek bolje; preciznije jeste.",
+          "explanation": "Prvo proveri značenje i logiku, zatim strukturu pasusa, pa tek onda gramatiku i stil. Kraće nije uvek bolje; preciznije jeste."
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "title": "Zapamti",
+      "items": [
+        "Prvo proveri značenje i logiku, zatim strukturu pasusa, pa tek onda gramatiku i stil. Kraće nije uvek bolje; preciznije jeste.",
+        "meaning → structure → sentence → word → punctuation"
+      ]
+    }
+  ],
+  "previousLesson": "c2-09",
+  "nextLesson": "c2-11",
+  "relatedWords": [],
+  "seo": {
+    "title": "Uređivanje teksta radi preciznosti — engleski C2",
+    "description": "Ukloni nejasnoće, višak reči, lažne parove i neželjene promene tona u završnoj redakturi. Jasno objašnjenje na srpskom sa prirodnim primerom, čestom greškom i kratko"
+  },
+  "status": "published",
+  "review": {
+    "contentReviewed": true,
+    "reviewedBy": "Automatska sadržajna provera portala",
+    "reviewedAt": "2026-08-24"
+  }
+}

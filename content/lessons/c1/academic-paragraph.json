@@ -1,0 +1,125 @@
+{
+  "id": "c1-20",
+  "slug": "academic-paragraph",
+  "level": "c1",
+  "order": 122,
+  "title": "Academic paragraph structure",
+  "titleSr": "Struktura akademskog pasusa",
+  "description": "Organizuj pasus oko tvrdnje, dokaza, tumačenja i veze sa argumentom.",
+  "prerequisites": [
+    "c1-19"
+  ],
+  "tags": [
+    "Struktura akademskog pasusa",
+    "program"
+  ],
+  "grammarTopics": [
+    "academic-paragraph"
+  ],
+  "sections": [
+    {
+      "type": "introduction",
+      "title": "Šta ćeš naučiti",
+      "body": [
+        "Organizuj pasus oko tvrdnje, dokaza, tumačenja i veze sa argumentom."
+      ]
+    },
+    {
+      "type": "explanation",
+      "title": "Pravilo i značenje",
+      "body": [
+        "Svaki pasus treba da razvija jednu kontrolnu ideju i objasni relevantnost dokaza."
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "Obrazac",
+      "formula": "claim → evidence → interpretation → link"
+    },
+    {
+      "type": "examples",
+      "title": "Primer u kontekstu",
+      "examples": [
+        {
+          "en": "The results suggest a modest effect; however, the small sample limits generalisation.",
+          "sr": "Rezultati ukazuju na skroman efekat; ipak, mali uzorak ograničava uopštavanje."
+        }
+      ]
+    },
+    {
+      "type": "serbian-speaker-note",
+      "title": "Obrati pažnju",
+      "body": [
+        "Precizna veza između rezultata i ograničenja stvara akademsku koheziju."
+      ]
+    },
+    {
+      "type": "common-mistakes",
+      "title": "Česta greška",
+      "mistakes": [
+        {
+          "wrong": "The results are interesting. The sample is small. Things are limited.",
+          "correct": "The results suggest a modest effect; however, the small sample limits generalisation.",
+          "explanation": "Precizna veza između rezultata i ograničenja stvara akademsku koheziju."
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "title": "Proveri razumevanje",
+      "questions": [
+        {
+          "id": "q1",
+          "prompt": "Izaberi pravilnu rečenicu.",
+          "options": [
+            "The results are interesting. The sample is small. Things are limited.",
+            "The results suggest a modest effect; however, the small sample limits generalisation."
+          ],
+          "correctAnswer": "The results suggest a modest effect; however, the small sample limits generalisation.",
+          "explanation": "Precizna veza između rezultata i ograničenja stvara akademsku koheziju."
+        },
+        {
+          "id": "q2",
+          "prompt": "Koji obrazac pripada ovoj temi?",
+          "options": [
+            "claim → evidence → interpretation → link",
+            "Pogrešan obrazac: The results are interesting. The sample is small. Things are limited."
+          ],
+          "correctAnswer": "claim → evidence → interpretation → link",
+          "explanation": "Za temu „Struktura akademskog pasusa” koristi se obrazac: claim → evidence → interpretation → link"
+        },
+        {
+          "id": "q3",
+          "prompt": "Koje objašnjenje pravila je tačno?",
+          "options": [
+            "Svaki pasus treba da razvija jednu kontrolnu ideju i objasni relevantnost dokaza.",
+            "Ova konstrukcija se ne koristi u savremenom engleskom jeziku."
+          ],
+          "correctAnswer": "Svaki pasus treba da razvija jednu kontrolnu ideju i objasni relevantnost dokaza.",
+          "explanation": "Svaki pasus treba da razvija jednu kontrolnu ideju i objasni relevantnost dokaza."
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "title": "Zapamti",
+      "items": [
+        "Svaki pasus treba da razvija jednu kontrolnu ideju i objasni relevantnost dokaza.",
+        "claim → evidence → interpretation → link"
+      ]
+    }
+  ],
+  "previousLesson": "c1-19",
+  "nextLesson": "c2-01",
+  "relatedWords": [],
+  "seo": {
+    "title": "Struktura akademskog pasusa — engleski C1",
+    "description": "Organizuj pasus oko tvrdnje, dokaza, tumačenja i veze sa argumentom. Jasno objašnjenje na srpskom sa prirodnim primerom, čestom greškom i kratkom proverom znanja."
+  },
+  "status": "published",
+  "review": {
+    "contentReviewed": true,
+    "reviewedBy": "Automatska sadržajna provera portala",
+    "reviewedAt": "2026-08-24"
+  }
+}

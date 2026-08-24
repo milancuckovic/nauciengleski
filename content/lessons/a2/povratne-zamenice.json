@@ -1,0 +1,125 @@
+{
+  "id": "a2-19",
+  "slug": "povratne-zamenice",
+  "level": "a2",
+  "order": 61,
+  "title": "Reflexive pronouns",
+  "titleSr": "Povratne zamenice",
+  "description": "Koristi myself, yourself, himself i druge povratne oblike.",
+  "prerequisites": [
+    "a2-18"
+  ],
+  "tags": [
+    "Povratne zamenice",
+    "program"
+  ],
+  "grammarTopics": [
+    "povratne-zamenice"
+  ],
+  "sections": [
+    {
+      "type": "introduction",
+      "title": "Šta ćeš naučiti",
+      "body": [
+        "Koristi myself, yourself, himself i druge povratne oblike."
+      ]
+    },
+    {
+      "type": "explanation",
+      "title": "Pravilo i značenje",
+      "body": [
+        "Povratna zamenica se koristi kada su subjekat i objekat ista osoba ili za naglašavanje."
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "Obrazac",
+      "formula": "S + verb + myself/yourself/himself/..."
+    },
+    {
+      "type": "examples",
+      "title": "Primer u kontekstu",
+      "examples": [
+        {
+          "en": "She taught herself to play guitar.",
+          "sr": "Sama je naučila da svira gitaru."
+        }
+      ]
+    },
+    {
+      "type": "serbian-speaker-note",
+      "title": "Obrati pažnju",
+      "body": [
+        "Herself pokazuje da je ona i učitelj i učenik."
+      ]
+    },
+    {
+      "type": "common-mistakes",
+      "title": "Česta greška",
+      "mistakes": [
+        {
+          "wrong": "She taught her to play guitar.",
+          "correct": "She taught herself to play guitar.",
+          "explanation": "Herself pokazuje da je ona i učitelj i učenik."
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "title": "Proveri razumevanje",
+      "questions": [
+        {
+          "id": "q1",
+          "prompt": "Izaberi pravilnu rečenicu.",
+          "options": [
+            "She taught her to play guitar.",
+            "She taught herself to play guitar."
+          ],
+          "correctAnswer": "She taught herself to play guitar.",
+          "explanation": "Herself pokazuje da je ona i učitelj i učenik."
+        },
+        {
+          "id": "q2",
+          "prompt": "Koji obrazac pripada ovoj temi?",
+          "options": [
+            "S + verb + myself/yourself/himself/...",
+            "Pogrešan obrazac: She taught her to play guitar."
+          ],
+          "correctAnswer": "S + verb + myself/yourself/himself/...",
+          "explanation": "Za temu „Povratne zamenice” koristi se obrazac: S + verb + myself/yourself/himself/..."
+        },
+        {
+          "id": "q3",
+          "prompt": "Koje objašnjenje pravila je tačno?",
+          "options": [
+            "Povratna zamenica se koristi kada su subjekat i objekat ista osoba ili za naglašavanje.",
+            "Ova konstrukcija se ne koristi u savremenom engleskom jeziku."
+          ],
+          "correctAnswer": "Povratna zamenica se koristi kada su subjekat i objekat ista osoba ili za naglašavanje.",
+          "explanation": "Povratna zamenica se koristi kada su subjekat i objekat ista osoba ili za naglašavanje."
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "title": "Zapamti",
+      "items": [
+        "Povratna zamenica se koristi kada su subjekat i objekat ista osoba ili za naglašavanje.",
+        "S + verb + myself/yourself/himself/..."
+      ]
+    }
+  ],
+  "previousLesson": "a2-18",
+  "nextLesson": "a2-20",
+  "relatedWords": [],
+  "seo": {
+    "title": "Povratne zamenice — engleski A2",
+    "description": "Koristi myself, yourself, himself i druge povratne oblike. Jasno objašnjenje na srpskom sa prirodnim primerom, čestom greškom i kratkom proverom znanja."
+  },
+  "status": "published",
+  "review": {
+    "contentReviewed": true,
+    "reviewedBy": "Automatska sadržajna provera portala",
+    "reviewedAt": "2026-08-24"
+  }
+}

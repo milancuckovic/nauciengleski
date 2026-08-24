@@ -1,0 +1,125 @@
+{
+  "id": "a1-16",
+  "slug": "present-continuous-sada",
+  "level": "a1",
+  "order": 37,
+  "title": "Present Continuous now",
+  "titleSr": "Present Continuous za radnju sada",
+  "description": "Opiši šta se dešava baš u trenutku govora.",
+  "prerequisites": [
+    "a1-15"
+  ],
+  "tags": [
+    "Present Continuous za radnju sada",
+    "program"
+  ],
+  "grammarTopics": [
+    "present-continuous-sada"
+  ],
+  "sections": [
+    {
+      "type": "introduction",
+      "title": "Šta ćeš naučiti",
+      "body": [
+        "Opiši šta se dešava baš u trenutku govora."
+      ]
+    },
+    {
+      "type": "explanation",
+      "title": "Pravilo i značenje",
+      "body": [
+        "Koristi am/is/are i glagol na -ing za radnju koja traje sada."
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "Obrazac",
+      "formula": "S + am/is/are + V-ing"
+    },
+    {
+      "type": "examples",
+      "title": "Primer u kontekstu",
+      "examples": [
+        {
+          "en": "They are waiting outside now.",
+          "sr": "Oni sada čekaju napolju."
+        }
+      ]
+    },
+    {
+      "type": "serbian-speaker-note",
+      "title": "Obrati pažnju",
+      "body": [
+        "Oblik na -ing ne može bez pomoćnog glagola be."
+      ]
+    },
+    {
+      "type": "common-mistakes",
+      "title": "Česta greška",
+      "mistakes": [
+        {
+          "wrong": "They waiting outside now.",
+          "correct": "They are waiting outside now.",
+          "explanation": "Oblik na -ing ne može bez pomoćnog glagola be."
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "title": "Proveri razumevanje",
+      "questions": [
+        {
+          "id": "q1",
+          "prompt": "Izaberi pravilnu rečenicu.",
+          "options": [
+            "They waiting outside now.",
+            "They are waiting outside now."
+          ],
+          "correctAnswer": "They are waiting outside now.",
+          "explanation": "Oblik na -ing ne može bez pomoćnog glagola be."
+        },
+        {
+          "id": "q2",
+          "prompt": "Koji obrazac pripada ovoj temi?",
+          "options": [
+            "S + am/is/are + V-ing",
+            "Pogrešan obrazac: They waiting outside now."
+          ],
+          "correctAnswer": "S + am/is/are + V-ing",
+          "explanation": "Za temu „Present Continuous za radnju sada” koristi se obrazac: S + am/is/are + V-ing"
+        },
+        {
+          "id": "q3",
+          "prompt": "Koje objašnjenje pravila je tačno?",
+          "options": [
+            "Koristi am/is/are i glagol na -ing za radnju koja traje sada.",
+            "Ova konstrukcija se ne koristi u savremenom engleskom jeziku."
+          ],
+          "correctAnswer": "Koristi am/is/are i glagol na -ing za radnju koja traje sada.",
+          "explanation": "Koristi am/is/are i glagol na -ing za radnju koja traje sada."
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "title": "Zapamti",
+      "items": [
+        "Koristi am/is/are i glagol na -ing za radnju koja traje sada.",
+        "S + am/is/are + V-ing"
+      ]
+    }
+  ],
+  "previousLesson": "a1-15",
+  "nextLesson": "a1-17",
+  "relatedWords": [],
+  "seo": {
+    "title": "Present Continuous za radnju sada — engleski A1",
+    "description": "Opiši šta se dešava baš u trenutku govora. Jasno objašnjenje na srpskom sa prirodnim primerom, čestom greškom i kratkom proverom znanja."
+  },
+  "status": "published",
+  "review": {
+    "contentReviewed": true,
+    "reviewedBy": "Automatska sadržajna provera portala",
+    "reviewedAt": "2026-08-24"
+  }
+}

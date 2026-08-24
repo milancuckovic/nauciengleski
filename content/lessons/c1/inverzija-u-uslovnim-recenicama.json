@@ -1,0 +1,138 @@
+{
+  "id": "c1-01",
+  "slug": "inverzija-u-uslovnim-recenicama",
+  "level": "c1",
+  "order": 103,
+  "title": "Inversion in conditionals",
+  "titleSr": "Inverzija u uslovnim rečenicama",
+  "description": "Koristi formalne uslovne konstrukcije sa had, were i should bez veznika if.",
+  "prerequisites": [
+    "b2-20"
+  ],
+  "tags": [
+    "inverzija",
+    "kondicionali",
+    "formalni stil"
+  ],
+  "grammarTopics": [
+    "conditional-inversion"
+  ],
+  "sections": [
+    {
+      "type": "introduction",
+      "title": "Formalnija alternativa za if",
+      "body": [
+        "U formalnom pisanju i pažljivo oblikovanom govoru možemo izostaviti if i staviti had, were ili should ispred subjekta. Značenje ostaje uslovno, ali ton postaje sažetiji i formalniji."
+      ]
+    },
+    {
+      "type": "rule",
+      "title": "Tri korisna obrasca",
+      "body": [
+        "Had + subjekat + past participle zamenjuje if + Past Perfect: Had I known... znači If I had known...",
+        "Were + subjekat + dopuna zamenjuje hipotetično if + were: Were the situation different...",
+        "Should + subjekat + osnovni glagol opisuje moguću buduću situaciju, često uz malu verovatnoću: Should you need help..."
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "Obrasci",
+      "formula": "Had + S + V3… | Were + S + … | Should + S + V1…"
+    },
+    {
+      "type": "examples",
+      "title": "Prirodni formalni primeri",
+      "examples": [
+        {
+          "en": "Had we known about the delay, we would have taken another train.",
+          "sr": "Da smo znali za kašnjenje, išli bismo drugim vozom."
+        },
+        {
+          "en": "Were the data more reliable, we could draw a firm conclusion.",
+          "sr": "Da su podaci pouzdaniji, mogli bismo izvesti čvrst zaključak."
+        },
+        {
+          "en": "Should you have any questions, please contact our team.",
+          "sr": "Ako budete imali pitanja, obratite se našem timu."
+        }
+      ]
+    },
+    {
+      "type": "serbian-speaker-note",
+      "title": "Stil i red reči",
+      "body": [
+        "Nemoj zadržati if kada napraviš inverziju. Kažemo Had I known, ne If had I known. Ove konstrukcije nisu nužno bolje od običnih uslovnih rečenica; biramo ih kada formalni kontekst to opravdava."
+      ]
+    },
+    {
+      "type": "common-mistakes",
+      "title": "Greške koje menjaju konstrukciju",
+      "mistakes": [
+        {
+          "wrong": "If had I known, I would have called.",
+          "correct": "Had I known, I would have called.",
+          "explanation": "Kod inverzije se if izostavlja, a had dolazi ispred subjekta."
+        },
+        {
+          "wrong": "Should you needed help, call me.",
+          "correct": "Should you need help, call me.",
+          "explanation": "Posle modalnog should koristi se osnovni oblik glagola: need."
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "title": "Preoblikuj u mislima",
+      "questions": [
+        {
+          "id": "q1",
+          "prompt": "Koja rečenica pravilno preoblikuje „If I had seen the message...” ?",
+          "options": [
+            "Had I seen the message...",
+            "Had seen I the message...",
+            "If had I seen the message..."
+          ],
+          "correctAnswer": "Had I seen the message...",
+          "explanation": "Had stoji ispred subjekta I, a if se izostavlja."
+        },
+        {
+          "id": "q2",
+          "prompt": "Izaberi formalnu varijantu za moguću buduću potrebu.",
+          "options": [
+            "Should you require assistance, let us know.",
+            "Were you require assistance, let us know.",
+            "Had you require assistance, let us know."
+          ],
+          "correctAnswer": "Should you require assistance, let us know.",
+          "explanation": "Should + subjekat + osnovni glagol koristi se za mogući budući uslov."
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "title": "Kontrolna lista",
+      "items": [
+        "Izostavi if kada koristiš inverziju.",
+        "Had se vezuje za nestvarnu prošlost, were za hipotetično stanje, a should za mogući budući uslov.",
+        "Koristi konstrukciju prvenstveno u formalnom registru."
+      ]
+    }
+  ],
+  "previousLesson": "b2-20",
+  "nextLesson": "c1-02",
+  "relatedWords": [
+    "should",
+    "were",
+    "otherwise"
+  ],
+  "seo": {
+    "title": "Inverzija u engleskim uslovnim rečenicama — C1",
+    "description": "Savladajte formalnu inverziju sa had, were i should u engleskim uslovnim rečenicama kroz jasna pravila, prirodne primere i vežbe."
+  },
+  "status": "published",
+  "review": {
+    "contentReviewed": true,
+    "reviewedBy": "Urednička provera portala",
+    "reviewedAt": "2026-08-24"
+  }
+}

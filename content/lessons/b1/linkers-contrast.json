@@ -1,0 +1,125 @@
+{
+  "id": "b1-20",
+  "slug": "linkers-contrast",
+  "level": "b1",
+  "order": 82,
+  "title": "Linkers of contrast",
+  "titleSr": "Veznici suprotnosti",
+  "description": "Poveži suprotne ideje pomoću although, however, despite i in spite of.",
+  "prerequisites": [
+    "b1-19"
+  ],
+  "tags": [
+    "Veznici suprotnosti",
+    "program"
+  ],
+  "grammarTopics": [
+    "linkers-contrast"
+  ],
+  "sections": [
+    {
+      "type": "introduction",
+      "title": "Šta ćeš naučiti",
+      "body": [
+        "Poveži suprotne ideje pomoću although, however, despite i in spite of."
+      ]
+    },
+    {
+      "type": "explanation",
+      "title": "Pravilo i značenje",
+      "body": [
+        "Although prati rečenica; despite/in spite of prati imenica ili -ing oblik; however povezuje odvojene rečenice."
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "Obrazac",
+      "formula": "although + clause | despite + noun/V-ing"
+    },
+    {
+      "type": "examples",
+      "title": "Primer u kontekstu",
+      "examples": [
+        {
+          "en": "Although it was raining, we went out.",
+          "sr": "Iako je padala kiša, izašli smo."
+        }
+      ]
+    },
+    {
+      "type": "serbian-speaker-note",
+      "title": "Obrati pažnju",
+      "body": [
+        "Despite ne može direktno ispred cele rečenice sa subjektom i glagolom."
+      ]
+    },
+    {
+      "type": "common-mistakes",
+      "title": "Česta greška",
+      "mistakes": [
+        {
+          "wrong": "Despite it was raining, we went out.",
+          "correct": "Although it was raining, we went out.",
+          "explanation": "Despite ne može direktno ispred cele rečenice sa subjektom i glagolom."
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "title": "Proveri razumevanje",
+      "questions": [
+        {
+          "id": "q1",
+          "prompt": "Izaberi pravilnu rečenicu.",
+          "options": [
+            "Despite it was raining, we went out.",
+            "Although it was raining, we went out."
+          ],
+          "correctAnswer": "Although it was raining, we went out.",
+          "explanation": "Despite ne može direktno ispred cele rečenice sa subjektom i glagolom."
+        },
+        {
+          "id": "q2",
+          "prompt": "Koji obrazac pripada ovoj temi?",
+          "options": [
+            "although + clause | despite + noun/V-ing",
+            "Pogrešan obrazac: Despite it was raining, we went out."
+          ],
+          "correctAnswer": "although + clause | despite + noun/V-ing",
+          "explanation": "Za temu „Veznici suprotnosti” koristi se obrazac: although + clause | despite + noun/V-ing"
+        },
+        {
+          "id": "q3",
+          "prompt": "Koje objašnjenje pravila je tačno?",
+          "options": [
+            "Although prati rečenica; despite/in spite of prati imenica ili -ing oblik; however povezuje odvojene rečenice.",
+            "Ova konstrukcija se ne koristi u savremenom engleskom jeziku."
+          ],
+          "correctAnswer": "Although prati rečenica; despite/in spite of prati imenica ili -ing oblik; however povezuje odvojene rečenice.",
+          "explanation": "Although prati rečenica; despite/in spite of prati imenica ili -ing oblik; however povezuje odvojene rečenice."
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "title": "Zapamti",
+      "items": [
+        "Although prati rečenica; despite/in spite of prati imenica ili -ing oblik; however povezuje odvojene rečenice.",
+        "although + clause | despite + noun/V-ing"
+      ]
+    }
+  ],
+  "previousLesson": "b1-19",
+  "nextLesson": "b2-01",
+  "relatedWords": [],
+  "seo": {
+    "title": "Veznici suprotnosti — engleski B1",
+    "description": "Poveži suprotne ideje pomoću although, however, despite i in spite of. Jasno objašnjenje na srpskom sa prirodnim primerom, čestom greškom i kratkom proverom znanja."
+  },
+  "status": "published",
+  "review": {
+    "contentReviewed": true,
+    "reviewedBy": "Automatska sadržajna provera portala",
+    "reviewedAt": "2026-08-24"
+  }
+}

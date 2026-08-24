@@ -1,0 +1,125 @@
+{
+  "id": "a2-02",
+  "slug": "past-continuous",
+  "level": "a2",
+  "order": 44,
+  "title": "Past Continuous",
+  "titleSr": "Past Continuous vreme",
+  "description": "Opiši radnju koja je bila u toku u određenom trenutku u prošlosti.",
+  "prerequisites": [
+    "a2-01"
+  ],
+  "tags": [
+    "Past Continuous vreme",
+    "program"
+  ],
+  "grammarTopics": [
+    "past-continuous"
+  ],
+  "sections": [
+    {
+      "type": "introduction",
+      "title": "Šta ćeš naučiti",
+      "body": [
+        "Opiši radnju koja je bila u toku u određenom trenutku u prošlosti."
+      ]
+    },
+    {
+      "type": "explanation",
+      "title": "Pravilo i značenje",
+      "body": [
+        "Koristi was/were + glagol-ing. Duža radnja u toku često predstavlja pozadinu za kraći događaj u Past Simple vremenu."
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "Obrazac",
+      "formula": "S + was/were + V-ing"
+    },
+    {
+      "type": "examples",
+      "title": "Primer u kontekstu",
+      "examples": [
+        {
+          "en": "I was cooking when the phone rang.",
+          "sr": "Kuvao/la sam kada je telefon zazvonio."
+        }
+      ]
+    },
+    {
+      "type": "serbian-speaker-note",
+      "title": "Obrati pažnju",
+      "body": [
+        "Posle was/were u Continuous vremenu potreban je glagol sa nastavkom -ing."
+      ]
+    },
+    {
+      "type": "common-mistakes",
+      "title": "Česta greška",
+      "mistakes": [
+        {
+          "wrong": "I was cook when the phone rang.",
+          "correct": "I was cooking when the phone rang.",
+          "explanation": "Posle was/were u Continuous vremenu potreban je glagol sa nastavkom -ing."
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "title": "Proveri razumevanje",
+      "questions": [
+        {
+          "id": "q1",
+          "prompt": "Izaberi pravilnu rečenicu.",
+          "options": [
+            "I was cook when the phone rang.",
+            "I was cooking when the phone rang."
+          ],
+          "correctAnswer": "I was cooking when the phone rang.",
+          "explanation": "Posle was/were u Continuous vremenu potreban je glagol sa nastavkom -ing."
+        },
+        {
+          "id": "q2",
+          "prompt": "Koji obrazac pripada ovoj temi?",
+          "options": [
+            "S + was/were + V-ing",
+            "Pogrešan obrazac: I was cook when the phone rang."
+          ],
+          "correctAnswer": "S + was/were + V-ing",
+          "explanation": "Za temu „Past Continuous vreme” koristi se obrazac: S + was/were + V-ing"
+        },
+        {
+          "id": "q3",
+          "prompt": "Koje objašnjenje pravila je tačno?",
+          "options": [
+            "Koristi was/were + glagol-ing. Duža radnja u toku često predstavlja pozadinu za kraći događaj u Past Simple vremenu.",
+            "Ova konstrukcija se ne koristi u savremenom engleskom jeziku."
+          ],
+          "correctAnswer": "Koristi was/were + glagol-ing. Duža radnja u toku često predstavlja pozadinu za kraći događaj u Past Simple vremenu.",
+          "explanation": "Koristi was/were + glagol-ing. Duža radnja u toku često predstavlja pozadinu za kraći događaj u Past Simple vremenu."
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "title": "Zapamti",
+      "items": [
+        "Koristi was/were + glagol-ing. Duža radnja u toku često predstavlja pozadinu za kraći događaj u Past Simple vremenu.",
+        "S + was/were + V-ing"
+      ]
+    }
+  ],
+  "previousLesson": "a2-01",
+  "nextLesson": "a2-03",
+  "relatedWords": [],
+  "seo": {
+    "title": "Past Continuous vreme — engleski A2",
+    "description": "Opiši radnju koja je bila u toku u određenom trenutku u prošlosti. Jasno objašnjenje na srpskom sa prirodnim primerom, čestom greškom i kratkom proverom znanja."
+  },
+  "status": "published",
+  "review": {
+    "contentReviewed": true,
+    "reviewedBy": "Automatska sadržajna provera portala",
+    "reviewedAt": "2026-08-24"
+  }
+}

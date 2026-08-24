@@ -1,0 +1,125 @@
+{
+  "id": "c2-02",
+  "slug": "idiomatic-precision",
+  "level": "c2",
+  "order": 124,
+  "title": "Idiomatic precision",
+  "titleSr": "Precizna upotreba idioma",
+  "description": "Koristi idiome samo kada ton, značenje i situacija zaista odgovaraju.",
+  "prerequisites": [
+    "c2-01"
+  ],
+  "tags": [
+    "Precizna upotreba idioma",
+    "program"
+  ],
+  "grammarTopics": [
+    "idiomatic-precision"
+  ],
+  "sections": [
+    {
+      "type": "introduction",
+      "title": "Šta ćeš naučiti",
+      "body": [
+        "Koristi idiome samo kada ton, značenje i situacija zaista odgovaraju."
+      ]
+    },
+    {
+      "type": "explanation",
+      "title": "Pravilo i značenje",
+      "body": [
+        "Idiom nije ukras niti doslovna jednačina. Proveri pragmatičko značenje, registar i gramatički obrazac cele fraze."
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "Obrazac",
+      "formula": "idiom + odgovarajući kontekst, bez doslovnog prevoda"
+    },
+    {
+      "type": "examples",
+      "title": "Primer u kontekstu",
+      "examples": [
+        {
+          "en": "The announcement took everyone by surprise.",
+          "sr": "Objava je sve iznenadila."
+        }
+      ]
+    },
+    {
+      "type": "serbian-speaker-note",
+      "title": "Obrati pažnju",
+      "body": [
+        "Ustaljeni izraz je take someone by surprise; zamena predloga ruši idiomatsku celinu."
+      ]
+    },
+    {
+      "type": "common-mistakes",
+      "title": "Česta greška",
+      "mistakes": [
+        {
+          "wrong": "The announcement took everyone with surprise.",
+          "correct": "The announcement took everyone by surprise.",
+          "explanation": "Ustaljeni izraz je take someone by surprise; zamena predloga ruši idiomatsku celinu."
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "title": "Proveri razumevanje",
+      "questions": [
+        {
+          "id": "q1",
+          "prompt": "Izaberi pravilnu rečenicu.",
+          "options": [
+            "The announcement took everyone with surprise.",
+            "The announcement took everyone by surprise."
+          ],
+          "correctAnswer": "The announcement took everyone by surprise.",
+          "explanation": "Ustaljeni izraz je take someone by surprise; zamena predloga ruši idiomatsku celinu."
+        },
+        {
+          "id": "q2",
+          "prompt": "Koji obrazac pripada ovoj temi?",
+          "options": [
+            "idiom + odgovarajući kontekst, bez doslovnog prevoda",
+            "Pogrešan obrazac: The announcement took everyone with surprise."
+          ],
+          "correctAnswer": "idiom + odgovarajući kontekst, bez doslovnog prevoda",
+          "explanation": "Za temu „Precizna upotreba idioma” koristi se obrazac: idiom + odgovarajući kontekst, bez doslovnog prevoda"
+        },
+        {
+          "id": "q3",
+          "prompt": "Koje objašnjenje pravila je tačno?",
+          "options": [
+            "Idiom nije ukras niti doslovna jednačina. Proveri pragmatičko značenje, registar i gramatički obrazac cele fraze.",
+            "Ova konstrukcija se ne koristi u savremenom engleskom jeziku."
+          ],
+          "correctAnswer": "Idiom nije ukras niti doslovna jednačina. Proveri pragmatičko značenje, registar i gramatički obrazac cele fraze.",
+          "explanation": "Idiom nije ukras niti doslovna jednačina. Proveri pragmatičko značenje, registar i gramatički obrazac cele fraze."
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "title": "Zapamti",
+      "items": [
+        "Idiom nije ukras niti doslovna jednačina. Proveri pragmatičko značenje, registar i gramatički obrazac cele fraze.",
+        "idiom + odgovarajući kontekst, bez doslovnog prevoda"
+      ]
+    }
+  ],
+  "previousLesson": "c2-01",
+  "nextLesson": "c2-03",
+  "relatedWords": [],
+  "seo": {
+    "title": "Precizna upotreba idioma — engleski C2",
+    "description": "Koristi idiome samo kada ton, značenje i situacija zaista odgovaraju. Jasno objašnjenje na srpskom sa prirodnim primerom, čestom greškom i kratkom proverom znanja."
+  },
+  "status": "published",
+  "review": {
+    "contentReviewed": true,
+    "reviewedBy": "Automatska sadržajna provera portala",
+    "reviewedAt": "2026-08-24"
+  }
+}

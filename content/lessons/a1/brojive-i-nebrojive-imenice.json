@@ -1,0 +1,125 @@
+{
+  "id": "a1-10",
+  "slug": "brojive-i-nebrojive-imenice",
+  "level": "a1",
+  "order": 31,
+  "title": "Countable and uncountable nouns",
+  "titleSr": "Brojive i nebrojive imenice",
+  "description": "Razlikuj stvari koje brojimo pojedinačno od materija i pojmova.",
+  "prerequisites": [
+    "a1-09"
+  ],
+  "tags": [
+    "Brojive i nebrojive imenice",
+    "program"
+  ],
+  "grammarTopics": [
+    "brojive-i-nebrojive-imenice"
+  ],
+  "sections": [
+    {
+      "type": "introduction",
+      "title": "Šta ćeš naučiti",
+      "body": [
+        "Razlikuj stvari koje brojimo pojedinačno od materija i pojmova."
+      ]
+    },
+    {
+      "type": "explanation",
+      "title": "Pravilo i značenje",
+      "body": [
+        "Brojive imenice imaju jedninu i množinu; nebrojive poput information, advice i furniture obično nemaju množinu i ne koriste a/an."
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "Obrazac",
+      "formula": "a chair / two chairs | some information"
+    },
+    {
+      "type": "examples",
+      "title": "Primer u kontekstu",
+      "examples": [
+        {
+          "en": "Can you give me some advice?",
+          "sr": "Možeš li da mi daš neki savet?"
+        }
+      ]
+    },
+    {
+      "type": "serbian-speaker-note",
+      "title": "Obrati pažnju",
+      "body": [
+        "Advice je u engleskom nebrojiva imenica; za jednu stavku kažemo a piece of advice."
+      ]
+    },
+    {
+      "type": "common-mistakes",
+      "title": "Česta greška",
+      "mistakes": [
+        {
+          "wrong": "Can you give me an advice?",
+          "correct": "Can you give me some advice?",
+          "explanation": "Advice je u engleskom nebrojiva imenica; za jednu stavku kažemo a piece of advice."
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "title": "Proveri razumevanje",
+      "questions": [
+        {
+          "id": "q1",
+          "prompt": "Izaberi pravilnu rečenicu.",
+          "options": [
+            "Can you give me an advice?",
+            "Can you give me some advice?"
+          ],
+          "correctAnswer": "Can you give me some advice?",
+          "explanation": "Advice je u engleskom nebrojiva imenica; za jednu stavku kažemo a piece of advice."
+        },
+        {
+          "id": "q2",
+          "prompt": "Koji obrazac pripada ovoj temi?",
+          "options": [
+            "a chair / two chairs | some information",
+            "Pogrešan obrazac: Can you give me an advice?"
+          ],
+          "correctAnswer": "a chair / two chairs | some information",
+          "explanation": "Za temu „Brojive i nebrojive imenice” koristi se obrazac: a chair / two chairs | some information"
+        },
+        {
+          "id": "q3",
+          "prompt": "Koje objašnjenje pravila je tačno?",
+          "options": [
+            "Brojive imenice imaju jedninu i množinu; nebrojive poput information, advice i furniture obično nemaju množinu i ne koriste a/an.",
+            "Ova konstrukcija se ne koristi u savremenom engleskom jeziku."
+          ],
+          "correctAnswer": "Brojive imenice imaju jedninu i množinu; nebrojive poput information, advice i furniture obično nemaju množinu i ne koriste a/an.",
+          "explanation": "Brojive imenice imaju jedninu i množinu; nebrojive poput information, advice i furniture obično nemaju množinu i ne koriste a/an."
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "title": "Zapamti",
+      "items": [
+        "Brojive imenice imaju jedninu i množinu; nebrojive poput information, advice i furniture obično nemaju množinu i ne koriste a/an.",
+        "a chair / two chairs | some information"
+      ]
+    }
+  ],
+  "previousLesson": "a1-09",
+  "nextLesson": "a1-11",
+  "relatedWords": [],
+  "seo": {
+    "title": "Brojive i nebrojive imenice — engleski A1",
+    "description": "Razlikuj stvari koje brojimo pojedinačno od materija i pojmova. Jasno objašnjenje na srpskom sa prirodnim primerom, čestom greškom i kratkom proverom znanja."
+  },
+  "status": "published",
+  "review": {
+    "contentReviewed": true,
+    "reviewedBy": "Automatska sadržajna provera portala",
+    "reviewedAt": "2026-08-24"
+  }
+}

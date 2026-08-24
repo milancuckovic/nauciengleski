@@ -1,0 +1,125 @@
+{
+  "id": "pre-a1-04",
+  "slug": "predmeti-u-ucionici",
+  "level": "pre-a1",
+  "order": 4,
+  "title": "Things in the classroom",
+  "titleSr": "Predmeti u učionici",
+  "description": "Imenuj najčešće predmete i zatraži ono što ti je potrebno.",
+  "prerequisites": [
+    "pre-a1-03"
+  ],
+  "tags": [
+    "Predmeti u učionici",
+    "program"
+  ],
+  "grammarTopics": [
+    "predmeti-u-ucionici"
+  ],
+  "sections": [
+    {
+      "type": "introduction",
+      "title": "Šta ćeš naučiti",
+      "body": [
+        "Imenuj najčešće predmete i zatraži ono što ti je potrebno."
+      ]
+    },
+    {
+      "type": "explanation",
+      "title": "Pravilo i značenje",
+      "body": [
+        "Za ljubazan zahtev na početnom nivou koristi Can I have ... please? Ispred jedne brojive stvari dodaj a ili an."
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "Obrazac",
+      "formula": "Can I have + a/an + predmet + please?"
+    },
+    {
+      "type": "examples",
+      "title": "Primer u kontekstu",
+      "examples": [
+        {
+          "en": "Can I have a pen, please?",
+          "sr": "Mogu li da dobijem olovku, molim vas?"
+        }
+      ]
+    },
+    {
+      "type": "serbian-speaker-note",
+      "title": "Obrati pažnju",
+      "body": [
+        "Pen je brojiva imenica u jednini, zato je potreban član a; please čini zahtev ljubaznijim."
+      ]
+    },
+    {
+      "type": "common-mistakes",
+      "title": "Česta greška",
+      "mistakes": [
+        {
+          "wrong": "Can I have pen?",
+          "correct": "Can I have a pen, please?",
+          "explanation": "Pen je brojiva imenica u jednini, zato je potreban član a; please čini zahtev ljubaznijim."
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "title": "Proveri razumevanje",
+      "questions": [
+        {
+          "id": "q1",
+          "prompt": "Izaberi pravilnu rečenicu.",
+          "options": [
+            "Can I have pen?",
+            "Can I have a pen, please?"
+          ],
+          "correctAnswer": "Can I have a pen, please?",
+          "explanation": "Pen je brojiva imenica u jednini, zato je potreban član a; please čini zahtev ljubaznijim."
+        },
+        {
+          "id": "q2",
+          "prompt": "Koji obrazac pripada ovoj temi?",
+          "options": [
+            "Can I have + a/an + predmet + please?",
+            "Pogrešan obrazac: Can I have pen?"
+          ],
+          "correctAnswer": "Can I have + a/an + predmet + please?",
+          "explanation": "Za temu „Predmeti u učionici” koristi se obrazac: Can I have + a/an + predmet + please?"
+        },
+        {
+          "id": "q3",
+          "prompt": "Koje objašnjenje pravila je tačno?",
+          "options": [
+            "Za ljubazan zahtev na početnom nivou koristi Can I have ... please? Ispred jedne brojive stvari dodaj a ili an.",
+            "Ova konstrukcija se ne koristi u savremenom engleskom jeziku."
+          ],
+          "correctAnswer": "Za ljubazan zahtev na početnom nivou koristi Can I have ... please? Ispred jedne brojive stvari dodaj a ili an.",
+          "explanation": "Za ljubazan zahtev na početnom nivou koristi Can I have ... please? Ispred jedne brojive stvari dodaj a ili an."
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "title": "Zapamti",
+      "items": [
+        "Za ljubazan zahtev na početnom nivou koristi Can I have ... please? Ispred jedne brojive stvari dodaj a ili an.",
+        "Can I have + a/an + predmet + please?"
+      ]
+    }
+  ],
+  "previousLesson": "pre-a1-03",
+  "nextLesson": "pre-a1-05",
+  "relatedWords": [],
+  "seo": {
+    "title": "Predmeti u učionici — engleski PRE-A1",
+    "description": "Imenuj najčešće predmete i zatraži ono što ti je potrebno. Jasno objašnjenje na srpskom sa prirodnim primerom, čestom greškom i kratkom proverom znanja."
+  },
+  "status": "published",
+  "review": {
+    "contentReviewed": true,
+    "reviewedBy": "Automatska sadržajna provera portala",
+    "reviewedAt": "2026-08-24"
+  }
+}

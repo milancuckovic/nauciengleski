@@ -1,0 +1,125 @@
+{
+  "id": "a2-17",
+  "slug": "too-i-enough",
+  "level": "a2",
+  "order": 59,
+  "title": "Too and enough",
+  "titleSr": "Too i enough",
+  "description": "Opiši da je nečega previše ili dovoljno.",
+  "prerequisites": [
+    "a2-16"
+  ],
+  "tags": [
+    "Too i enough",
+    "program"
+  ],
+  "grammarTopics": [
+    "too-i-enough"
+  ],
+  "sections": [
+    {
+      "type": "introduction",
+      "title": "Šta ćeš naučiti",
+      "body": [
+        "Opiši da je nečega previše ili dovoljno."
+      ]
+    },
+    {
+      "type": "explanation",
+      "title": "Pravilo i značenje",
+      "body": [
+        "Too stoji pre prideva, a enough posle prideva ili pre imenice."
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "Obrazac",
+      "formula": "too + adjective | adjective + enough | enough + noun"
+    },
+    {
+      "type": "examples",
+      "title": "Primer u kontekstu",
+      "examples": [
+        {
+          "en": "The box is too heavy to carry.",
+          "sr": "Kutija je preteška za nošenje."
+        }
+      ]
+    },
+    {
+      "type": "serbian-speaker-note",
+      "title": "Obrati pažnju",
+      "body": [
+        "Too mora stajati ispred prideva heavy."
+      ]
+    },
+    {
+      "type": "common-mistakes",
+      "title": "Česta greška",
+      "mistakes": [
+        {
+          "wrong": "The box is heavy too to carry.",
+          "correct": "The box is too heavy to carry.",
+          "explanation": "Too mora stajati ispred prideva heavy."
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "title": "Proveri razumevanje",
+      "questions": [
+        {
+          "id": "q1",
+          "prompt": "Izaberi pravilnu rečenicu.",
+          "options": [
+            "The box is heavy too to carry.",
+            "The box is too heavy to carry."
+          ],
+          "correctAnswer": "The box is too heavy to carry.",
+          "explanation": "Too mora stajati ispred prideva heavy."
+        },
+        {
+          "id": "q2",
+          "prompt": "Koji obrazac pripada ovoj temi?",
+          "options": [
+            "too + adjective | adjective + enough | enough + noun",
+            "Pogrešan obrazac: The box is heavy too to carry."
+          ],
+          "correctAnswer": "too + adjective | adjective + enough | enough + noun",
+          "explanation": "Za temu „Too i enough” koristi se obrazac: too + adjective | adjective + enough | enough + noun"
+        },
+        {
+          "id": "q3",
+          "prompt": "Koje objašnjenje pravila je tačno?",
+          "options": [
+            "Too stoji pre prideva, a enough posle prideva ili pre imenice.",
+            "Ova konstrukcija se ne koristi u savremenom engleskom jeziku."
+          ],
+          "correctAnswer": "Too stoji pre prideva, a enough posle prideva ili pre imenice.",
+          "explanation": "Too stoji pre prideva, a enough posle prideva ili pre imenice."
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "title": "Zapamti",
+      "items": [
+        "Too stoji pre prideva, a enough posle prideva ili pre imenice.",
+        "too + adjective | adjective + enough | enough + noun"
+      ]
+    }
+  ],
+  "previousLesson": "a2-16",
+  "nextLesson": "a2-18",
+  "relatedWords": [],
+  "seo": {
+    "title": "Too i enough — engleski A2",
+    "description": "Opiši da je nečega previše ili dovoljno. Jasno objašnjenje na srpskom sa prirodnim primerom, čestom greškom i kratkom proverom znanja."
+  },
+  "status": "published",
+  "review": {
+    "contentReviewed": true,
+    "reviewedBy": "Automatska sadržajna provera portala",
+    "reviewedAt": "2026-08-24"
+  }
+}

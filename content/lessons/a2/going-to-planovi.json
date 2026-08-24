@@ -1,0 +1,125 @@
+{
+  "id": "a2-03",
+  "slug": "going-to-planovi",
+  "level": "a2",
+  "order": 45,
+  "title": "Be going to",
+  "titleSr": "Planovi sa going to",
+  "description": "Govori o namerama i planovima koji već postoje.",
+  "prerequisites": [
+    "a2-02"
+  ],
+  "tags": [
+    "Planovi sa going to",
+    "program"
+  ],
+  "grammarTopics": [
+    "going-to-planovi"
+  ],
+  "sections": [
+    {
+      "type": "introduction",
+      "title": "Šta ćeš naučiti",
+      "body": [
+        "Govori o namerama i planovima koji već postoje."
+      ]
+    },
+    {
+      "type": "explanation",
+      "title": "Pravilo i značenje",
+      "body": [
+        "Koristi odgovarajući oblik be + going to + osnovni glagol. Odluka ili namera postoji pre trenutka govora."
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "Obrazac",
+      "formula": "S + am/is/are going to + V"
+    },
+    {
+      "type": "examples",
+      "title": "Primer u kontekstu",
+      "examples": [
+        {
+          "en": "We're going to move in September.",
+          "sr": "Planiramo da se preselimo u septembru."
+        }
+      ]
+    },
+    {
+      "type": "serbian-speaker-note",
+      "title": "Obrati pažnju",
+      "body": [
+        "Konstrukciji going to potreban je glagol be: we are, odnosno we're."
+      ]
+    },
+    {
+      "type": "common-mistakes",
+      "title": "Česta greška",
+      "mistakes": [
+        {
+          "wrong": "We going to move in September.",
+          "correct": "We're going to move in September.",
+          "explanation": "Konstrukciji going to potreban je glagol be: we are, odnosno we're."
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "title": "Proveri razumevanje",
+      "questions": [
+        {
+          "id": "q1",
+          "prompt": "Izaberi pravilnu rečenicu.",
+          "options": [
+            "We going to move in September.",
+            "We're going to move in September."
+          ],
+          "correctAnswer": "We're going to move in September.",
+          "explanation": "Konstrukciji going to potreban je glagol be: we are, odnosno we're."
+        },
+        {
+          "id": "q2",
+          "prompt": "Koji obrazac pripada ovoj temi?",
+          "options": [
+            "S + am/is/are going to + V",
+            "Pogrešan obrazac: We going to move in September."
+          ],
+          "correctAnswer": "S + am/is/are going to + V",
+          "explanation": "Za temu „Planovi sa going to” koristi se obrazac: S + am/is/are going to + V"
+        },
+        {
+          "id": "q3",
+          "prompt": "Koje objašnjenje pravila je tačno?",
+          "options": [
+            "Koristi odgovarajući oblik be + going to + osnovni glagol. Odluka ili namera postoji pre trenutka govora.",
+            "Ova konstrukcija se ne koristi u savremenom engleskom jeziku."
+          ],
+          "correctAnswer": "Koristi odgovarajući oblik be + going to + osnovni glagol. Odluka ili namera postoji pre trenutka govora.",
+          "explanation": "Koristi odgovarajući oblik be + going to + osnovni glagol. Odluka ili namera postoji pre trenutka govora."
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "title": "Zapamti",
+      "items": [
+        "Koristi odgovarajući oblik be + going to + osnovni glagol. Odluka ili namera postoji pre trenutka govora.",
+        "S + am/is/are going to + V"
+      ]
+    }
+  ],
+  "previousLesson": "a2-02",
+  "nextLesson": "a2-04",
+  "relatedWords": [],
+  "seo": {
+    "title": "Planovi sa going to — engleski A2",
+    "description": "Govori o namerama i planovima koji već postoje. Jasno objašnjenje na srpskom sa prirodnim primerom, čestom greškom i kratkom proverom znanja."
+  },
+  "status": "published",
+  "review": {
+    "contentReviewed": true,
+    "reviewedBy": "Automatska sadržajna provera portala",
+    "reviewedAt": "2026-08-24"
+  }
+}

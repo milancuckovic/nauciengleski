@@ -1,0 +1,125 @@
+{
+  "id": "c1-12",
+  "slug": "stance-adverbs",
+  "level": "c1",
+  "order": 114,
+  "title": "Stance adverbs",
+  "titleSr": "Prilozi stava",
+  "description": "Označi sigurnost, procenu ili izvor tvrdnje izrazima arguably, admittedly i reportedly.",
+  "prerequisites": [
+    "c1-11"
+  ],
+  "tags": [
+    "Prilozi stava",
+    "program"
+  ],
+  "grammarTopics": [
+    "stance-adverbs"
+  ],
+  "sections": [
+    {
+      "type": "introduction",
+      "title": "Šta ćeš naučiti",
+      "body": [
+        "Označi sigurnost, procenu ili izvor tvrdnje izrazima arguably, admittedly i reportedly."
+      ]
+    },
+    {
+      "type": "explanation",
+      "title": "Pravilo i značenje",
+      "body": [
+        "Prilog stava komentariše celu tvrdnju i često je izdvojen zarezom."
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "Obrazac",
+      "formula": "stance adverb, clause"
+    },
+    {
+      "type": "examples",
+      "title": "Primer u kontekstu",
+      "examples": [
+        {
+          "en": "Admittedly, the sample was relatively small.",
+          "sr": "Doduše, uzorak je bio relativno mali."
+        }
+      ]
+    },
+    {
+      "type": "serbian-speaker-note",
+      "title": "Obrati pažnju",
+      "body": [
+        "Za komentar govornika potreban je prilog admittedly."
+      ]
+    },
+    {
+      "type": "common-mistakes",
+      "title": "Česta greška",
+      "mistakes": [
+        {
+          "wrong": "Admitted, the sample was small.",
+          "correct": "Admittedly, the sample was small.",
+          "explanation": "Za komentar govornika potreban je prilog admittedly."
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "title": "Proveri razumevanje",
+      "questions": [
+        {
+          "id": "q1",
+          "prompt": "Izaberi pravilnu rečenicu.",
+          "options": [
+            "Admitted, the sample was small.",
+            "Admittedly, the sample was small."
+          ],
+          "correctAnswer": "Admittedly, the sample was small.",
+          "explanation": "Za komentar govornika potreban je prilog admittedly."
+        },
+        {
+          "id": "q2",
+          "prompt": "Koji obrazac pripada ovoj temi?",
+          "options": [
+            "stance adverb, clause",
+            "Pogrešan obrazac: Admitted, the sample was small."
+          ],
+          "correctAnswer": "stance adverb, clause",
+          "explanation": "Za temu „Prilozi stava” koristi se obrazac: stance adverb, clause"
+        },
+        {
+          "id": "q3",
+          "prompt": "Koje objašnjenje pravila je tačno?",
+          "options": [
+            "Prilog stava komentariše celu tvrdnju i često je izdvojen zarezom.",
+            "Ova konstrukcija se ne koristi u savremenom engleskom jeziku."
+          ],
+          "correctAnswer": "Prilog stava komentariše celu tvrdnju i često je izdvojen zarezom.",
+          "explanation": "Prilog stava komentariše celu tvrdnju i često je izdvojen zarezom."
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "title": "Zapamti",
+      "items": [
+        "Prilog stava komentariše celu tvrdnju i često je izdvojen zarezom.",
+        "stance adverb, clause"
+      ]
+    }
+  ],
+  "previousLesson": "c1-11",
+  "nextLesson": "c1-13",
+  "relatedWords": [],
+  "seo": {
+    "title": "Prilozi stava — engleski C1",
+    "description": "Označi sigurnost, procenu ili izvor tvrdnje izrazima arguably, admittedly i reportedly. Jasno objašnjenje na srpskom sa prirodnim primerom, čestom greškom i kratkom "
+  },
+  "status": "published",
+  "review": {
+    "contentReviewed": true,
+    "reviewedBy": "Automatska sadržajna provera portala",
+    "reviewedAt": "2026-08-24"
+  }
+}

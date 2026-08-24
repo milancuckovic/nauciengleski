@@ -1,0 +1,125 @@
+{
+  "id": "a2-09",
+  "slug": "first-conditional",
+  "level": "a2",
+  "order": 51,
+  "title": "First Conditional",
+  "titleSr": "Prvi kondicional",
+  "description": "Govori o realnoj mogućnosti u budućnosti i njenoj posledici.",
+  "prerequisites": [
+    "a2-08"
+  ],
+  "tags": [
+    "Prvi kondicional",
+    "program"
+  ],
+  "grammarTopics": [
+    "first-conditional"
+  ],
+  "sections": [
+    {
+      "type": "introduction",
+      "title": "Šta ćeš naučiti",
+      "body": [
+        "Govori o realnoj mogućnosti u budućnosti i njenoj posledici."
+      ]
+    },
+    {
+      "type": "explanation",
+      "title": "Pravilo i značenje",
+      "body": [
+        "U if delu koristi Present Simple, a u glavnoj rečenici will + glagol. Ne stavljaj will odmah posle if u ovom obrascu."
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "Obrazac",
+      "formula": "If + Present Simple, will + V"
+    },
+    {
+      "type": "examples",
+      "title": "Primer u kontekstu",
+      "examples": [
+        {
+          "en": "If it rains, we'll take a taxi.",
+          "sr": "Ako bude padala kiša, uzećemo taksi."
+        }
+      ]
+    },
+    {
+      "type": "serbian-speaker-note",
+      "title": "Obrati pažnju",
+      "body": [
+        "U prvom kondicionalu buduće značenje u if delu izražava Present Simple, ne will."
+      ]
+    },
+    {
+      "type": "common-mistakes",
+      "title": "Česta greška",
+      "mistakes": [
+        {
+          "wrong": "If it will rain, we'll take a taxi.",
+          "correct": "If it rains, we'll take a taxi.",
+          "explanation": "U prvom kondicionalu buduće značenje u if delu izražava Present Simple, ne will."
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "title": "Proveri razumevanje",
+      "questions": [
+        {
+          "id": "q1",
+          "prompt": "Izaberi pravilnu rečenicu.",
+          "options": [
+            "If it will rain, we'll take a taxi.",
+            "If it rains, we'll take a taxi."
+          ],
+          "correctAnswer": "If it rains, we'll take a taxi.",
+          "explanation": "U prvom kondicionalu buduće značenje u if delu izražava Present Simple, ne will."
+        },
+        {
+          "id": "q2",
+          "prompt": "Koji obrazac pripada ovoj temi?",
+          "options": [
+            "If + Present Simple, will + V",
+            "Pogrešan obrazac: If it will rain, we'll take a taxi."
+          ],
+          "correctAnswer": "If + Present Simple, will + V",
+          "explanation": "Za temu „Prvi kondicional” koristi se obrazac: If + Present Simple, will + V"
+        },
+        {
+          "id": "q3",
+          "prompt": "Koje objašnjenje pravila je tačno?",
+          "options": [
+            "U if delu koristi Present Simple, a u glavnoj rečenici will + glagol. Ne stavljaj will odmah posle if u ovom obrascu.",
+            "Ova konstrukcija se ne koristi u savremenom engleskom jeziku."
+          ],
+          "correctAnswer": "U if delu koristi Present Simple, a u glavnoj rečenici will + glagol. Ne stavljaj will odmah posle if u ovom obrascu.",
+          "explanation": "U if delu koristi Present Simple, a u glavnoj rečenici will + glagol. Ne stavljaj will odmah posle if u ovom obrascu."
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "title": "Zapamti",
+      "items": [
+        "U if delu koristi Present Simple, a u glavnoj rečenici will + glagol. Ne stavljaj will odmah posle if u ovom obrascu.",
+        "If + Present Simple, will + V"
+      ]
+    }
+  ],
+  "previousLesson": "a2-08",
+  "nextLesson": "a2-10",
+  "relatedWords": [],
+  "seo": {
+    "title": "Prvi kondicional — engleski A2",
+    "description": "Govori o realnoj mogućnosti u budućnosti i njenoj posledici. Jasno objašnjenje na srpskom sa prirodnim primerom, čestom greškom i kratkom proverom znanja."
+  },
+  "status": "published",
+  "review": {
+    "contentReviewed": true,
+    "reviewedBy": "Automatska sadržajna provera portala",
+    "reviewedAt": "2026-08-24"
+  }
+}

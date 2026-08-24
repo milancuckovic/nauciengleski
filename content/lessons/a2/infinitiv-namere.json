@@ -1,0 +1,125 @@
+{
+  "id": "a2-16",
+  "slug": "infinitiv-namere",
+  "level": "a2",
+  "order": 58,
+  "title": "Infinitive of purpose",
+  "titleSr": "Infinitiv za nameru",
+  "description": "Objasni zašto neko nešto radi.",
+  "prerequisites": [
+    "a2-15"
+  ],
+  "tags": [
+    "Infinitiv za nameru",
+    "program"
+  ],
+  "grammarTopics": [
+    "infinitiv-namere"
+  ],
+  "sections": [
+    {
+      "type": "introduction",
+      "title": "Šta ćeš naučiti",
+      "body": [
+        "Objasni zašto neko nešto radi."
+      ]
+    },
+    {
+      "type": "explanation",
+      "title": "Pravilo i značenje",
+      "body": [
+        "Koristi to + osnovni glagol da izraziš cilj ili nameru."
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "Obrazac",
+      "formula": "action + to + base verb"
+    },
+    {
+      "type": "examples",
+      "title": "Primer u kontekstu",
+      "examples": [
+        {
+          "en": "I went to the shop to buy milk.",
+          "sr": "Otišao/la sam u prodavnicu da kupim mleko."
+        }
+      ]
+    },
+    {
+      "type": "serbian-speaker-note",
+      "title": "Obrati pažnju",
+      "body": [
+        "Namera se ovde izražava infinitivom to buy."
+      ]
+    },
+    {
+      "type": "common-mistakes",
+      "title": "Česta greška",
+      "mistakes": [
+        {
+          "wrong": "I went to the shop for buy milk.",
+          "correct": "I went to the shop to buy milk.",
+          "explanation": "Namera se ovde izražava infinitivom to buy."
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "title": "Proveri razumevanje",
+      "questions": [
+        {
+          "id": "q1",
+          "prompt": "Izaberi pravilnu rečenicu.",
+          "options": [
+            "I went to the shop for buy milk.",
+            "I went to the shop to buy milk."
+          ],
+          "correctAnswer": "I went to the shop to buy milk.",
+          "explanation": "Namera se ovde izražava infinitivom to buy."
+        },
+        {
+          "id": "q2",
+          "prompt": "Koji obrazac pripada ovoj temi?",
+          "options": [
+            "action + to + base verb",
+            "Pogrešan obrazac: I went to the shop for buy milk."
+          ],
+          "correctAnswer": "action + to + base verb",
+          "explanation": "Za temu „Infinitiv za nameru” koristi se obrazac: action + to + base verb"
+        },
+        {
+          "id": "q3",
+          "prompt": "Koje objašnjenje pravila je tačno?",
+          "options": [
+            "Koristi to + osnovni glagol da izraziš cilj ili nameru.",
+            "Ova konstrukcija se ne koristi u savremenom engleskom jeziku."
+          ],
+          "correctAnswer": "Koristi to + osnovni glagol da izraziš cilj ili nameru.",
+          "explanation": "Koristi to + osnovni glagol da izraziš cilj ili nameru."
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "title": "Zapamti",
+      "items": [
+        "Koristi to + osnovni glagol da izraziš cilj ili nameru.",
+        "action + to + base verb"
+      ]
+    }
+  ],
+  "previousLesson": "a2-15",
+  "nextLesson": "a2-17",
+  "relatedWords": [],
+  "seo": {
+    "title": "Infinitiv za nameru — engleski A2",
+    "description": "Objasni zašto neko nešto radi. Jasno objašnjenje na srpskom sa prirodnim primerom, čestom greškom i kratkom proverom znanja."
+  },
+  "status": "published",
+  "review": {
+    "contentReviewed": true,
+    "reviewedBy": "Automatska sadržajna provera portala",
+    "reviewedAt": "2026-08-24"
+  }
+}

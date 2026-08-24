@@ -1,0 +1,125 @@
+{
+  "id": "c2-18",
+  "slug": "spoken-discourse-ellipsis",
+  "level": "c2",
+  "order": 140,
+  "title": "Ellipsis in spoken discourse",
+  "titleSr": "Elipsa u govornom diskursu",
+  "description": "Tumači izostavljene subjekte, pomoćne glagole i ponovljivi sadržaj u prirodnom razgovoru.",
+  "prerequisites": [
+    "c2-17"
+  ],
+  "tags": [
+    "Elipsa u govornom diskursu",
+    "program"
+  ],
+  "grammarTopics": [
+    "spoken-discourse-ellipsis"
+  ],
+  "sections": [
+    {
+      "type": "introduction",
+      "title": "Šta ćeš naučiti",
+      "body": [
+        "Tumači izostavljene subjekte, pomoćne glagole i ponovljivi sadržaj u prirodnom razgovoru."
+      ]
+    },
+    {
+      "type": "explanation",
+      "title": "Pravilo i značenje",
+      "body": [
+        "Govornici izostavljaju elemente koje kontekst lako vraća, ali obrazac zavisi od registra."
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "Obrazac",
+      "formula": "recoverable context → omitted element"
+    },
+    {
+      "type": "examples",
+      "title": "Primer u kontekstu",
+      "examples": [
+        {
+          "en": "Coming with us? — Might do.",
+          "sr": "Ideš s nama? — Možda."
+        }
+      ]
+    },
+    {
+      "type": "serbian-speaker-note",
+      "title": "Obrati pažnju",
+      "body": [
+        "Neformalni govor može izostaviti Are you, a do zamenjuje poznatu radnju."
+      ]
+    },
+    {
+      "type": "common-mistakes",
+      "title": "Česta greška",
+      "mistakes": [
+        {
+          "wrong": "Are coming with us? — Might doing.",
+          "correct": "Coming with us? — Might do.",
+          "explanation": "Neformalni govor može izostaviti Are you, a do zamenjuje poznatu radnju."
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "title": "Proveri razumevanje",
+      "questions": [
+        {
+          "id": "q1",
+          "prompt": "Izaberi pravilnu rečenicu.",
+          "options": [
+            "Are coming with us? — Might doing.",
+            "Coming with us? — Might do."
+          ],
+          "correctAnswer": "Coming with us? — Might do.",
+          "explanation": "Neformalni govor može izostaviti Are you, a do zamenjuje poznatu radnju."
+        },
+        {
+          "id": "q2",
+          "prompt": "Koji obrazac pripada ovoj temi?",
+          "options": [
+            "recoverable context → omitted element",
+            "Pogrešan obrazac: Are coming with us? — Might doing."
+          ],
+          "correctAnswer": "recoverable context → omitted element",
+          "explanation": "Za temu „Elipsa u govornom diskursu” koristi se obrazac: recoverable context → omitted element"
+        },
+        {
+          "id": "q3",
+          "prompt": "Koje objašnjenje pravila je tačno?",
+          "options": [
+            "Govornici izostavljaju elemente koje kontekst lako vraća, ali obrazac zavisi od registra.",
+            "Ova konstrukcija se ne koristi u savremenom engleskom jeziku."
+          ],
+          "correctAnswer": "Govornici izostavljaju elemente koje kontekst lako vraća, ali obrazac zavisi od registra.",
+          "explanation": "Govornici izostavljaju elemente koje kontekst lako vraća, ali obrazac zavisi od registra."
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "title": "Zapamti",
+      "items": [
+        "Govornici izostavljaju elemente koje kontekst lako vraća, ali obrazac zavisi od registra.",
+        "recoverable context → omitted element"
+      ]
+    }
+  ],
+  "previousLesson": "c2-17",
+  "nextLesson": "c2-19",
+  "relatedWords": [],
+  "seo": {
+    "title": "Elipsa u govornom diskursu — engleski C2",
+    "description": "Tumači izostavljene subjekte, pomoćne glagole i ponovljivi sadržaj u prirodnom razgovoru. Jasno objašnjenje na srpskom sa prirodnim primerom, čestom greškom i kratko"
+  },
+  "status": "published",
+  "review": {
+    "contentReviewed": true,
+    "reviewedBy": "Automatska sadržajna provera portala",
+    "reviewedAt": "2026-08-24"
+  }
+}

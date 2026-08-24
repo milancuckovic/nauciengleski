@@ -1,0 +1,125 @@
+{
+  "id": "a1-11",
+  "slug": "predlozi-mesta",
+  "level": "a1",
+  "order": 32,
+  "title": "Prepositions of place",
+  "titleSr": "Predlozi mesta",
+  "description": "Precizno opiši gde se predmet ili osoba nalazi.",
+  "prerequisites": [
+    "a1-10"
+  ],
+  "tags": [
+    "Predlozi mesta",
+    "program"
+  ],
+  "grammarTopics": [
+    "predlozi-mesta"
+  ],
+  "sections": [
+    {
+      "type": "introduction",
+      "title": "Šta ćeš naučiti",
+      "body": [
+        "Precizno opiši gde se predmet ili osoba nalazi."
+      ]
+    },
+    {
+      "type": "explanation",
+      "title": "Pravilo i značenje",
+      "body": [
+        "In znači unutar, on na površini, at označava tačku, a next to, between i opposite odnos prema drugim mestima."
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "Obrazac",
+      "formula": "in the room | on the table | at the station"
+    },
+    {
+      "type": "examples",
+      "title": "Primer u kontekstu",
+      "examples": [
+        {
+          "en": "The pharmacy is opposite the bank.",
+          "sr": "Apoteka je preko puta banke."
+        }
+      ]
+    },
+    {
+      "type": "serbian-speaker-note",
+      "title": "Obrati pažnju",
+      "body": [
+        "Predmet koji leži na površini stola opisujemo predlogom on, ne in."
+      ]
+    },
+    {
+      "type": "common-mistakes",
+      "title": "Česta greška",
+      "mistakes": [
+        {
+          "wrong": "The keys are in the table.",
+          "correct": "The keys are on the table.",
+          "explanation": "Predmet koji leži na površini stola opisujemo predlogom on, ne in."
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "title": "Proveri razumevanje",
+      "questions": [
+        {
+          "id": "q1",
+          "prompt": "Izaberi pravilnu rečenicu.",
+          "options": [
+            "The keys are in the table.",
+            "The keys are on the table."
+          ],
+          "correctAnswer": "The keys are on the table.",
+          "explanation": "Predmet koji leži na površini stola opisujemo predlogom on, ne in."
+        },
+        {
+          "id": "q2",
+          "prompt": "Koji obrazac pripada ovoj temi?",
+          "options": [
+            "in the room | on the table | at the station",
+            "Pogrešan obrazac: The keys are in the table."
+          ],
+          "correctAnswer": "in the room | on the table | at the station",
+          "explanation": "Za temu „Predlozi mesta” koristi se obrazac: in the room | on the table | at the station"
+        },
+        {
+          "id": "q3",
+          "prompt": "Koje objašnjenje pravila je tačno?",
+          "options": [
+            "In znači unutar, on na površini, at označava tačku, a next to, between i opposite odnos prema drugim mestima.",
+            "Ova konstrukcija se ne koristi u savremenom engleskom jeziku."
+          ],
+          "correctAnswer": "In znači unutar, on na površini, at označava tačku, a next to, between i opposite odnos prema drugim mestima.",
+          "explanation": "In znači unutar, on na površini, at označava tačku, a next to, between i opposite odnos prema drugim mestima."
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "title": "Zapamti",
+      "items": [
+        "In znači unutar, on na površini, at označava tačku, a next to, between i opposite odnos prema drugim mestima.",
+        "in the room | on the table | at the station"
+      ]
+    }
+  ],
+  "previousLesson": "a1-10",
+  "nextLesson": "a1-12",
+  "relatedWords": [],
+  "seo": {
+    "title": "Predlozi mesta — engleski A1",
+    "description": "Precizno opiši gde se predmet ili osoba nalazi. Jasno objašnjenje na srpskom sa prirodnim primerom, čestom greškom i kratkom proverom znanja."
+  },
+  "status": "published",
+  "review": {
+    "contentReviewed": true,
+    "reviewedBy": "Automatska sadržajna provera portala",
+    "reviewedAt": "2026-08-24"
+  }
+}

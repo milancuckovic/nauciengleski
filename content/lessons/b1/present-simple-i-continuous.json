@@ -1,0 +1,125 @@
+{
+  "id": "b1-02",
+  "slug": "present-simple-i-continuous",
+  "level": "b1",
+  "order": 64,
+  "title": "Present Simple vs Present Continuous",
+  "titleSr": "Present Simple i Continuous",
+  "description": "Razlikuj naviku ili trajno stanje od radnje koja je privremena ili se odvija sada.",
+  "prerequisites": [
+    "b1-01"
+  ],
+  "tags": [
+    "Present Simple i Continuous",
+    "program"
+  ],
+  "grammarTopics": [
+    "present-simple-i-continuous"
+  ],
+  "sections": [
+    {
+      "type": "introduction",
+      "title": "Šta ćeš naučiti",
+      "body": [
+        "Razlikuj naviku ili trajno stanje od radnje koja je privremena ili se odvija sada."
+      ]
+    },
+    {
+      "type": "explanation",
+      "title": "Pravilo i značenje",
+      "body": [
+        "Present Simple opisuje rutine i činjenice; Present Continuous opisuje radnju u toku ili privremenu situaciju."
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "Obrazac",
+      "formula": "I work every day | I'm working from home this week"
+    },
+    {
+      "type": "examples",
+      "title": "Primer u kontekstu",
+      "examples": [
+        {
+          "en": "I usually drive, but I'm taking the bus this week.",
+          "sr": "Obično vozim, ali ove nedelje idem autobusom."
+        }
+      ]
+    },
+    {
+      "type": "serbian-speaker-note",
+      "title": "Obrati pažnju",
+      "body": [
+        "Usually označava naviku, pa bez posebnog konteksta koristimo Present Simple."
+      ]
+    },
+    {
+      "type": "common-mistakes",
+      "title": "Česta greška",
+      "mistakes": [
+        {
+          "wrong": "I'm usually driving to work.",
+          "correct": "I usually drive to work.",
+          "explanation": "Usually označava naviku, pa bez posebnog konteksta koristimo Present Simple."
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "title": "Proveri razumevanje",
+      "questions": [
+        {
+          "id": "q1",
+          "prompt": "Izaberi pravilnu rečenicu.",
+          "options": [
+            "I'm usually driving to work.",
+            "I usually drive to work."
+          ],
+          "correctAnswer": "I usually drive to work.",
+          "explanation": "Usually označava naviku, pa bez posebnog konteksta koristimo Present Simple."
+        },
+        {
+          "id": "q2",
+          "prompt": "Koji obrazac pripada ovoj temi?",
+          "options": [
+            "I work every day | I'm working from home this week",
+            "Pogrešan obrazac: I'm usually driving to work."
+          ],
+          "correctAnswer": "I work every day | I'm working from home this week",
+          "explanation": "Za temu „Present Simple i Continuous” koristi se obrazac: I work every day | I'm working from home this week"
+        },
+        {
+          "id": "q3",
+          "prompt": "Koje objašnjenje pravila je tačno?",
+          "options": [
+            "Present Simple opisuje rutine i činjenice; Present Continuous opisuje radnju u toku ili privremenu situaciju.",
+            "Ova konstrukcija se ne koristi u savremenom engleskom jeziku."
+          ],
+          "correctAnswer": "Present Simple opisuje rutine i činjenice; Present Continuous opisuje radnju u toku ili privremenu situaciju.",
+          "explanation": "Present Simple opisuje rutine i činjenice; Present Continuous opisuje radnju u toku ili privremenu situaciju."
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "title": "Zapamti",
+      "items": [
+        "Present Simple opisuje rutine i činjenice; Present Continuous opisuje radnju u toku ili privremenu situaciju.",
+        "I work every day | I'm working from home this week"
+      ]
+    }
+  ],
+  "previousLesson": "b1-01",
+  "nextLesson": "b1-03",
+  "relatedWords": [],
+  "seo": {
+    "title": "Present Simple i Continuous — engleski B1",
+    "description": "Razlikuj naviku ili trajno stanje od radnje koja je privremena ili se odvija sada. Jasno objašnjenje na srpskom sa prirodnim primerom, čestom greškom i kratkom prove"
+  },
+  "status": "published",
+  "review": {
+    "contentReviewed": true,
+    "reviewedBy": "Automatska sadržajna provera portala",
+    "reviewedAt": "2026-08-24"
+  }
+}

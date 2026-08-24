@@ -1,0 +1,125 @@
+{
+  "id": "b2-07",
+  "slug": "participle-clauses",
+  "level": "b2",
+  "order": 89,
+  "title": "Participle clauses",
+  "titleSr": "Participijalne rečenice",
+  "description": "Sažmi povezane informacije pomoću oblika na -ing, -ed ili having + V3.",
+  "prerequisites": [
+    "b2-06"
+  ],
+  "tags": [
+    "Participijalne rečenice",
+    "program"
+  ],
+  "grammarTopics": [
+    "participle-clauses"
+  ],
+  "sections": [
+    {
+      "type": "introduction",
+      "title": "Šta ćeš naučiti",
+      "body": [
+        "Sažmi povezane informacije pomoću oblika na -ing, -ed ili having + V3."
+      ]
+    },
+    {
+      "type": "explanation",
+      "title": "Pravilo i značenje",
+      "body": [
+        "Participijalna rečenica obično ima isti logički subjekat kao glavna. Having + V3 jasno pokazuje raniju završenu radnju."
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "Obrazac",
+      "formula": "V-ing..., S + V | Having + V3..., S + V"
+    },
+    {
+      "type": "examples",
+      "title": "Primer u kontekstu",
+      "examples": [
+        {
+          "en": "Having finished the report, Ana sent it to the team.",
+          "sr": "Pošto je završila izveštaj, Ana ga je poslala timu."
+        }
+      ]
+    },
+    {
+      "type": "serbian-speaker-note",
+      "title": "Obrati pažnju",
+      "body": [
+        "Uvodna -ing konstrukcija mora logično opisivati subjekat glavne rečenice; kiša nije vozila."
+      ]
+    },
+    {
+      "type": "common-mistakes",
+      "title": "Česta greška",
+      "mistakes": [
+        {
+          "wrong": "Driving to work, the rain started.",
+          "correct": "Driving to work, I noticed that it had started to rain.",
+          "explanation": "Uvodna -ing konstrukcija mora logično opisivati subjekat glavne rečenice; kiša nije vozila."
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "title": "Proveri razumevanje",
+      "questions": [
+        {
+          "id": "q1",
+          "prompt": "Izaberi pravilnu rečenicu.",
+          "options": [
+            "Driving to work, the rain started.",
+            "Driving to work, I noticed that it had started to rain."
+          ],
+          "correctAnswer": "Driving to work, I noticed that it had started to rain.",
+          "explanation": "Uvodna -ing konstrukcija mora logično opisivati subjekat glavne rečenice; kiša nije vozila."
+        },
+        {
+          "id": "q2",
+          "prompt": "Koji obrazac pripada ovoj temi?",
+          "options": [
+            "V-ing..., S + V | Having + V3..., S + V",
+            "Pogrešan obrazac: Driving to work, the rain started."
+          ],
+          "correctAnswer": "V-ing..., S + V | Having + V3..., S + V",
+          "explanation": "Za temu „Participijalne rečenice” koristi se obrazac: V-ing..., S + V | Having + V3..., S + V"
+        },
+        {
+          "id": "q3",
+          "prompt": "Koje objašnjenje pravila je tačno?",
+          "options": [
+            "Participijalna rečenica obično ima isti logički subjekat kao glavna. Having + V3 jasno pokazuje raniju završenu radnju.",
+            "Ova konstrukcija se ne koristi u savremenom engleskom jeziku."
+          ],
+          "correctAnswer": "Participijalna rečenica obično ima isti logički subjekat kao glavna. Having + V3 jasno pokazuje raniju završenu radnju.",
+          "explanation": "Participijalna rečenica obično ima isti logički subjekat kao glavna. Having + V3 jasno pokazuje raniju završenu radnju."
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "title": "Zapamti",
+      "items": [
+        "Participijalna rečenica obično ima isti logički subjekat kao glavna. Having + V3 jasno pokazuje raniju završenu radnju.",
+        "V-ing..., S + V | Having + V3..., S + V"
+      ]
+    }
+  ],
+  "previousLesson": "b2-06",
+  "nextLesson": "b2-08",
+  "relatedWords": [],
+  "seo": {
+    "title": "Participijalne rečenice — engleski B2",
+    "description": "Sažmi povezane informacije pomoću oblika na -ing, -ed ili having + V3. Jasno objašnjenje na srpskom sa prirodnim primerom, čestom greškom i kratkom proverom znanja."
+  },
+  "status": "published",
+  "review": {
+    "contentReviewed": true,
+    "reviewedBy": "Automatska sadržajna provera portala",
+    "reviewedAt": "2026-08-24"
+  }
+}

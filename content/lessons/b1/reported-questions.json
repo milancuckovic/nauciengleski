@@ -1,0 +1,125 @@
+{
+  "id": "b1-14",
+  "slug": "reported-questions",
+  "level": "b1",
+  "order": 76,
+  "title": "Reported questions",
+  "titleSr": "Indirektno prenošenje pitanja",
+  "description": "Prenesi tuđe pitanje bez direktnog reda reči.",
+  "prerequisites": [
+    "b1-13"
+  ],
+  "tags": [
+    "Indirektno prenošenje pitanja",
+    "program"
+  ],
+  "grammarTopics": [
+    "reported-questions"
+  ],
+  "sections": [
+    {
+      "type": "introduction",
+      "title": "Šta ćeš naučiti",
+      "body": [
+        "Prenesi tuđe pitanje bez direktnog reda reči."
+      ]
+    },
+    {
+      "type": "explanation",
+      "title": "Pravilo i značenje",
+      "body": [
+        "Posle asked koristi if/whether ili upitnu reč i potvrdni red; ne koristi znak pitanja."
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "Obrazac",
+      "formula": "asked + if/wh-word + S + V"
+    },
+    {
+      "type": "examples",
+      "title": "Primer u kontekstu",
+      "examples": [
+        {
+          "en": "She asked me where I lived.",
+          "sr": "Pitala me je gde živim."
+        }
+      ]
+    },
+    {
+      "type": "serbian-speaker-note",
+      "title": "Obrati pažnju",
+      "body": [
+        "Preneseno pitanje nema inverziju ni pomoćno did."
+      ]
+    },
+    {
+      "type": "common-mistakes",
+      "title": "Česta greška",
+      "mistakes": [
+        {
+          "wrong": "She asked me where did I live.",
+          "correct": "She asked me where I lived.",
+          "explanation": "Preneseno pitanje nema inverziju ni pomoćno did."
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "title": "Proveri razumevanje",
+      "questions": [
+        {
+          "id": "q1",
+          "prompt": "Izaberi pravilnu rečenicu.",
+          "options": [
+            "She asked me where did I live.",
+            "She asked me where I lived."
+          ],
+          "correctAnswer": "She asked me where I lived.",
+          "explanation": "Preneseno pitanje nema inverziju ni pomoćno did."
+        },
+        {
+          "id": "q2",
+          "prompt": "Koji obrazac pripada ovoj temi?",
+          "options": [
+            "asked + if/wh-word + S + V",
+            "Pogrešan obrazac: She asked me where did I live."
+          ],
+          "correctAnswer": "asked + if/wh-word + S + V",
+          "explanation": "Za temu „Indirektno prenošenje pitanja” koristi se obrazac: asked + if/wh-word + S + V"
+        },
+        {
+          "id": "q3",
+          "prompt": "Koje objašnjenje pravila je tačno?",
+          "options": [
+            "Posle asked koristi if/whether ili upitnu reč i potvrdni red; ne koristi znak pitanja.",
+            "Ova konstrukcija se ne koristi u savremenom engleskom jeziku."
+          ],
+          "correctAnswer": "Posle asked koristi if/whether ili upitnu reč i potvrdni red; ne koristi znak pitanja.",
+          "explanation": "Posle asked koristi if/whether ili upitnu reč i potvrdni red; ne koristi znak pitanja."
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "title": "Zapamti",
+      "items": [
+        "Posle asked koristi if/whether ili upitnu reč i potvrdni red; ne koristi znak pitanja.",
+        "asked + if/wh-word + S + V"
+      ]
+    }
+  ],
+  "previousLesson": "b1-13",
+  "nextLesson": "b1-15",
+  "relatedWords": [],
+  "seo": {
+    "title": "Indirektno prenošenje pitanja — engleski B1",
+    "description": "Prenesi tuđe pitanje bez direktnog reda reči. Jasno objašnjenje na srpskom sa prirodnim primerom, čestom greškom i kratkom proverom znanja."
+  },
+  "status": "published",
+  "review": {
+    "contentReviewed": true,
+    "reviewedBy": "Automatska sadržajna provera portala",
+    "reviewedAt": "2026-08-24"
+  }
+}

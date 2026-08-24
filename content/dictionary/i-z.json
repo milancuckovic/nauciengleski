@@ -1,0 +1,64 @@
+[
+  {
+    "word": "meet",
+    "slug": "meet",
+    "level": "pre-a1",
+    "partOfSpeech": "glagol",
+    "phonetic": "/miːt/",
+    "translations": ["upoznati", "sresti se"],
+    "irregularForms": ["meet", "met", "met"],
+    "examples": [
+      { "en": "Nice to meet you.", "sr": "Drago mi je." },
+      {
+        "en": "Let's meet after work.",
+        "sr": "Hajde da se nađemo posle posla."
+      }
+    ],
+    "relatedWords": ["meeting"],
+    "collocations": ["meet someone", "meet a deadline"],
+    "usageNote": "Nice to meet you se prevodi prirodno kao „Drago mi je”, a ne doslovno."
+  },
+  {
+    "word": "name",
+    "slug": "name",
+    "level": "pre-a1",
+    "partOfSpeech": "imenica",
+    "phonetic": "/neɪm/",
+    "translations": ["ime", "naziv"],
+    "examples": [{ "en": "What's your name?", "sr": "Kako se zoveš?" }],
+    "relatedWords": ["surname"],
+    "collocations": ["first name", "full name"],
+    "usageNote": "Pitanje What's your name? prirodno prevodimo sa „Kako se zoveš?”"
+  },
+  {
+    "word": "university",
+    "slug": "university",
+    "level": "a1",
+    "partOfSpeech": "imenica",
+    "phonetic": "/ˌjuːnɪˈvɜːsəti/",
+    "translations": ["univerzitet"],
+    "examples": [
+      {
+        "en": "She studies at a university in London.",
+        "sr": "Studira na jednom univerzitetu u Londonu."
+      }
+    ],
+    "relatedWords": ["college", "student"],
+    "collocations": ["go to university", "university degree"],
+    "usageNote": "Počinje glasom /j/, zato kažemo a university, ne an university. U američkom engleskom school se ponekad koristi i za fakultet."
+  },
+  {
+    "word": "yesterday",
+    "slug": "yesterday",
+    "level": "a1",
+    "partOfSpeech": "prilog",
+    "phonetic": "/ˈjestədeɪ/",
+    "translations": ["juče"],
+    "examples": [
+      { "en": "I called her yesterday.", "sr": "Pozvao/la sam je juče." }
+    ],
+    "relatedWords": ["today", "tomorrow"],
+    "collocations": ["yesterday morning", "the day before yesterday"],
+    "usageNote": "Označava završeno vreme i zato se tipično koristi uz Past Simple."
+  }
+]

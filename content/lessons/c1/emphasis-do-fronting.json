@@ -1,0 +1,125 @@
+{
+  "id": "c1-09",
+  "slug": "emphasis-do-fronting",
+  "level": "c1",
+  "order": 111,
+  "title": "Emphasis with do and fronting",
+  "titleSr": "Naglašavanje pomoću do i premeštanja",
+  "description": "Promeni fokus rečenice bez menjanja njenog osnovnog značenja.",
+  "prerequisites": [
+    "c1-08"
+  ],
+  "tags": [
+    "Naglašavanje pomoću do i premeštanja",
+    "program"
+  ],
+  "grammarTopics": [
+    "emphasis-do-fronting"
+  ],
+  "sections": [
+    {
+      "type": "introduction",
+      "title": "Šta ćeš naučiti",
+      "body": [
+        "Promeni fokus rečenice bez menjanja njenog osnovnog značenja."
+      ]
+    },
+    {
+      "type": "explanation",
+      "title": "Pravilo i značenje",
+      "body": [
+        "Emphatic do pojačava potvrdni glagol; fronting pomera važan element na početak, ali mora ostati prirodno i jasno."
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "Obrazac",
+      "formula": "S + do/does/did + V | Focused element + clause"
+    },
+    {
+      "type": "examples",
+      "title": "Primer u kontekstu",
+      "examples": [
+        {
+          "en": "I do appreciate how carefully you handled the complaint.",
+          "sr": "Zaista cenim koliko ste pažljivo rešili pritužbu."
+        }
+      ]
+    },
+    {
+      "type": "serbian-speaker-note",
+      "title": "Obrati pažnju",
+      "body": [
+        "Posle naglasnog do koristi se osnovni oblik appreciate."
+      ]
+    },
+    {
+      "type": "common-mistakes",
+      "title": "Česta greška",
+      "mistakes": [
+        {
+          "wrong": "I do appreciated your help.",
+          "correct": "I do appreciate your help.",
+          "explanation": "Posle naglasnog do koristi se osnovni oblik appreciate."
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "title": "Proveri razumevanje",
+      "questions": [
+        {
+          "id": "q1",
+          "prompt": "Izaberi pravilnu rečenicu.",
+          "options": [
+            "I do appreciated your help.",
+            "I do appreciate your help."
+          ],
+          "correctAnswer": "I do appreciate your help.",
+          "explanation": "Posle naglasnog do koristi se osnovni oblik appreciate."
+        },
+        {
+          "id": "q2",
+          "prompt": "Koji obrazac pripada ovoj temi?",
+          "options": [
+            "S + do/does/did + V | Focused element + clause",
+            "Pogrešan obrazac: I do appreciated your help."
+          ],
+          "correctAnswer": "S + do/does/did + V | Focused element + clause",
+          "explanation": "Za temu „Naglašavanje pomoću do i premeštanja” koristi se obrazac: S + do/does/did + V | Focused element + clause"
+        },
+        {
+          "id": "q3",
+          "prompt": "Koje objašnjenje pravila je tačno?",
+          "options": [
+            "Emphatic do pojačava potvrdni glagol; fronting pomera važan element na početak, ali mora ostati prirodno i jasno.",
+            "Ova konstrukcija se ne koristi u savremenom engleskom jeziku."
+          ],
+          "correctAnswer": "Emphatic do pojačava potvrdni glagol; fronting pomera važan element na početak, ali mora ostati prirodno i jasno.",
+          "explanation": "Emphatic do pojačava potvrdni glagol; fronting pomera važan element na početak, ali mora ostati prirodno i jasno."
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "title": "Zapamti",
+      "items": [
+        "Emphatic do pojačava potvrdni glagol; fronting pomera važan element na početak, ali mora ostati prirodno i jasno.",
+        "S + do/does/did + V | Focused element + clause"
+      ]
+    }
+  ],
+  "previousLesson": "c1-08",
+  "nextLesson": "c1-10",
+  "relatedWords": [],
+  "seo": {
+    "title": "Naglašavanje pomoću do i premeštanja — engleski C1",
+    "description": "Promeni fokus rečenice bez menjanja njenog osnovnog značenja. Jasno objašnjenje na srpskom sa prirodnim primerom, čestom greškom i kratkom proverom znanja."
+  },
+  "status": "published",
+  "review": {
+    "contentReviewed": true,
+    "reviewedBy": "Automatska sadržajna provera portala",
+    "reviewedAt": "2026-08-24"
+  }
+}

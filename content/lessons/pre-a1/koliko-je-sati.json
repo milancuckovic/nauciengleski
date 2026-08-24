@@ -1,0 +1,125 @@
+{
+  "id": "pre-a1-08",
+  "slug": "koliko-je-sati",
+  "level": "pre-a1",
+  "order": 8,
+  "title": "What time is it?",
+  "titleSr": "Koliko je sati?",
+  "description": "Pitaj koliko je sati i reci pune sate i polovine.",
+  "prerequisites": [
+    "pre-a1-07"
+  ],
+  "tags": [
+    "Koliko je sati?",
+    "program"
+  ],
+  "grammarTopics": [
+    "koliko-je-sati"
+  ],
+  "sections": [
+    {
+      "type": "introduction",
+      "title": "Šta ćeš naučiti",
+      "body": [
+        "Pitaj koliko je sati i reci pune sate i polovine."
+      ]
+    },
+    {
+      "type": "explanation",
+      "title": "Pravilo i značenje",
+      "body": [
+        "Pitanje glasi What time is it? Za pun sat koristi It's three o'clock, a za pola sata It's half past three."
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "Obrazac",
+      "formula": "It's + broj + o'clock | It's half past + broj"
+    },
+    {
+      "type": "examples",
+      "title": "Primer u kontekstu",
+      "examples": [
+        {
+          "en": "It's half past seven.",
+          "sr": "Pola je osam."
+        }
+      ]
+    },
+    {
+      "type": "serbian-speaker-note",
+      "title": "Obrati pažnju",
+      "body": [
+        "Engleski za vreme koristi bezličnu konstrukciju it is, ne glagol have po uzoru na neke druge jezike."
+      ]
+    },
+    {
+      "type": "common-mistakes",
+      "title": "Česta greška",
+      "mistakes": [
+        {
+          "wrong": "It has seven hours.",
+          "correct": "It's seven o'clock.",
+          "explanation": "Engleski za vreme koristi bezličnu konstrukciju it is, ne glagol have po uzoru na neke druge jezike."
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "title": "Proveri razumevanje",
+      "questions": [
+        {
+          "id": "q1",
+          "prompt": "Izaberi pravilnu rečenicu.",
+          "options": [
+            "It has seven hours.",
+            "It's seven o'clock."
+          ],
+          "correctAnswer": "It's seven o'clock.",
+          "explanation": "Engleski za vreme koristi bezličnu konstrukciju it is, ne glagol have po uzoru na neke druge jezike."
+        },
+        {
+          "id": "q2",
+          "prompt": "Koji obrazac pripada ovoj temi?",
+          "options": [
+            "It's + broj + o'clock | It's half past + broj",
+            "Pogrešan obrazac: It has seven hours."
+          ],
+          "correctAnswer": "It's + broj + o'clock | It's half past + broj",
+          "explanation": "Za temu „Koliko je sati?” koristi se obrazac: It's + broj + o'clock | It's half past + broj"
+        },
+        {
+          "id": "q3",
+          "prompt": "Koje objašnjenje pravila je tačno?",
+          "options": [
+            "Pitanje glasi What time is it? Za pun sat koristi It's three o'clock, a za pola sata It's half past three.",
+            "Ova konstrukcija se ne koristi u savremenom engleskom jeziku."
+          ],
+          "correctAnswer": "Pitanje glasi What time is it? Za pun sat koristi It's three o'clock, a za pola sata It's half past three.",
+          "explanation": "Pitanje glasi What time is it? Za pun sat koristi It's three o'clock, a za pola sata It's half past three."
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "title": "Zapamti",
+      "items": [
+        "Pitanje glasi What time is it? Za pun sat koristi It's three o'clock, a za pola sata It's half past three.",
+        "It's + broj + o'clock | It's half past + broj"
+      ]
+    }
+  ],
+  "previousLesson": "pre-a1-07",
+  "nextLesson": "pre-a1-09",
+  "relatedWords": [],
+  "seo": {
+    "title": "Koliko je sati? — engleski PRE-A1",
+    "description": "Pitaj koliko je sati i reci pune sate i polovine. Jasno objašnjenje na srpskom sa prirodnim primerom, čestom greškom i kratkom proverom znanja."
+  },
+  "status": "published",
+  "review": {
+    "contentReviewed": true,
+    "reviewedBy": "Automatska sadržajna provera portala",
+    "reviewedAt": "2026-08-24"
+  }
+}

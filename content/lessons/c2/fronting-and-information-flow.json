@@ -1,0 +1,125 @@
+{
+  "id": "c2-03",
+  "slug": "fronting-and-information-flow",
+  "level": "c2",
+  "order": 125,
+  "title": "Fronting and information flow",
+  "titleSr": "Premeštanje i tok informacija",
+  "description": "Upravljaj poznatim i novim informacijama pomoću marked fronting i odložene dopune.",
+  "prerequisites": [
+    "c2-02"
+  ],
+  "tags": [
+    "Premeštanje i tok informacija",
+    "program"
+  ],
+  "grammarTopics": [
+    "fronting-and-information-flow"
+  ],
+  "sections": [
+    {
+      "type": "introduction",
+      "title": "Šta ćeš naučiti",
+      "body": [
+        "Upravljaj poznatim i novim informacijama pomoću marked fronting i odložene dopune."
+      ]
+    },
+    {
+      "type": "explanation",
+      "title": "Pravilo i značenje",
+      "body": [
+        "Početak rečenice obično povezuje tekst sa poznatim kontekstom, dok kraj nosi novu ili težu informaciju. Fronting je efektno samo sa jasnim razlogom."
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "Obrazac",
+      "formula": "Known context first → new/heavy information last"
+    },
+    {
+      "type": "examples",
+      "title": "Primer u kontekstu",
+      "examples": [
+        {
+          "en": "What the initial analysis failed to capture was the speed of the shift.",
+          "sr": "Ono što početna analiza nije obuhvatila bila je brzina promene."
+        }
+      ]
+    },
+    {
+      "type": "serbian-speaker-note",
+      "title": "Obrati pažnju",
+      "body": [
+        "Dupliranje objekta the speed/it nije standardno; cleft obrazac jasno postavlja fokus na kraj."
+      ]
+    },
+    {
+      "type": "common-mistakes",
+      "title": "Česta greška",
+      "mistakes": [
+        {
+          "wrong": "The speed, the analysis failed to capture it.",
+          "correct": "What the analysis failed to capture was the speed of the shift.",
+          "explanation": "Dupliranje objekta the speed/it nije standardno; cleft obrazac jasno postavlja fokus na kraj."
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "title": "Proveri razumevanje",
+      "questions": [
+        {
+          "id": "q1",
+          "prompt": "Izaberi pravilnu rečenicu.",
+          "options": [
+            "The speed, the analysis failed to capture it.",
+            "What the analysis failed to capture was the speed of the shift."
+          ],
+          "correctAnswer": "What the analysis failed to capture was the speed of the shift.",
+          "explanation": "Dupliranje objekta the speed/it nije standardno; cleft obrazac jasno postavlja fokus na kraj."
+        },
+        {
+          "id": "q2",
+          "prompt": "Koji obrazac pripada ovoj temi?",
+          "options": [
+            "Known context first → new/heavy information last",
+            "Pogrešan obrazac: The speed, the analysis failed to capture it."
+          ],
+          "correctAnswer": "Known context first → new/heavy information last",
+          "explanation": "Za temu „Premeštanje i tok informacija” koristi se obrazac: Known context first → new/heavy information last"
+        },
+        {
+          "id": "q3",
+          "prompt": "Koje objašnjenje pravila je tačno?",
+          "options": [
+            "Početak rečenice obično povezuje tekst sa poznatim kontekstom, dok kraj nosi novu ili težu informaciju. Fronting je efektno samo sa jasnim razlogom.",
+            "Ova konstrukcija se ne koristi u savremenom engleskom jeziku."
+          ],
+          "correctAnswer": "Početak rečenice obično povezuje tekst sa poznatim kontekstom, dok kraj nosi novu ili težu informaciju. Fronting je efektno samo sa jasnim razlogom.",
+          "explanation": "Početak rečenice obično povezuje tekst sa poznatim kontekstom, dok kraj nosi novu ili težu informaciju. Fronting je efektno samo sa jasnim razlogom."
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "title": "Zapamti",
+      "items": [
+        "Početak rečenice obično povezuje tekst sa poznatim kontekstom, dok kraj nosi novu ili težu informaciju. Fronting je efektno samo sa jasnim razlogom.",
+        "Known context first → new/heavy information last"
+      ]
+    }
+  ],
+  "previousLesson": "c2-02",
+  "nextLesson": "c2-04",
+  "relatedWords": [],
+  "seo": {
+    "title": "Premeštanje i tok informacija — engleski C2",
+    "description": "Upravljaj poznatim i novim informacijama pomoću marked fronting i odložene dopune. Jasno objašnjenje na srpskom sa prirodnim primerom, čestom greškom i kratkom prove"
+  },
+  "status": "published",
+  "review": {
+    "contentReviewed": true,
+    "reviewedBy": "Automatska sadržajna provera portala",
+    "reviewedAt": "2026-08-24"
+  }
+}

@@ -1,0 +1,125 @@
+{
+  "id": "b2-15",
+  "slug": "discourse-markers",
+  "level": "b2",
+  "order": 97,
+  "title": "Discourse markers",
+  "titleSr": "Diskursni markeri",
+  "description": "Organizuj duže objašnjenje izrazima moreover, nevertheless, in other words i consequently.",
+  "prerequisites": [
+    "b2-14"
+  ],
+  "tags": [
+    "Diskursni markeri",
+    "program"
+  ],
+  "grammarTopics": [
+    "discourse-markers"
+  ],
+  "sections": [
+    {
+      "type": "introduction",
+      "title": "Šta ćeš naučiti",
+      "body": [
+        "Organizuj duže objašnjenje izrazima moreover, nevertheless, in other words i consequently."
+      ]
+    },
+    {
+      "type": "explanation",
+      "title": "Pravilo i značenje",
+      "body": [
+        "Izaberi marker prema odnosu ideja i odvoji ga zarezom kada stoji na početku."
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "Obrazac",
+      "formula": "sentence. Marker, sentence."
+    },
+    {
+      "type": "examples",
+      "title": "Primer u kontekstu",
+      "examples": [
+        {
+          "en": "The plan is costly. Nevertheless, it may be necessary.",
+          "sr": "Plan je skup. Ipak, možda je neophodan."
+        }
+      ]
+    },
+    {
+      "type": "serbian-speaker-note",
+      "title": "Obrati pažnju",
+      "body": [
+        "Nevertheless označava suprotnost, dok moreover samo dodaje argument."
+      ]
+    },
+    {
+      "type": "common-mistakes",
+      "title": "Česta greška",
+      "mistakes": [
+        {
+          "wrong": "The plan is costly. Moreover, it may be necessary.",
+          "correct": "The plan is costly. Nevertheless, it may be necessary.",
+          "explanation": "Nevertheless označava suprotnost, dok moreover samo dodaje argument."
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "title": "Proveri razumevanje",
+      "questions": [
+        {
+          "id": "q1",
+          "prompt": "Izaberi pravilnu rečenicu.",
+          "options": [
+            "The plan is costly. Moreover, it may be necessary.",
+            "The plan is costly. Nevertheless, it may be necessary."
+          ],
+          "correctAnswer": "The plan is costly. Nevertheless, it may be necessary.",
+          "explanation": "Nevertheless označava suprotnost, dok moreover samo dodaje argument."
+        },
+        {
+          "id": "q2",
+          "prompt": "Koji obrazac pripada ovoj temi?",
+          "options": [
+            "sentence. Marker, sentence.",
+            "Pogrešan obrazac: The plan is costly. Moreover, it may be necessary."
+          ],
+          "correctAnswer": "sentence. Marker, sentence.",
+          "explanation": "Za temu „Diskursni markeri” koristi se obrazac: sentence. Marker, sentence."
+        },
+        {
+          "id": "q3",
+          "prompt": "Koje objašnjenje pravila je tačno?",
+          "options": [
+            "Izaberi marker prema odnosu ideja i odvoji ga zarezom kada stoji na početku.",
+            "Ova konstrukcija se ne koristi u savremenom engleskom jeziku."
+          ],
+          "correctAnswer": "Izaberi marker prema odnosu ideja i odvoji ga zarezom kada stoji na početku.",
+          "explanation": "Izaberi marker prema odnosu ideja i odvoji ga zarezom kada stoji na početku."
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "title": "Zapamti",
+      "items": [
+        "Izaberi marker prema odnosu ideja i odvoji ga zarezom kada stoji na početku.",
+        "sentence. Marker, sentence."
+      ]
+    }
+  ],
+  "previousLesson": "b2-14",
+  "nextLesson": "b2-16",
+  "relatedWords": [],
+  "seo": {
+    "title": "Diskursni markeri — engleski B2",
+    "description": "Organizuj duže objašnjenje izrazima moreover, nevertheless, in other words i consequently. Jasno objašnjenje na srpskom sa prirodnim primerom, čestom greškom i kratk"
+  },
+  "status": "published",
+  "review": {
+    "contentReviewed": true,
+    "reviewedBy": "Automatska sadržajna provera portala",
+    "reviewedAt": "2026-08-24"
+  }
+}

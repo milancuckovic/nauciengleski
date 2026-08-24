@@ -1,0 +1,128 @@
+{
+  "id": "pre-a1-01",
+  "slug": "pozdravi-i-predstavljanje",
+  "level": "pre-a1",
+  "order": 1,
+  "title": "Hello! My name is...",
+  "titleSr": "Pozdravi i predstavljanje",
+  "description": "Nauči kako da pozdraviš nekoga, kažeš svoje ime i pitaš drugu osobu kako se zove.",
+  "prerequisites": [],
+  "tags": [
+    "pozdravi",
+    "predstavljanje",
+    "ime"
+  ],
+  "grammarTopics": [],
+  "sections": [
+    {
+      "type": "introduction",
+      "title": "Prve reči u razgovoru",
+      "body": [
+        "Kada upoznaješ nekoga, dovoljne su ti dve kratke rečenice: pozdrav i tvoje ime. Englesko Hello odgovara našem Zdravo, dok je Hi opuštenija, veoma česta varijanta."
+      ]
+    },
+    {
+      "type": "explanation",
+      "title": "Kako kažeš svoje ime",
+      "body": [
+        "Reci My name is Ana. Možeš koristiti i kraće I'm Ana. Oblik I'm znači I am. U govoru je skraćeni oblik prirodniji.",
+        "Pitanje What's your name? znači Kako se zoveš? Reč your ovde znači tvoj ili vaše, zavisno od situacije."
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "Obrazac",
+      "formula": "Hello! + My name is / I'm + ime."
+    },
+    {
+      "type": "examples",
+      "title": "Poslušaj i ponovi",
+      "examples": [
+        {
+          "en": "Hello! My name is Mina.",
+          "sr": "Zdravo! Zovem se Mina."
+        },
+        {
+          "en": "Hi, I'm Luka. What's your name?",
+          "sr": "Ćao, ja sam Luka. Kako se zoveš?"
+        },
+        {
+          "en": "Nice to meet you.",
+          "sr": "Drago mi je."
+        }
+      ]
+    },
+    {
+      "type": "serbian-speaker-note",
+      "title": "Izgovor glasa h",
+      "body": [
+        "U reči hello izgovori početno h kao blag izdah. Nemoj ga preskočiti. Reč ne počinje glasom e."
+      ]
+    },
+    {
+      "type": "common-mistakes",
+      "title": "Česta greška",
+      "mistakes": [
+        {
+          "wrong": "I name is Marko.",
+          "correct": "My name is Marko.",
+          "explanation": "I znači ja, a my znači moj. Uz imenicu name potreban je oblik my."
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "title": "Kratka provera",
+      "questions": [
+        {
+          "id": "q1",
+          "prompt": "Dopuni: ___ name is Jelena.",
+          "options": [
+            "I",
+            "My",
+            "Me"
+          ],
+          "correctAnswer": "My",
+          "explanation": "My znači moj/moje i stoji ispred imenice name."
+        },
+        {
+          "id": "q2",
+          "prompt": "Koje pitanje znači „Kako se zoveš?”",
+          "options": [
+            "How are you?",
+            "What's your name?",
+            "Where are you?"
+          ],
+          "correctAnswer": "What's your name?",
+          "explanation": "What's your name? doslovno pita koje je ime sagovornika."
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "title": "Zapamti",
+      "items": [
+        "Hello i Hi su pozdravi.",
+        "My name is... i I'm... koristimo za predstavljanje.",
+        "What's your name? je pitanje za ime."
+      ]
+    }
+  ],
+  "previousLesson": null,
+  "nextLesson": "pre-a1-02",
+  "relatedWords": [
+    "hello",
+    "name",
+    "meet"
+  ],
+  "seo": {
+    "title": "Pozdravi i predstavljanje na engleskom — Pre-A1",
+    "description": "Naučite osnovne engleske pozdrave, kako da kažete svoje ime i pitate sagovornika kako se zove, uz prevode, izgovor i kratke vežbe."
+  },
+  "status": "published",
+  "review": {
+    "contentReviewed": true,
+    "reviewedBy": "Urednička provera portala",
+    "reviewedAt": "2026-08-24"
+  }
+}

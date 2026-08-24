@@ -1,0 +1,3074 @@
+[
+  {
+    "word": "kangaroo",
+    "slug": "kangaroo",
+    "level": "a2",
+    "partOfSpeech": "imenica",
+    "translations": ["kengur"],
+    "examples": [],
+    "relatedWords": [],
+    "collocations": [],
+    "definitionEn": "any of several herbivorous leaping marsupials of Australia and New Guinea having large powerful hind legs and a long thick tail",
+    "qualityStatus": "translation-source-only",
+    "usageNote": "Srpski prevod potiče iz javnodomenskog istorijskog izvora i zahteva dodatnu savremenu uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    },
+    "lexicalSource": {
+      "name": "Open English WordNet 2025",
+      "url": "https://en-word.net/",
+      "license": "CC BY 4.0"
+    }
+  },
+  {
+    "word": "kangaroo's",
+    "slug": "kangaroo-possessive",
+    "level": "c1",
+    "partOfSpeech": "prisvojni oblik imenice",
+    "translations": ["kengur"],
+    "examples": [],
+    "relatedWords": ["kangaroo"],
+    "collocations": [],
+    "definitionEn": "An inflected form of “kangaroo”.",
+    "formOf": "kangaroo",
+    "qualityStatus": "derived-form",
+    "usageNote": "Automatski prepoznat gramatički oblik. Srpsko značenje je nasleđeno od osnovnog oblika; oblik zahteva uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    }
+  },
+  {
+    "word": "kangaroos",
+    "slug": "kangaroos",
+    "level": "c1",
+    "partOfSpeech": "množina imenice",
+    "translations": ["kengur"],
+    "examples": [],
+    "relatedWords": ["kangaroo"],
+    "collocations": [],
+    "definitionEn": "An inflected form of “kangaroo”.",
+    "formOf": "kangaroo",
+    "qualityStatus": "derived-form",
+    "usageNote": "Automatski prepoznat gramatički oblik. Srpsko značenje je nasleđeno od osnovnog oblika; oblik zahteva uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    }
+  },
+  {
+    "word": "keel",
+    "slug": "keel",
+    "level": "a2",
+    "partOfSpeech": "imenica",
+    "translations": ["osnovica"],
+    "examples": [
+      {
+        "en": "The drunken man staggered into the room",
+        "attribution": "Open English WordNet 2025, CC BY 4.0"
+      }
+    ],
+    "relatedWords": ["stagger", "reel", "lurch", "swag", "careen"],
+    "collocations": [],
+    "definitionEn": "one of the main longitudinal beams (or plates) of the hull of a vessel; can extend vertically into the water to provide lateral stability",
+    "qualityStatus": "translation-source-only",
+    "usageNote": "Srpski prevod potiče iz javnodomenskog istorijskog izvora i zahteva dodatnu savremenu uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    },
+    "lexicalSource": {
+      "name": "Open English WordNet 2025",
+      "url": "https://en-word.net/",
+      "license": "CC BY 4.0"
+    }
+  },
+  {
+    "word": "keel's",
+    "slug": "keel-possessive",
+    "level": "c1",
+    "partOfSpeech": "prisvojni oblik imenice",
+    "translations": ["osnovica"],
+    "examples": [],
+    "relatedWords": ["keel"],
+    "collocations": [],
+    "definitionEn": "An inflected form of “keel”.",
+    "formOf": "keel",
+    "qualityStatus": "derived-form",
+    "usageNote": "Automatski prepoznat gramatički oblik. Srpsko značenje je nasleđeno od osnovnog oblika; oblik zahteva uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    }
+  },
+  {
+    "word": "keels",
+    "slug": "keels",
+    "level": "c1",
+    "partOfSpeech": "množina imenice",
+    "translations": ["osnovica"],
+    "examples": [],
+    "relatedWords": ["keel"],
+    "collocations": [],
+    "definitionEn": "An inflected form of “keel”.",
+    "formOf": "keel",
+    "qualityStatus": "derived-form",
+    "usageNote": "Automatski prepoznat gramatički oblik. Srpsko značenje je nasleđeno od osnovnog oblika; oblik zahteva uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    }
+  },
+  {
+    "word": "keen",
+    "slug": "keen",
+    "level": "a2",
+    "partOfSpeech": "pridev",
+    "translations": ["ostar"],
+    "examples": [
+      {
+        "en": "a keen blade",
+        "attribution": "Open English WordNet 2025, CC BY 4.0"
+      }
+    ],
+    "relatedWords": [
+      "cutting",
+      "knifelike",
+      "piercing",
+      "stabbing",
+      "lancinate"
+    ],
+    "collocations": ["a keen", "keen blade"],
+    "definitionEn": "having a sharp cutting edge or point",
+    "qualityStatus": "translation-source-only",
+    "usageNote": "Srpski prevod potiče iz javnodomenskog istorijskog izvora i zahteva dodatnu savremenu uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    },
+    "lexicalSource": {
+      "name": "Open English WordNet 2025",
+      "url": "https://en-word.net/",
+      "license": "CC BY 4.0"
+    }
+  },
+  {
+    "word": "keener",
+    "slug": "keener",
+    "level": "c1",
+    "partOfSpeech": "komparativ prideva",
+    "translations": ["ostar"],
+    "examples": [],
+    "relatedWords": ["keen"],
+    "collocations": [],
+    "definitionEn": "An inflected form of “keen”.",
+    "formOf": "keen",
+    "qualityStatus": "derived-form",
+    "usageNote": "Automatski prepoznat gramatički oblik. Srpsko značenje je nasleđeno od osnovnog oblika; oblik zahteva uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    }
+  },
+  {
+    "word": "keenest",
+    "slug": "keenest",
+    "level": "c1",
+    "partOfSpeech": "superlativ prideva",
+    "translations": ["ostar"],
+    "examples": [],
+    "relatedWords": ["keen"],
+    "collocations": [],
+    "definitionEn": "An inflected form of “keen”.",
+    "formOf": "keen",
+    "qualityStatus": "derived-form",
+    "usageNote": "Automatski prepoznat gramatički oblik. Srpsko značenje je nasleđeno od osnovnog oblika; oblik zahteva uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    }
+  },
+  {
+    "word": "keenness",
+    "slug": "keenness",
+    "level": "a2",
+    "partOfSpeech": "imenica",
+    "translations": ["ostrina"],
+    "examples": [
+      {
+        "en": "he argued with great acuteness",
+        "attribution": "Open English WordNet 2025, CC BY 4.0"
+      }
+    ],
+    "relatedWords": [
+      "sharpness",
+      "acuteness",
+      "acuity",
+      "eagerness",
+      "avidity"
+    ],
+    "collocations": [],
+    "definitionEn": "thinness of edge or fineness of point",
+    "qualityStatus": "translation-source-only",
+    "usageNote": "Srpski prevod potiče iz javnodomenskog istorijskog izvora i zahteva dodatnu savremenu uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    },
+    "lexicalSource": {
+      "name": "Open English WordNet 2025",
+      "url": "https://en-word.net/",
+      "license": "CC BY 4.0"
+    }
+  },
+  {
+    "word": "keenness's",
+    "slug": "keenness-possessive",
+    "level": "c1",
+    "partOfSpeech": "prisvojni oblik imenice",
+    "translations": ["ostrina"],
+    "examples": [],
+    "relatedWords": ["keenness"],
+    "collocations": [],
+    "definitionEn": "An inflected form of “keenness”.",
+    "formOf": "keenness",
+    "qualityStatus": "derived-form",
+    "usageNote": "Automatski prepoznat gramatički oblik. Srpsko značenje je nasleđeno od osnovnog oblika; oblik zahteva uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    }
+  },
+  {
+    "word": "keennesses",
+    "slug": "keennesses",
+    "level": "c1",
+    "partOfSpeech": "množina imenice",
+    "translations": ["ostrina"],
+    "examples": [],
+    "relatedWords": ["keenness"],
+    "collocations": [],
+    "definitionEn": "An inflected form of “keenness”.",
+    "formOf": "keenness",
+    "qualityStatus": "derived-form",
+    "usageNote": "Automatski prepoznat gramatički oblik. Srpsko značenje je nasleđeno od osnovnog oblika; oblik zahteva uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    }
+  },
+  {
+    "word": "keep",
+    "slug": "keep",
+    "level": "pre-a1",
+    "partOfSpeech": "glagol",
+    "translations": ["duvati"],
+    "examples": [
+      {
+        "en": "Keep it.",
+        "sr": "Zadrži ga.",
+        "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #1913087 (CK) & #8830154 (Lebad)"
+      }
+    ],
+    "relatedWords": ["hold", "donjon", "dungeon", "support", "livelihood"],
+    "collocations": ["keep it"],
+    "definitionEn": "a cell in a jail or prison",
+    "qualityStatus": "source-backed-example",
+    "usageNote": "Srpski prevod potiče iz javnodomenskog istorijskog izvora i zahteva dodatnu savremenu uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    },
+    "lexicalSource": {
+      "name": "Open English WordNet 2025",
+      "url": "https://en-word.net/",
+      "license": "CC BY 4.0"
+    }
+  },
+  {
+    "word": "keeped",
+    "slug": "keeped",
+    "level": "b1",
+    "partOfSpeech": "prošli oblik glagola",
+    "translations": ["duvati"],
+    "examples": [],
+    "relatedWords": ["keep"],
+    "collocations": [],
+    "definitionEn": "An inflected form of “keep”.",
+    "formOf": "keep",
+    "qualityStatus": "derived-form",
+    "usageNote": "Automatski prepoznat gramatički oblik. Srpsko značenje je nasleđeno od osnovnog oblika; oblik zahteva uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    }
+  },
+  {
+    "word": "keeper",
+    "slug": "keeper",
+    "level": "a2",
+    "partOfSpeech": "imenica",
+    "translations": ["nadzornik"],
+    "examples": [
+      {
+        "en": "am I my brother's keeper?",
+        "attribution": "Open English WordNet 2025, CC BY 4.0"
+      }
+    ],
+    "relatedWords": ["custodian", "steward"],
+    "collocations": ["brother's keeper"],
+    "definitionEn": "one having charge of buildings or grounds or animals",
+    "qualityStatus": "translation-source-only",
+    "usageNote": "Srpski prevod potiče iz javnodomenskog istorijskog izvora i zahteva dodatnu savremenu uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    },
+    "lexicalSource": {
+      "name": "Open English WordNet 2025",
+      "url": "https://en-word.net/",
+      "license": "CC BY 4.0"
+    }
+  },
+  {
+    "word": "keeper's",
+    "slug": "keeper-possessive",
+    "level": "c1",
+    "partOfSpeech": "prisvojni oblik imenice",
+    "translations": ["nadzornik"],
+    "examples": [],
+    "relatedWords": ["keeper"],
+    "collocations": [],
+    "definitionEn": "An inflected form of “keeper”.",
+    "formOf": "keeper",
+    "qualityStatus": "derived-form",
+    "usageNote": "Automatski prepoznat gramatički oblik. Srpsko značenje je nasleđeno od osnovnog oblika; oblik zahteva uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    }
+  },
+  {
+    "word": "keepers",
+    "slug": "keepers",
+    "level": "c1",
+    "partOfSpeech": "množina imenice",
+    "translations": ["nadzornik"],
+    "examples": [],
+    "relatedWords": ["keeper"],
+    "collocations": [],
+    "definitionEn": "An inflected form of “keeper”.",
+    "formOf": "keeper",
+    "qualityStatus": "derived-form",
+    "usageNote": "Automatski prepoznat gramatički oblik. Srpsko značenje je nasleđeno od osnovnog oblika; oblik zahteva uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    }
+  },
+  {
+    "word": "keeping",
+    "slug": "keeping",
+    "level": "b1",
+    "partOfSpeech": "-ing oblik glagola",
+    "translations": ["duvati"],
+    "examples": [
+      {
+        "en": "he left his car in my keeping",
+        "attribution": "Open English WordNet 2025, CC BY 4.0"
+      }
+    ],
+    "relatedWords": ["keep"],
+    "collocations": [],
+    "definitionEn": "the act of retaining something",
+    "formOf": "keep",
+    "qualityStatus": "derived-form",
+    "usageNote": "Automatski prepoznat gramatički oblik. Srpsko značenje je nasleđeno od osnovnog oblika; oblik zahteva uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    },
+    "lexicalSource": {
+      "name": "Open English WordNet 2025",
+      "url": "https://en-word.net/",
+      "license": "CC BY 4.0"
+    }
+  },
+  {
+    "word": "keeps",
+    "slug": "keeps",
+    "level": "b1",
+    "partOfSpeech": "treće lice jednine glagola",
+    "translations": ["duvati"],
+    "examples": [],
+    "relatedWords": ["keep"],
+    "collocations": [],
+    "definitionEn": "An inflected form of “keep”.",
+    "formOf": "keep",
+    "qualityStatus": "derived-form",
+    "usageNote": "Automatski prepoznat gramatički oblik. Srpsko značenje je nasleđeno od osnovnog oblika; oblik zahteva uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    }
+  },
+  {
+    "word": "kennel",
+    "slug": "kennel",
+    "level": "a2",
+    "partOfSpeech": "imenica",
+    "translations": ["pseda"],
+    "examples": [
+      {
+        "en": "kennel a dog",
+        "attribution": "Open English WordNet 2025, CC BY 4.0"
+      }
+    ],
+    "relatedWords": ["doghouse", "dog house"],
+    "collocations": ["kennel a"],
+    "definitionEn": "outbuilding that serves as a shelter for a dog",
+    "qualityStatus": "translation-source-only",
+    "usageNote": "Srpski prevod potiče iz javnodomenskog istorijskog izvora i zahteva dodatnu savremenu uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    },
+    "lexicalSource": {
+      "name": "Open English WordNet 2025",
+      "url": "https://en-word.net/",
+      "license": "CC BY 4.0"
+    }
+  },
+  {
+    "word": "kennel's",
+    "slug": "kennel-possessive",
+    "level": "c1",
+    "partOfSpeech": "prisvojni oblik imenice",
+    "translations": ["pseda"],
+    "examples": [],
+    "relatedWords": ["kennel"],
+    "collocations": [],
+    "definitionEn": "An inflected form of “kennel”.",
+    "formOf": "kennel",
+    "qualityStatus": "derived-form",
+    "usageNote": "Automatski prepoznat gramatički oblik. Srpsko značenje je nasleđeno od osnovnog oblika; oblik zahteva uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    }
+  },
+  {
+    "word": "kennels",
+    "slug": "kennels",
+    "level": "c1",
+    "partOfSpeech": "množina imenice",
+    "translations": ["pseda"],
+    "examples": [],
+    "relatedWords": ["kennel"],
+    "collocations": [],
+    "definitionEn": "An inflected form of “kennel”.",
+    "formOf": "kennel",
+    "qualityStatus": "derived-form",
+    "usageNote": "Automatski prepoznat gramatički oblik. Srpsko značenje je nasleđeno od osnovnog oblika; oblik zahteva uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    }
+  },
+  {
+    "word": "kerchief",
+    "slug": "kerchief",
+    "level": "a2",
+    "partOfSpeech": "imenica",
+    "translations": ["marama"],
+    "examples": [],
+    "relatedWords": [],
+    "collocations": [],
+    "definitionEn": "a square scarf that is folded into a triangle and worn over the head or about the neck",
+    "qualityStatus": "translation-source-only",
+    "usageNote": "Srpski prevod potiče iz javnodomenskog istorijskog izvora i zahteva dodatnu savremenu uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    },
+    "lexicalSource": {
+      "name": "Open English WordNet 2025",
+      "url": "https://en-word.net/",
+      "license": "CC BY 4.0"
+    }
+  },
+  {
+    "word": "kerchief's",
+    "slug": "kerchief-possessive",
+    "level": "c1",
+    "partOfSpeech": "prisvojni oblik imenice",
+    "translations": ["marama"],
+    "examples": [],
+    "relatedWords": ["kerchief"],
+    "collocations": [],
+    "definitionEn": "An inflected form of “kerchief”.",
+    "formOf": "kerchief",
+    "qualityStatus": "derived-form",
+    "usageNote": "Automatski prepoznat gramatički oblik. Srpsko značenje je nasleđeno od osnovnog oblika; oblik zahteva uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    }
+  },
+  {
+    "word": "kerchieves",
+    "slug": "kerchieves",
+    "level": "c1",
+    "partOfSpeech": "množina imenice",
+    "translations": ["marama"],
+    "examples": [],
+    "relatedWords": ["kerchief"],
+    "collocations": [],
+    "definitionEn": "An inflected form of “kerchief”.",
+    "formOf": "kerchief",
+    "qualityStatus": "derived-form",
+    "usageNote": "Automatski prepoznat gramatički oblik. Srpsko značenje je nasleđeno od osnovnog oblika; oblik zahteva uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    }
+  },
+  {
+    "word": "ketch",
+    "slug": "ketch",
+    "level": "a2",
+    "partOfSpeech": "imenica",
+    "translations": ["ruali jaki brod"],
+    "examples": [],
+    "relatedWords": [],
+    "collocations": [],
+    "definitionEn": "a sailing vessel with two masts; the mizzen is forward of the rudderpost",
+    "qualityStatus": "translation-source-only",
+    "usageNote": "Srpski prevod potiče iz javnodomenskog istorijskog izvora i zahteva dodatnu savremenu uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    },
+    "lexicalSource": {
+      "name": "Open English WordNet 2025",
+      "url": "https://en-word.net/",
+      "license": "CC BY 4.0"
+    }
+  },
+  {
+    "word": "ketch's",
+    "slug": "ketch-possessive",
+    "level": "c1",
+    "partOfSpeech": "prisvojni oblik imenice",
+    "translations": ["ruali jaki brod"],
+    "examples": [],
+    "relatedWords": ["ketch"],
+    "collocations": [],
+    "definitionEn": "An inflected form of “ketch”.",
+    "formOf": "ketch",
+    "qualityStatus": "derived-form",
+    "usageNote": "Automatski prepoznat gramatički oblik. Srpsko značenje je nasleđeno od osnovnog oblika; oblik zahteva uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    }
+  },
+  {
+    "word": "ketches",
+    "slug": "ketches",
+    "level": "c1",
+    "partOfSpeech": "množina imenice",
+    "translations": ["ruali jaki brod"],
+    "examples": [],
+    "relatedWords": ["ketch"],
+    "collocations": [],
+    "definitionEn": "An inflected form of “ketch”.",
+    "formOf": "ketch",
+    "qualityStatus": "derived-form",
+    "usageNote": "Automatski prepoznat gramatički oblik. Srpsko značenje je nasleđeno od osnovnog oblika; oblik zahteva uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    }
+  },
+  {
+    "word": "kettle-drum",
+    "slug": "kettle-drum",
+    "level": "a2",
+    "partOfSpeech": "imenica",
+    "translations": ["talambas"],
+    "examples": [],
+    "relatedWords": [],
+    "collocations": [],
+    "qualityStatus": "translation-source-only",
+    "usageNote": "Srpski prevod potiče iz javnodomenskog istorijskog izvora i zahteva dodatnu savremenu uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    }
+  },
+  {
+    "word": "kick",
+    "slug": "kick",
+    "level": "a1",
+    "partOfSpeech": "imenica",
+    "translations": ["udarati nogom", "udar"],
+    "examples": [
+      {
+        "en": "Kick it.",
+        "sr": "Šutni ga.",
+        "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #6049383 (mailohilohi) & #8852331 (Lebad)"
+      }
+    ],
+    "relatedWords": ["boot", "kicking", "gripe", "beef", "bitch"],
+    "collocations": ["kick it"],
+    "definitionEn": "the act of delivering a blow with the foot",
+    "qualityStatus": "source-backed-example",
+    "usageNote": "Srpski prevod potiče iz javnodomenskog istorijskog izvora i zahteva dodatnu savremenu uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    },
+    "lexicalSource": {
+      "name": "Open English WordNet 2025",
+      "url": "https://en-word.net/",
+      "license": "CC BY 4.0"
+    }
+  },
+  {
+    "word": "kick's",
+    "slug": "kick-possessive",
+    "level": "b1",
+    "partOfSpeech": "prisvojni oblik imenice",
+    "translations": ["udarati nogom", "udar"],
+    "examples": [],
+    "relatedWords": ["kick"],
+    "collocations": [],
+    "definitionEn": "An inflected form of “kick”.",
+    "formOf": "kick",
+    "qualityStatus": "derived-form",
+    "usageNote": "Automatski prepoznat gramatički oblik. Srpsko značenje je nasleđeno od osnovnog oblika; oblik zahteva uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    }
+  },
+  {
+    "word": "kicks",
+    "slug": "kicks",
+    "level": "b1",
+    "partOfSpeech": "množina imenice",
+    "translations": ["udarati nogom", "udar"],
+    "examples": [],
+    "relatedWords": ["kick"],
+    "collocations": [],
+    "definitionEn": "An inflected form of “kick”.",
+    "formOf": "kick",
+    "qualityStatus": "derived-form",
+    "usageNote": "Automatski prepoznat gramatički oblik. Srpsko značenje je nasleđeno od osnovnog oblika; oblik zahteva uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    }
+  },
+  {
+    "word": "kid",
+    "slug": "kid",
+    "level": "a1",
+    "partOfSpeech": "imenica",
+    "translations": ["jare"],
+    "examples": [
+      {
+        "en": "What a cute kid!",
+        "sr": "Kako slatko dete!",
+        "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #5817898 (OsoHombre) & #8810123 (Lebad)"
+      }
+    ],
+    "relatedWords": ["child", "youngster", "minor", "shaver", "nipper"],
+    "collocations": ["cute kid"],
+    "definitionEn": "young goat",
+    "qualityStatus": "source-backed-example",
+    "usageNote": "Srpski prevod potiče iz javnodomenskog istorijskog izvora i zahteva dodatnu savremenu uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    },
+    "lexicalSource": {
+      "name": "Open English WordNet 2025",
+      "url": "https://en-word.net/",
+      "license": "CC BY 4.0"
+    }
+  },
+  {
+    "word": "kid's",
+    "slug": "kid-possessive",
+    "level": "b1",
+    "partOfSpeech": "prisvojni oblik imenice",
+    "translations": ["jare"],
+    "examples": [],
+    "relatedWords": ["kid"],
+    "collocations": [],
+    "definitionEn": "An inflected form of “kid”.",
+    "formOf": "kid",
+    "qualityStatus": "derived-form",
+    "usageNote": "Automatski prepoznat gramatički oblik. Srpsko značenje je nasleđeno od osnovnog oblika; oblik zahteva uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    }
+  },
+  {
+    "word": "kidney",
+    "slug": "kidney",
+    "level": "a1",
+    "partOfSpeech": "imenica",
+    "translations": ["bubreg"],
+    "examples": [
+      {
+        "en": "urine passes out of the kidney through ureters to the bladder",
+        "attribution": "Open English WordNet 2025, CC BY 4.0"
+      }
+    ],
+    "relatedWords": [],
+    "collocations": ["the kidney", "kidney through"],
+    "definitionEn": "either of two bean-shaped excretory organs that filter wastes (especially urea) from the blood and excrete them and water in urine",
+    "qualityStatus": "translation-source-only",
+    "source": {
+      "name": "FreeDict English–Serbian",
+      "url": "https://github.com/freedict/fd-dictionaries",
+      "license": "GPL-2.0-or-later"
+    },
+    "lexicalSource": {
+      "name": "Open English WordNet 2025",
+      "url": "https://en-word.net/",
+      "license": "CC BY 4.0"
+    }
+  },
+  {
+    "word": "kidney's",
+    "slug": "kidney-possessive",
+    "level": "b2",
+    "partOfSpeech": "prisvojni oblik imenice",
+    "translations": ["bubreg"],
+    "examples": [],
+    "relatedWords": ["kidney"],
+    "collocations": [],
+    "definitionEn": "An inflected form of “kidney”.",
+    "formOf": "kidney",
+    "qualityStatus": "derived-form",
+    "usageNote": "Automatski prepoznat gramatički oblik. Srpsko značenje je nasleđeno od osnovnog oblika; oblik zahteva uredničku proveru.",
+    "source": {
+      "name": "FreeDict English–Serbian",
+      "url": "https://github.com/freedict/fd-dictionaries",
+      "license": "GPL-2.0-or-later"
+    }
+  },
+  {
+    "word": "kidneys",
+    "slug": "kidneys",
+    "level": "b2",
+    "partOfSpeech": "množina imenice",
+    "translations": ["bubreg"],
+    "examples": [],
+    "relatedWords": ["kidney"],
+    "collocations": [],
+    "definitionEn": "An inflected form of “kidney”.",
+    "formOf": "kidney",
+    "qualityStatus": "derived-form",
+    "usageNote": "Automatski prepoznat gramatički oblik. Srpsko značenje je nasleđeno od osnovnog oblika; oblik zahteva uredničku proveru.",
+    "source": {
+      "name": "FreeDict English–Serbian",
+      "url": "https://github.com/freedict/fd-dictionaries",
+      "license": "GPL-2.0-or-later"
+    }
+  },
+  {
+    "word": "kids",
+    "slug": "kids",
+    "level": "b1",
+    "partOfSpeech": "množina imenice",
+    "translations": ["jare"],
+    "examples": [],
+    "relatedWords": ["kid"],
+    "collocations": [],
+    "definitionEn": "An inflected form of “kid”.",
+    "formOf": "kid",
+    "qualityStatus": "derived-form",
+    "usageNote": "Automatski prepoznat gramatički oblik. Srpsko značenje je nasleđeno od osnovnog oblika; oblik zahteva uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    }
+  },
+  {
+    "word": "kiieeze",
+    "slug": "kiieeze",
+    "level": "a2",
+    "partOfSpeech": "glagol",
+    "translations": ["kijati"],
+    "examples": [],
+    "relatedWords": [],
+    "collocations": [],
+    "qualityStatus": "translation-source-only",
+    "usageNote": "Srpski prevod potiče iz javnodomenskog istorijskog izvora i zahteva dodatnu savremenu uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    }
+  },
+  {
+    "word": "kiieezed",
+    "slug": "kiieezed",
+    "level": "c2",
+    "partOfSpeech": "prošli oblik glagola",
+    "translations": ["kijati"],
+    "examples": [],
+    "relatedWords": ["kiieeze"],
+    "collocations": [],
+    "definitionEn": "An inflected form of “kiieeze”.",
+    "formOf": "kiieeze",
+    "qualityStatus": "derived-form",
+    "usageNote": "Automatski prepoznat gramatički oblik. Srpsko značenje je nasleđeno od osnovnog oblika; oblik zahteva uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    }
+  },
+  {
+    "word": "kiieezes",
+    "slug": "kiieezes",
+    "level": "c2",
+    "partOfSpeech": "treće lice jednine glagola",
+    "translations": ["kijati"],
+    "examples": [],
+    "relatedWords": ["kiieeze"],
+    "collocations": [],
+    "definitionEn": "An inflected form of “kiieeze”.",
+    "formOf": "kiieeze",
+    "qualityStatus": "derived-form",
+    "usageNote": "Automatski prepoznat gramatički oblik. Srpsko značenje je nasleđeno od osnovnog oblika; oblik zahteva uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    }
+  },
+  {
+    "word": "kiieezing",
+    "slug": "kiieezing",
+    "level": "c2",
+    "partOfSpeech": "-ing oblik glagola",
+    "translations": ["kijati"],
+    "examples": [],
+    "relatedWords": ["kiieeze"],
+    "collocations": [],
+    "definitionEn": "An inflected form of “kiieeze”.",
+    "formOf": "kiieeze",
+    "qualityStatus": "derived-form",
+    "usageNote": "Automatski prepoznat gramatički oblik. Srpsko značenje je nasleđeno od osnovnog oblika; oblik zahteva uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    }
+  },
+  {
+    "word": "kilo",
+    "slug": "kilo",
+    "level": "a1",
+    "partOfSpeech": "imenica",
+    "translations": ["kilogram"],
+    "examples": [
+      {
+        "en": "a kilogram is approximately 2.2 pounds",
+        "attribution": "Open English WordNet 2025, CC BY 4.0"
+      }
+    ],
+    "relatedWords": ["kilogram", "kg"],
+    "collocations": [],
+    "definitionEn": "one thousand grams; the basic unit of mass adopted under the Systeme International d'Unites",
+    "qualityStatus": "translation-source-only",
+    "source": {
+      "name": "FreeDict English–Serbian",
+      "url": "https://github.com/freedict/fd-dictionaries",
+      "license": "GPL-2.0-or-later"
+    },
+    "lexicalSource": {
+      "name": "Open English WordNet 2025",
+      "url": "https://en-word.net/",
+      "license": "CC BY 4.0"
+    }
+  },
+  {
+    "word": "kilo's",
+    "slug": "kilo-possessive",
+    "level": "b2",
+    "partOfSpeech": "prisvojni oblik imenice",
+    "translations": ["kilogram"],
+    "examples": [],
+    "relatedWords": ["kilo"],
+    "collocations": [],
+    "definitionEn": "An inflected form of “kilo”.",
+    "formOf": "kilo",
+    "qualityStatus": "derived-form",
+    "usageNote": "Automatski prepoznat gramatički oblik. Srpsko značenje je nasleđeno od osnovnog oblika; oblik zahteva uredničku proveru.",
+    "source": {
+      "name": "FreeDict English–Serbian",
+      "url": "https://github.com/freedict/fd-dictionaries",
+      "license": "GPL-2.0-or-later"
+    }
+  },
+  {
+    "word": "kilogram",
+    "slug": "kilogram",
+    "level": "a2",
+    "partOfSpeech": "imenica",
+    "translations": ["kilogram"],
+    "examples": [
+      {
+        "en": "a kilogram is approximately 2.2 pounds",
+        "attribution": "Open English WordNet 2025, CC BY 4.0"
+      }
+    ],
+    "relatedWords": ["kg", "kilo"],
+    "collocations": ["a kilogram", "kilogram is"],
+    "definitionEn": "one thousand grams; the basic unit of mass adopted under the Systeme International d'Unites",
+    "qualityStatus": "translation-source-only",
+    "usageNote": "Srpski prevod potiče iz javnodomenskog istorijskog izvora i zahteva dodatnu savremenu uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    },
+    "lexicalSource": {
+      "name": "Open English WordNet 2025",
+      "url": "https://en-word.net/",
+      "license": "CC BY 4.0"
+    }
+  },
+  {
+    "word": "kilogram's",
+    "slug": "kilogram-possessive",
+    "level": "c1",
+    "partOfSpeech": "prisvojni oblik imenice",
+    "translations": ["kilogram"],
+    "examples": [],
+    "relatedWords": ["kilogram"],
+    "collocations": [],
+    "definitionEn": "An inflected form of “kilogram”.",
+    "formOf": "kilogram",
+    "qualityStatus": "derived-form",
+    "usageNote": "Automatski prepoznat gramatički oblik. Srpsko značenje je nasleđeno od osnovnog oblika; oblik zahteva uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    }
+  },
+  {
+    "word": "kilograms",
+    "slug": "kilograms",
+    "level": "c1",
+    "partOfSpeech": "množina imenice",
+    "translations": ["kilogram"],
+    "examples": [],
+    "relatedWords": ["kilogram"],
+    "collocations": [],
+    "definitionEn": "An inflected form of “kilogram”.",
+    "formOf": "kilogram",
+    "qualityStatus": "derived-form",
+    "usageNote": "Automatski prepoznat gramatički oblik. Srpsko značenje je nasleđeno od osnovnog oblika; oblik zahteva uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    }
+  },
+  {
+    "word": "kilometer",
+    "slug": "kilometer",
+    "level": "a2",
+    "partOfSpeech": "imenica",
+    "translations": ["kilometar"],
+    "examples": [],
+    "relatedWords": ["kilometre", "km", "klick"],
+    "collocations": [],
+    "definitionEn": "a metric unit of length equal to 1000 meters (or 0.621371 miles)",
+    "qualityStatus": "translation-source-only",
+    "usageNote": "Srpski prevod potiče iz javnodomenskog istorijskog izvora i zahteva dodatnu savremenu uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    },
+    "lexicalSource": {
+      "name": "Open English WordNet 2025",
+      "url": "https://en-word.net/",
+      "license": "CC BY 4.0"
+    }
+  },
+  {
+    "word": "kilometer's",
+    "slug": "kilometer-possessive",
+    "level": "c1",
+    "partOfSpeech": "prisvojni oblik imenice",
+    "translations": ["kilometar"],
+    "examples": [],
+    "relatedWords": ["kilometer"],
+    "collocations": [],
+    "definitionEn": "An inflected form of “kilometer”.",
+    "formOf": "kilometer",
+    "qualityStatus": "derived-form",
+    "usageNote": "Automatski prepoznat gramatički oblik. Srpsko značenje je nasleđeno od osnovnog oblika; oblik zahteva uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    }
+  },
+  {
+    "word": "kilometers",
+    "slug": "kilometers",
+    "level": "c1",
+    "partOfSpeech": "množina imenice",
+    "translations": ["kilometar"],
+    "examples": [],
+    "relatedWords": ["kilometer"],
+    "collocations": [],
+    "definitionEn": "An inflected form of “kilometer”.",
+    "formOf": "kilometer",
+    "qualityStatus": "derived-form",
+    "usageNote": "Automatski prepoznat gramatički oblik. Srpsko značenje je nasleđeno od osnovnog oblika; oblik zahteva uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    }
+  },
+  {
+    "word": "kilos",
+    "slug": "kilos",
+    "level": "b2",
+    "partOfSpeech": "množina imenice",
+    "translations": ["kilogram"],
+    "examples": [],
+    "relatedWords": ["kilo"],
+    "collocations": [],
+    "definitionEn": "An inflected form of “kilo”.",
+    "formOf": "kilo",
+    "qualityStatus": "derived-form",
+    "usageNote": "Automatski prepoznat gramatički oblik. Srpsko značenje je nasleđeno od osnovnog oblika; oblik zahteva uredničku proveru.",
+    "source": {
+      "name": "FreeDict English–Serbian",
+      "url": "https://github.com/freedict/fd-dictionaries",
+      "license": "GPL-2.0-or-later"
+    }
+  },
+  {
+    "word": "kind",
+    "slug": "kind",
+    "level": "pre-a1",
+    "partOfSpeech": "imenica",
+    "translations": ["blag", "vrsta"],
+    "examples": [
+      {
+        "en": "Be kind.",
+        "sr": "Budi nežan.",
+        "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #1916315 (CK) & #8830172 (Lebad)"
+      }
+    ],
+    "relatedWords": ["tolerant", "genial", "sort", "form", "variety"],
+    "collocations": ["be kind"],
+    "definitionEn": "tolerant and forgiving under provocation",
+    "qualityStatus": "source-backed-example",
+    "usageNote": "Srpski prevod potiče iz javnodomenskog istorijskog izvora i zahteva dodatnu savremenu uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    },
+    "lexicalSource": {
+      "name": "Open English WordNet 2025",
+      "url": "https://en-word.net/",
+      "license": "CC BY 4.0"
+    }
+  },
+  {
+    "word": "kind's",
+    "slug": "kind-possessive",
+    "level": "b1",
+    "partOfSpeech": "prisvojni oblik imenice",
+    "translations": ["blag", "vrsta"],
+    "examples": [],
+    "relatedWords": ["kind"],
+    "collocations": [],
+    "definitionEn": "An inflected form of “kind”.",
+    "formOf": "kind",
+    "qualityStatus": "derived-form",
+    "usageNote": "Automatski prepoznat gramatički oblik. Srpsko značenje je nasleđeno od osnovnog oblika; oblik zahteva uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    }
+  },
+  {
+    "word": "kindness",
+    "slug": "kindness",
+    "level": "a1",
+    "partOfSpeech": "imenica",
+    "translations": ["dobrota"],
+    "examples": [
+      {
+        "en": "I'm thankful for your kindness.",
+        "sr": "Zahvalan sam na vašoj dobroti.",
+        "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #2751043 (sharptoothed) & #11083922 (Lebad)"
+      }
+    ],
+    "relatedWords": ["benignity", "forgivingness"],
+    "collocations": ["your kindness"],
+    "definitionEn": "a kind act",
+    "qualityStatus": "source-backed-example",
+    "usageNote": "Srpski prevod potiče iz javnodomenskog istorijskog izvora i zahteva dodatnu savremenu uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    },
+    "lexicalSource": {
+      "name": "Open English WordNet 2025",
+      "url": "https://en-word.net/",
+      "license": "CC BY 4.0"
+    }
+  },
+  {
+    "word": "kindness's",
+    "slug": "kindness-possessive",
+    "level": "b1",
+    "partOfSpeech": "prisvojni oblik imenice",
+    "translations": ["dobrota"],
+    "examples": [],
+    "relatedWords": ["kindness"],
+    "collocations": [],
+    "definitionEn": "An inflected form of “kindness”.",
+    "formOf": "kindness",
+    "qualityStatus": "derived-form",
+    "usageNote": "Automatski prepoznat gramatički oblik. Srpsko značenje je nasleđeno od osnovnog oblika; oblik zahteva uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    }
+  },
+  {
+    "word": "kindnesses",
+    "slug": "kindnesses",
+    "level": "b1",
+    "partOfSpeech": "množina imenice",
+    "translations": ["dobrota"],
+    "examples": [],
+    "relatedWords": ["kindness"],
+    "collocations": [],
+    "definitionEn": "An inflected form of “kindness”.",
+    "formOf": "kindness",
+    "qualityStatus": "derived-form",
+    "usageNote": "Automatski prepoznat gramatički oblik. Srpsko značenje je nasleđeno od osnovnog oblika; oblik zahteva uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    }
+  },
+  {
+    "word": "kindred",
+    "slug": "kindred",
+    "level": "a2",
+    "partOfSpeech": "pridev",
+    "translations": ["srodstvo", "srodan"],
+    "examples": [
+      {
+        "en": "kindred clans",
+        "attribution": "Open English WordNet 2025, CC BY 4.0"
+      }
+    ],
+    "relatedWords": ["akin", "kin", "kin group", "kinship group", "clan"],
+    "collocations": ["kindred clans"],
+    "definitionEn": "related by blood or marriage",
+    "qualityStatus": "translation-source-only",
+    "usageNote": "Srpski prevod potiče iz javnodomenskog istorijskog izvora i zahteva dodatnu savremenu uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    },
+    "lexicalSource": {
+      "name": "Open English WordNet 2025",
+      "url": "https://en-word.net/",
+      "license": "CC BY 4.0"
+    }
+  },
+  {
+    "word": "kindreder",
+    "slug": "kindreder",
+    "level": "c1",
+    "partOfSpeech": "komparativ prideva",
+    "translations": ["srodstvo", "srodan"],
+    "examples": [],
+    "relatedWords": ["kindred"],
+    "collocations": [],
+    "definitionEn": "An inflected form of “kindred”.",
+    "formOf": "kindred",
+    "qualityStatus": "derived-form",
+    "usageNote": "Automatski prepoznat gramatički oblik. Srpsko značenje je nasleđeno od osnovnog oblika; oblik zahteva uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    }
+  },
+  {
+    "word": "kindredest",
+    "slug": "kindredest",
+    "level": "c1",
+    "partOfSpeech": "superlativ prideva",
+    "translations": ["srodstvo", "srodan"],
+    "examples": [],
+    "relatedWords": ["kindred"],
+    "collocations": [],
+    "definitionEn": "An inflected form of “kindred”.",
+    "formOf": "kindred",
+    "qualityStatus": "derived-form",
+    "usageNote": "Automatski prepoznat gramatički oblik. Srpsko značenje je nasleđeno od osnovnog oblika; oblik zahteva uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    }
+  },
+  {
+    "word": "kinds",
+    "slug": "kinds",
+    "level": "b1",
+    "partOfSpeech": "množina imenice",
+    "translations": ["blag", "vrsta"],
+    "examples": [],
+    "relatedWords": ["kind"],
+    "collocations": [],
+    "definitionEn": "An inflected form of “kind”.",
+    "formOf": "kind",
+    "qualityStatus": "derived-form",
+    "usageNote": "Automatski prepoznat gramatički oblik. Srpsko značenje je nasleđeno od osnovnog oblika; oblik zahteva uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    }
+  },
+  {
+    "word": "king",
+    "slug": "king",
+    "level": "a1",
+    "partOfSpeech": "imenica",
+    "translations": ["kralj"],
+    "examples": [
+      {
+        "en": "The lion is the king of the jungle.",
+        "sr": "Lav je kralj džungle.",
+        "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #29846 (CM) & #2788392 (Lebad)"
+      }
+    ],
+    "relatedWords": ["baron", "business leader", "magnate", "mogul", "power"],
+    "collocations": ["the king", "king of"],
+    "definitionEn": "(chess) the weakest but the most important piece",
+    "qualityStatus": "source-backed-example",
+    "source": {
+      "name": "FreeDict English–Serbian",
+      "url": "https://github.com/freedict/fd-dictionaries",
+      "license": "GPL-2.0-or-later"
+    },
+    "lexicalSource": {
+      "name": "Open English WordNet 2025",
+      "url": "https://en-word.net/",
+      "license": "CC BY 4.0"
+    }
+  },
+  {
+    "word": "king's",
+    "slug": "king-possessive",
+    "level": "b1",
+    "partOfSpeech": "prisvojni oblik imenice",
+    "translations": ["kralj"],
+    "examples": [],
+    "relatedWords": ["king"],
+    "collocations": [],
+    "definitionEn": "An inflected form of “king”.",
+    "formOf": "king",
+    "qualityStatus": "derived-form",
+    "usageNote": "Automatski prepoznat gramatički oblik. Srpsko značenje je nasleđeno od osnovnog oblika; oblik zahteva uredničku proveru.",
+    "source": {
+      "name": "FreeDict English–Serbian",
+      "url": "https://github.com/freedict/fd-dictionaries",
+      "license": "GPL-2.0-or-later"
+    }
+  },
+  {
+    "word": "king's son",
+    "slug": "king-s-son",
+    "level": "a2",
+    "partOfSpeech": "imenica",
+    "translations": ["kraljevic"],
+    "examples": [],
+    "relatedWords": [],
+    "collocations": [],
+    "qualityStatus": "translation-source-only",
+    "usageNote": "Srpski prevod potiče iz javnodomenskog istorijskog izvora i zahteva dodatnu savremenu uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    }
+  },
+  {
+    "word": "kingdom",
+    "slug": "kingdom",
+    "level": "a2",
+    "partOfSpeech": "imenica",
+    "translations": ["kralj evina"],
+    "examples": [
+      {
+        "en": "the untroubled kingdom of reason",
+        "attribution": "Open English WordNet 2025, CC BY 4.0"
+      }
+    ],
+    "relatedWords": ["realm", "land"],
+    "collocations": ["untroubled kingdom", "kingdom of"],
+    "definitionEn": "a basic group of natural objects",
+    "qualityStatus": "translation-source-only",
+    "usageNote": "Srpski prevod potiče iz javnodomenskog istorijskog izvora i zahteva dodatnu savremenu uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    },
+    "lexicalSource": {
+      "name": "Open English WordNet 2025",
+      "url": "https://en-word.net/",
+      "license": "CC BY 4.0"
+    }
+  },
+  {
+    "word": "kingdom's",
+    "slug": "kingdom-possessive",
+    "level": "c1",
+    "partOfSpeech": "prisvojni oblik imenice",
+    "translations": ["kralj evina"],
+    "examples": [],
+    "relatedWords": ["kingdom"],
+    "collocations": [],
+    "definitionEn": "An inflected form of “kingdom”.",
+    "formOf": "kingdom",
+    "qualityStatus": "derived-form",
+    "usageNote": "Automatski prepoznat gramatički oblik. Srpsko značenje je nasleđeno od osnovnog oblika; oblik zahteva uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    }
+  },
+  {
+    "word": "kingdoms",
+    "slug": "kingdoms",
+    "level": "c1",
+    "partOfSpeech": "množina imenice",
+    "translations": ["kralj evina"],
+    "examples": [],
+    "relatedWords": ["kingdom"],
+    "collocations": [],
+    "definitionEn": "An inflected form of “kingdom”.",
+    "formOf": "kingdom",
+    "qualityStatus": "derived-form",
+    "usageNote": "Automatski prepoznat gramatički oblik. Srpsko značenje je nasleđeno od osnovnog oblika; oblik zahteva uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    }
+  },
+  {
+    "word": "kinglier",
+    "slug": "kinglier",
+    "level": "c1",
+    "partOfSpeech": "komparativ prideva",
+    "translations": ["kralj evski"],
+    "examples": [],
+    "relatedWords": ["kingly"],
+    "collocations": [],
+    "definitionEn": "An inflected form of “kingly”.",
+    "formOf": "kingly",
+    "qualityStatus": "derived-form",
+    "usageNote": "Automatski prepoznat gramatički oblik. Srpsko značenje je nasleđeno od osnovnog oblika; oblik zahteva uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    }
+  },
+  {
+    "word": "kingliest",
+    "slug": "kingliest",
+    "level": "c1",
+    "partOfSpeech": "superlativ prideva",
+    "translations": ["kralj evski"],
+    "examples": [],
+    "relatedWords": ["kingly"],
+    "collocations": [],
+    "definitionEn": "An inflected form of “kingly”.",
+    "formOf": "kingly",
+    "qualityStatus": "derived-form",
+    "usageNote": "Automatski prepoznat gramatički oblik. Srpsko značenje je nasleđeno od osnovnog oblika; oblik zahteva uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    }
+  },
+  {
+    "word": "kingly",
+    "slug": "kingly",
+    "level": "a2",
+    "partOfSpeech": "pridev",
+    "translations": ["kralj evski"],
+    "examples": [
+      {
+        "en": "symbolizing kingly power",
+        "attribution": "Open English WordNet 2025, CC BY 4.0"
+      }
+    ],
+    "relatedWords": ["kinglike"],
+    "collocations": ["symbolizing kingly", "kingly power"],
+    "definitionEn": "having the rank of or resembling or befitting a king",
+    "qualityStatus": "translation-source-only",
+    "usageNote": "Srpski prevod potiče iz javnodomenskog istorijskog izvora i zahteva dodatnu savremenu uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    },
+    "lexicalSource": {
+      "name": "Open English WordNet 2025",
+      "url": "https://en-word.net/",
+      "license": "CC BY 4.0"
+    }
+  },
+  {
+    "word": "kings",
+    "slug": "kings",
+    "level": "b1",
+    "partOfSpeech": "množina imenice",
+    "translations": ["kralj"],
+    "examples": [],
+    "relatedWords": ["king"],
+    "collocations": [],
+    "definitionEn": "An inflected form of “king”.",
+    "formOf": "king",
+    "qualityStatus": "derived-form",
+    "usageNote": "Automatski prepoznat gramatički oblik. Srpsko značenje je nasleđeno od osnovnog oblika; oblik zahteva uredničku proveru.",
+    "source": {
+      "name": "FreeDict English–Serbian",
+      "url": "https://github.com/freedict/fd-dictionaries",
+      "license": "GPL-2.0-or-later"
+    }
+  },
+  {
+    "word": "kinship",
+    "slug": "kinship",
+    "level": "a2",
+    "partOfSpeech": "glagol",
+    "translations": ["kindred"],
+    "examples": [
+      {
+        "en": "found a natural affinity with the immigrants",
+        "attribution": "Open English WordNet 2025, CC BY 4.0"
+      }
+    ],
+    "relatedWords": ["affinity", "family relationship", "relationship"],
+    "collocations": [],
+    "definitionEn": "a close connection marked by community of interests or similarity in nature or character",
+    "qualityStatus": "translation-source-only",
+    "usageNote": "Srpski prevod potiče iz javnodomenskog istorijskog izvora i zahteva dodatnu savremenu uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    },
+    "lexicalSource": {
+      "name": "Open English WordNet 2025",
+      "url": "https://en-word.net/",
+      "license": "CC BY 4.0"
+    }
+  },
+  {
+    "word": "kinshiped",
+    "slug": "kinshiped",
+    "level": "c1",
+    "partOfSpeech": "prošli oblik glagola",
+    "translations": ["kindred"],
+    "examples": [],
+    "relatedWords": ["kinship"],
+    "collocations": [],
+    "definitionEn": "An inflected form of “kinship”.",
+    "formOf": "kinship",
+    "qualityStatus": "derived-form",
+    "usageNote": "Automatski prepoznat gramatički oblik. Srpsko značenje je nasleđeno od osnovnog oblika; oblik zahteva uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    }
+  },
+  {
+    "word": "kinshiping",
+    "slug": "kinshiping",
+    "level": "c1",
+    "partOfSpeech": "-ing oblik glagola",
+    "translations": ["kindred"],
+    "examples": [],
+    "relatedWords": ["kinship"],
+    "collocations": [],
+    "definitionEn": "An inflected form of “kinship”.",
+    "formOf": "kinship",
+    "qualityStatus": "derived-form",
+    "usageNote": "Automatski prepoznat gramatički oblik. Srpsko značenje je nasleđeno od osnovnog oblika; oblik zahteva uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    }
+  },
+  {
+    "word": "kinships",
+    "slug": "kinships",
+    "level": "c1",
+    "partOfSpeech": "treće lice jednine glagola",
+    "translations": ["kindred"],
+    "examples": [],
+    "relatedWords": ["kinship"],
+    "collocations": [],
+    "definitionEn": "An inflected form of “kinship”.",
+    "formOf": "kinship",
+    "qualityStatus": "derived-form",
+    "usageNote": "Automatski prepoznat gramatički oblik. Srpsko značenje je nasleđeno od osnovnog oblika; oblik zahteva uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    }
+  },
+  {
+    "word": "kiss",
+    "slug": "kiss",
+    "level": "pre-a1",
+    "partOfSpeech": "imenica",
+    "translations": ["polj ubiti", "poljubac"],
+    "examples": [
+      {
+        "en": "Kiss me.",
+        "sr": "Poljubi me.",
+        "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #565931 (Fish) & #1166819 (Dimitrije)"
+      }
+    ],
+    "relatedWords": ["buss", "osculation", "candy kiss", "snog", "osculate"],
+    "collocations": ["kiss me"],
+    "definitionEn": "a light glancing touch",
+    "qualityStatus": "source-backed-example",
+    "usageNote": "Srpski prevod potiče iz javnodomenskog istorijskog izvora i zahteva dodatnu savremenu uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    },
+    "lexicalSource": {
+      "name": "Open English WordNet 2025",
+      "url": "https://en-word.net/",
+      "license": "CC BY 4.0"
+    }
+  },
+  {
+    "word": "kiss's",
+    "slug": "kiss-possessive",
+    "level": "b1",
+    "partOfSpeech": "prisvojni oblik imenice",
+    "translations": ["polj ubiti", "poljubac"],
+    "examples": [],
+    "relatedWords": ["kiss"],
+    "collocations": [],
+    "definitionEn": "An inflected form of “kiss”.",
+    "formOf": "kiss",
+    "qualityStatus": "derived-form",
+    "usageNote": "Automatski prepoznat gramatički oblik. Srpsko značenje je nasleđeno od osnovnog oblika; oblik zahteva uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    }
+  },
+  {
+    "word": "kisses",
+    "slug": "kisses",
+    "level": "b1",
+    "partOfSpeech": "množina imenice",
+    "translations": ["polj ubiti", "poljubac"],
+    "examples": [],
+    "relatedWords": ["kiss"],
+    "collocations": [],
+    "definitionEn": "An inflected form of “kiss”.",
+    "formOf": "kiss",
+    "qualityStatus": "derived-form",
+    "usageNote": "Automatski prepoznat gramatički oblik. Srpsko značenje je nasleđeno od osnovnog oblika; oblik zahteva uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    }
+  },
+  {
+    "word": "kitchen",
+    "slug": "kitchen",
+    "level": "a1",
+    "partOfSpeech": "imenica",
+    "translations": ["kuhinja", "kujna"],
+    "examples": [
+      {
+        "en": "There is cake in the kitchen.",
+        "sr": "U kuhinji je torta.",
+        "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #8754368 (arademaker) & #8849215 (Lebad)"
+      }
+    ],
+    "relatedWords": [],
+    "collocations": ["the kitchen"],
+    "definitionEn": "a room equipped for preparing meals",
+    "qualityStatus": "source-backed-example",
+    "source": {
+      "name": "FreeDict English–Serbian",
+      "url": "https://github.com/freedict/fd-dictionaries",
+      "license": "GPL-2.0-or-later"
+    },
+    "lexicalSource": {
+      "name": "Open English WordNet 2025",
+      "url": "https://en-word.net/",
+      "license": "CC BY 4.0"
+    }
+  },
+  {
+    "word": "kitchen's",
+    "slug": "kitchen-possessive",
+    "level": "b1",
+    "partOfSpeech": "prisvojni oblik imenice",
+    "translations": ["kuhinja", "kujna"],
+    "examples": [],
+    "relatedWords": ["kitchen"],
+    "collocations": [],
+    "definitionEn": "An inflected form of “kitchen”.",
+    "formOf": "kitchen",
+    "qualityStatus": "derived-form",
+    "usageNote": "Automatski prepoznat gramatički oblik. Srpsko značenje je nasleđeno od osnovnog oblika; oblik zahteva uredničku proveru.",
+    "source": {
+      "name": "FreeDict English–Serbian",
+      "url": "https://github.com/freedict/fd-dictionaries",
+      "license": "GPL-2.0-or-later"
+    }
+  },
+  {
+    "word": "kitchener",
+    "slug": "kitchener",
+    "level": "a2",
+    "partOfSpeech": "imenica",
+    "translations": ["furuna"],
+    "examples": [],
+    "relatedWords": [],
+    "collocations": [],
+    "qualityStatus": "translation-source-only",
+    "usageNote": "Srpski prevod potiče iz javnodomenskog istorijskog izvora i zahteva dodatnu savremenu uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    }
+  },
+  {
+    "word": "kitchener's",
+    "slug": "kitchener-possessive",
+    "level": "c1",
+    "partOfSpeech": "prisvojni oblik imenice",
+    "translations": ["furuna"],
+    "examples": [],
+    "relatedWords": ["kitchener"],
+    "collocations": [],
+    "definitionEn": "An inflected form of “kitchener”.",
+    "formOf": "kitchener",
+    "qualityStatus": "derived-form",
+    "usageNote": "Automatski prepoznat gramatički oblik. Srpsko značenje je nasleđeno od osnovnog oblika; oblik zahteva uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    }
+  },
+  {
+    "word": "kitcheners",
+    "slug": "kitcheners",
+    "level": "c1",
+    "partOfSpeech": "množina imenice",
+    "translations": ["furuna"],
+    "examples": [],
+    "relatedWords": ["kitchener"],
+    "collocations": [],
+    "definitionEn": "An inflected form of “kitchener”.",
+    "formOf": "kitchener",
+    "qualityStatus": "derived-form",
+    "usageNote": "Automatski prepoznat gramatički oblik. Srpsko značenje je nasleđeno od osnovnog oblika; oblik zahteva uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    }
+  },
+  {
+    "word": "kitchens",
+    "slug": "kitchens",
+    "level": "b1",
+    "partOfSpeech": "množina imenice",
+    "translations": ["kuhinja", "kujna"],
+    "examples": [],
+    "relatedWords": ["kitchen"],
+    "collocations": [],
+    "definitionEn": "An inflected form of “kitchen”.",
+    "formOf": "kitchen",
+    "qualityStatus": "derived-form",
+    "usageNote": "Automatski prepoznat gramatički oblik. Srpsko značenje je nasleđeno od osnovnog oblika; oblik zahteva uredničku proveru.",
+    "source": {
+      "name": "FreeDict English–Serbian",
+      "url": "https://github.com/freedict/fd-dictionaries",
+      "license": "GPL-2.0-or-later"
+    }
+  },
+  {
+    "word": "kitten",
+    "slug": "kitten",
+    "level": "a2",
+    "partOfSpeech": "imenica",
+    "translations": ["madica"],
+    "examples": [
+      {
+        "en": "our cat kittened again this year",
+        "attribution": "Open English WordNet 2025, CC BY 4.0"
+      }
+    ],
+    "relatedWords": ["kitty"],
+    "collocations": [],
+    "definitionEn": "young domestic cat",
+    "qualityStatus": "translation-source-only",
+    "usageNote": "Srpski prevod potiče iz javnodomenskog istorijskog izvora i zahteva dodatnu savremenu uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    },
+    "lexicalSource": {
+      "name": "Open English WordNet 2025",
+      "url": "https://en-word.net/",
+      "license": "CC BY 4.0"
+    }
+  },
+  {
+    "word": "kitten's",
+    "slug": "kitten-possessive",
+    "level": "c1",
+    "partOfSpeech": "prisvojni oblik imenice",
+    "translations": ["madica"],
+    "examples": [],
+    "relatedWords": ["kitten"],
+    "collocations": [],
+    "definitionEn": "An inflected form of “kitten”.",
+    "formOf": "kitten",
+    "qualityStatus": "derived-form",
+    "usageNote": "Automatski prepoznat gramatički oblik. Srpsko značenje je nasleđeno od osnovnog oblika; oblik zahteva uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    }
+  },
+  {
+    "word": "kittens",
+    "slug": "kittens",
+    "level": "c1",
+    "partOfSpeech": "množina imenice",
+    "translations": ["madica"],
+    "examples": [],
+    "relatedWords": ["kitten"],
+    "collocations": [],
+    "definitionEn": "An inflected form of “kitten”.",
+    "formOf": "kitten",
+    "qualityStatus": "derived-form",
+    "usageNote": "Automatski prepoznat gramatički oblik. Srpsko značenje je nasleđeno od osnovnog oblika; oblik zahteva uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    }
+  },
+  {
+    "word": "knapsack",
+    "slug": "knapsack",
+    "level": "a2",
+    "partOfSpeech": "imenica",
+    "translations": ["torba"],
+    "examples": [],
+    "relatedWords": [
+      "backpack",
+      "back pack",
+      "packsack",
+      "rucksack",
+      "haversack"
+    ],
+    "collocations": [],
+    "definitionEn": "a bag carried by a strap on your back or shoulder",
+    "qualityStatus": "translation-source-only",
+    "usageNote": "Srpski prevod potiče iz javnodomenskog istorijskog izvora i zahteva dodatnu savremenu uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    },
+    "lexicalSource": {
+      "name": "Open English WordNet 2025",
+      "url": "https://en-word.net/",
+      "license": "CC BY 4.0"
+    }
+  },
+  {
+    "word": "knapsack's",
+    "slug": "knapsack-possessive",
+    "level": "c1",
+    "partOfSpeech": "prisvojni oblik imenice",
+    "translations": ["torba"],
+    "examples": [],
+    "relatedWords": ["knapsack"],
+    "collocations": [],
+    "definitionEn": "An inflected form of “knapsack”.",
+    "formOf": "knapsack",
+    "qualityStatus": "derived-form",
+    "usageNote": "Automatski prepoznat gramatički oblik. Srpsko značenje je nasleđeno od osnovnog oblika; oblik zahteva uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    }
+  },
+  {
+    "word": "knapsacks",
+    "slug": "knapsacks",
+    "level": "c1",
+    "partOfSpeech": "množina imenice",
+    "translations": ["torba"],
+    "examples": [],
+    "relatedWords": ["knapsack"],
+    "collocations": [],
+    "definitionEn": "An inflected form of “knapsack”.",
+    "formOf": "knapsack",
+    "qualityStatus": "derived-form",
+    "usageNote": "Automatski prepoznat gramatički oblik. Srpsko značenje je nasleđeno od osnovnog oblika; oblik zahteva uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    }
+  },
+  {
+    "word": "knave",
+    "slug": "knave",
+    "level": "a2",
+    "partOfSpeech": "imenica",
+    "translations": ["lopov"],
+    "examples": [],
+    "relatedWords": ["jack", "rogue", "rascal", "rapscallion", "scalawag"],
+    "collocations": [],
+    "definitionEn": "one of four face cards in a deck bearing a picture of a young prince",
+    "qualityStatus": "translation-source-only",
+    "usageNote": "Srpski prevod potiče iz javnodomenskog istorijskog izvora i zahteva dodatnu savremenu uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    },
+    "lexicalSource": {
+      "name": "Open English WordNet 2025",
+      "url": "https://en-word.net/",
+      "license": "CC BY 4.0"
+    }
+  },
+  {
+    "word": "knave's",
+    "slug": "knave-possessive",
+    "level": "c1",
+    "partOfSpeech": "prisvojni oblik imenice",
+    "translations": ["lopov"],
+    "examples": [],
+    "relatedWords": ["knave"],
+    "collocations": [],
+    "definitionEn": "An inflected form of “knave”.",
+    "formOf": "knave",
+    "qualityStatus": "derived-form",
+    "usageNote": "Automatski prepoznat gramatički oblik. Srpsko značenje je nasleđeno od osnovnog oblika; oblik zahteva uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    }
+  },
+  {
+    "word": "knaves",
+    "slug": "knaves",
+    "level": "c1",
+    "partOfSpeech": "množina imenice",
+    "translations": ["lopov"],
+    "examples": [],
+    "relatedWords": ["knave"],
+    "collocations": [],
+    "definitionEn": "An inflected form of “knave”.",
+    "formOf": "knave",
+    "qualityStatus": "derived-form",
+    "usageNote": "Automatski prepoznat gramatički oblik. Srpsko značenje je nasleđeno od osnovnog oblika; oblik zahteva uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    }
+  },
+  {
+    "word": "knead",
+    "slug": "knead",
+    "level": "a2",
+    "partOfSpeech": "glagol",
+    "translations": ["mesiti"],
+    "examples": [
+      {
+        "en": "She rubbed down her child with a sponge",
+        "attribution": "Open English WordNet 2025, CC BY 4.0"
+      }
+    ],
+    "relatedWords": ["massage", "rub down", "work"],
+    "collocations": [],
+    "definitionEn": "manually manipulate (someone's body), usually for medicinal or relaxation purposes",
+    "qualityStatus": "translation-source-only",
+    "usageNote": "Srpski prevod potiče iz javnodomenskog istorijskog izvora i zahteva dodatnu savremenu uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    },
+    "lexicalSource": {
+      "name": "Open English WordNet 2025",
+      "url": "https://en-word.net/",
+      "license": "CC BY 4.0"
+    }
+  },
+  {
+    "word": "kneaded",
+    "slug": "kneaded",
+    "level": "c1",
+    "partOfSpeech": "prošli oblik glagola",
+    "translations": ["mesiti"],
+    "examples": [],
+    "relatedWords": ["knead"],
+    "collocations": [],
+    "definitionEn": "An inflected form of “knead”.",
+    "formOf": "knead",
+    "qualityStatus": "derived-form",
+    "usageNote": "Automatski prepoznat gramatički oblik. Srpsko značenje je nasleđeno od osnovnog oblika; oblik zahteva uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    }
+  },
+  {
+    "word": "kneading",
+    "slug": "kneading",
+    "level": "c1",
+    "partOfSpeech": "-ing oblik glagola",
+    "translations": ["mesiti"],
+    "examples": [],
+    "relatedWords": ["knead"],
+    "collocations": [],
+    "definitionEn": "An inflected form of “knead”.",
+    "formOf": "knead",
+    "qualityStatus": "derived-form",
+    "usageNote": "Automatski prepoznat gramatički oblik. Srpsko značenje je nasleđeno od osnovnog oblika; oblik zahteva uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    }
+  },
+  {
+    "word": "kneads",
+    "slug": "kneads",
+    "level": "c1",
+    "partOfSpeech": "treće lice jednine glagola",
+    "translations": ["mesiti"],
+    "examples": [],
+    "relatedWords": ["knead"],
+    "collocations": [],
+    "definitionEn": "An inflected form of “knead”.",
+    "formOf": "knead",
+    "qualityStatus": "derived-form",
+    "usageNote": "Automatski prepoznat gramatički oblik. Srpsko značenje je nasleđeno od osnovnog oblika; oblik zahteva uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    }
+  },
+  {
+    "word": "knee",
+    "slug": "knee",
+    "level": "a1",
+    "partOfSpeech": "imenica",
+    "translations": ["koleno", "koljeno"],
+    "examples": [
+      {
+        "en": "Bend your knee.",
+        "sr": "Klekni.",
+        "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #9524976 (DJ_Saidez) & #11055255 (Lebad)"
+      }
+    ],
+    "relatedWords": [
+      "stifle",
+      "knee joint",
+      "human knee",
+      "articulatio genus",
+      "genu"
+    ],
+    "collocations": ["your knee"],
+    "definitionEn": "joint between the femur and tibia in a quadruped; corresponds to the human knee",
+    "qualityStatus": "source-backed-example",
+    "source": {
+      "name": "FreeDict English–Serbian",
+      "url": "https://github.com/freedict/fd-dictionaries",
+      "license": "GPL-2.0-or-later"
+    },
+    "lexicalSource": {
+      "name": "Open English WordNet 2025",
+      "url": "https://en-word.net/",
+      "license": "CC BY 4.0"
+    }
+  },
+  {
+    "word": "knee's",
+    "slug": "knee-possessive",
+    "level": "b1",
+    "partOfSpeech": "prisvojni oblik imenice",
+    "translations": ["koleno", "koljeno"],
+    "examples": [],
+    "relatedWords": ["knee"],
+    "collocations": [],
+    "definitionEn": "An inflected form of “knee”.",
+    "formOf": "knee",
+    "qualityStatus": "derived-form",
+    "usageNote": "Automatski prepoznat gramatički oblik. Srpsko značenje je nasleđeno od osnovnog oblika; oblik zahteva uredničku proveru.",
+    "source": {
+      "name": "FreeDict English–Serbian",
+      "url": "https://github.com/freedict/fd-dictionaries",
+      "license": "GPL-2.0-or-later"
+    }
+  },
+  {
+    "word": "knees",
+    "slug": "knees",
+    "level": "b1",
+    "partOfSpeech": "množina imenice",
+    "translations": ["koleno", "koljeno"],
+    "examples": [],
+    "relatedWords": ["knee"],
+    "collocations": [],
+    "definitionEn": "An inflected form of “knee”.",
+    "formOf": "knee",
+    "qualityStatus": "derived-form",
+    "usageNote": "Automatski prepoznat gramatički oblik. Srpsko značenje je nasleđeno od osnovnog oblika; oblik zahteva uredničku proveru.",
+    "source": {
+      "name": "FreeDict English–Serbian",
+      "url": "https://github.com/freedict/fd-dictionaries",
+      "license": "GPL-2.0-or-later"
+    }
+  },
+  {
+    "word": "knell",
+    "slug": "knell",
+    "level": "a2",
+    "partOfSpeech": "imenica",
+    "translations": ["samrtno zvono"],
+    "examples": [
+      {
+        "en": "Ring the bells",
+        "attribution": "Open English WordNet 2025, CC BY 4.0"
+      }
+    ],
+    "relatedWords": ["ring"],
+    "collocations": [],
+    "definitionEn": "the sound of a bell rung slowly to announce a death or a funeral or the end of something",
+    "qualityStatus": "translation-source-only",
+    "usageNote": "Srpski prevod potiče iz javnodomenskog istorijskog izvora i zahteva dodatnu savremenu uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    },
+    "lexicalSource": {
+      "name": "Open English WordNet 2025",
+      "url": "https://en-word.net/",
+      "license": "CC BY 4.0"
+    }
+  },
+  {
+    "word": "knell's",
+    "slug": "knell-possessive",
+    "level": "c1",
+    "partOfSpeech": "prisvojni oblik imenice",
+    "translations": ["samrtno zvono"],
+    "examples": [],
+    "relatedWords": ["knell"],
+    "collocations": [],
+    "definitionEn": "An inflected form of “knell”.",
+    "formOf": "knell",
+    "qualityStatus": "derived-form",
+    "usageNote": "Automatski prepoznat gramatički oblik. Srpsko značenje je nasleđeno od osnovnog oblika; oblik zahteva uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    }
+  },
+  {
+    "word": "knells",
+    "slug": "knells",
+    "level": "c1",
+    "partOfSpeech": "množina imenice",
+    "translations": ["samrtno zvono"],
+    "examples": [],
+    "relatedWords": ["knell"],
+    "collocations": [],
+    "definitionEn": "An inflected form of “knell”.",
+    "formOf": "knell",
+    "qualityStatus": "derived-form",
+    "usageNote": "Automatski prepoznat gramatički oblik. Srpsko značenje je nasleđeno od osnovnog oblika; oblik zahteva uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    }
+  },
+  {
+    "word": "knickerbockers",
+    "slug": "knickerbockers",
+    "level": "a2",
+    "partOfSpeech": "imenica",
+    "translations": ["kratke panta-"],
+    "examples": [],
+    "relatedWords": ["breeches", "knee breeches", "knee pants", "knickers"],
+    "collocations": [],
+    "definitionEn": "(used in the plural) trousers ending above the knee",
+    "qualityStatus": "translation-source-only",
+    "usageNote": "Srpski prevod potiče iz javnodomenskog istorijskog izvora i zahteva dodatnu savremenu uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    },
+    "lexicalSource": {
+      "name": "Open English WordNet 2025",
+      "url": "https://en-word.net/",
+      "license": "CC BY 4.0"
+    }
+  },
+  {
+    "word": "knickerbockers's",
+    "slug": "knickerbockers-possessive",
+    "level": "c1",
+    "partOfSpeech": "prisvojni oblik imenice",
+    "translations": ["kratke panta-"],
+    "examples": [],
+    "relatedWords": ["knickerbockers"],
+    "collocations": [],
+    "definitionEn": "An inflected form of “knickerbockers”.",
+    "formOf": "knickerbockers",
+    "qualityStatus": "derived-form",
+    "usageNote": "Automatski prepoznat gramatički oblik. Srpsko značenje je nasleđeno od osnovnog oblika; oblik zahteva uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    }
+  },
+  {
+    "word": "knickerbockerses",
+    "slug": "knickerbockerses",
+    "level": "c1",
+    "partOfSpeech": "množina imenice",
+    "translations": ["kratke panta-"],
+    "examples": [],
+    "relatedWords": ["knickerbockers"],
+    "collocations": [],
+    "definitionEn": "An inflected form of “knickerbockers”.",
+    "formOf": "knickerbockers",
+    "qualityStatus": "derived-form",
+    "usageNote": "Automatski prepoznat gramatički oblik. Srpsko značenje je nasleđeno od osnovnog oblika; oblik zahteva uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    }
+  },
+  {
+    "word": "knife",
+    "slug": "knife",
+    "level": "pre-a1",
+    "partOfSpeech": "imenica",
+    "translations": ["nož"],
+    "examples": [
+      {
+        "en": "I have a knife.",
+        "sr": "Imam nož.",
+        "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #8821886 (CK) & #8823937 (Lebad)"
+      }
+    ],
+    "relatedWords": ["tongue", "stab"],
+    "collocations": ["a knife"],
+    "definitionEn": "edge tool used as a cutting instrument; has a pointed blade with a sharp edge and a handle",
+    "qualityStatus": "source-backed-example",
+    "source": {
+      "name": "FreeDict English–Serbian",
+      "url": "https://github.com/freedict/fd-dictionaries",
+      "license": "GPL-2.0-or-later"
+    },
+    "lexicalSource": {
+      "name": "Open English WordNet 2025",
+      "url": "https://en-word.net/",
+      "license": "CC BY 4.0"
+    }
+  },
+  {
+    "word": "knife-grinder",
+    "slug": "knife-grinder",
+    "level": "a2",
+    "partOfSpeech": "imenica",
+    "translations": ["brusar"],
+    "examples": [],
+    "relatedWords": [],
+    "collocations": [],
+    "qualityStatus": "translation-source-only",
+    "usageNote": "Srpski prevod potiče iz javnodomenskog istorijskog izvora i zahteva dodatnu savremenu uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    }
+  },
+  {
+    "word": "knife's",
+    "slug": "knife-possessive",
+    "level": "b1",
+    "partOfSpeech": "prisvojni oblik imenice",
+    "translations": ["nož"],
+    "examples": [],
+    "relatedWords": ["knife"],
+    "collocations": [],
+    "definitionEn": "An inflected form of “knife”.",
+    "formOf": "knife",
+    "qualityStatus": "derived-form",
+    "usageNote": "Automatski prepoznat gramatički oblik. Srpsko značenje je nasleđeno od osnovnog oblika; oblik zahteva uredničku proveru.",
+    "source": {
+      "name": "FreeDict English–Serbian",
+      "url": "https://github.com/freedict/fd-dictionaries",
+      "license": "GPL-2.0-or-later"
+    }
+  },
+  {
+    "word": "knight",
+    "slug": "knight",
+    "level": "a2",
+    "partOfSpeech": "imenica",
+    "translations": ["vitez"],
+    "examples": [
+      {
+        "en": "The Beatles were knighted",
+        "attribution": "Open English WordNet 2025, CC BY 4.0"
+      }
+    ],
+    "relatedWords": ["horse", "dub"],
+    "collocations": [],
+    "definitionEn": "a chessman shaped to resemble the head of a horse; can move two squares horizontally and one vertically (or vice versa)",
+    "qualityStatus": "translation-source-only",
+    "usageNote": "Srpski prevod potiče iz javnodomenskog istorijskog izvora i zahteva dodatnu savremenu uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    },
+    "lexicalSource": {
+      "name": "Open English WordNet 2025",
+      "url": "https://en-word.net/",
+      "license": "CC BY 4.0"
+    }
+  },
+  {
+    "word": "knight's",
+    "slug": "knight-possessive",
+    "level": "c1",
+    "partOfSpeech": "prisvojni oblik imenice",
+    "translations": ["vitez"],
+    "examples": [],
+    "relatedWords": ["knight"],
+    "collocations": [],
+    "definitionEn": "An inflected form of “knight”.",
+    "formOf": "knight",
+    "qualityStatus": "derived-form",
+    "usageNote": "Automatski prepoznat gramatički oblik. Srpsko značenje je nasleđeno od osnovnog oblika; oblik zahteva uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    }
+  },
+  {
+    "word": "knightlier",
+    "slug": "knightlier",
+    "level": "c1",
+    "partOfSpeech": "komparativ prideva",
+    "translations": ["viteski"],
+    "examples": [],
+    "relatedWords": ["knightly"],
+    "collocations": [],
+    "definitionEn": "An inflected form of “knightly”.",
+    "formOf": "knightly",
+    "qualityStatus": "derived-form",
+    "usageNote": "Automatski prepoznat gramatički oblik. Srpsko značenje je nasleđeno od osnovnog oblika; oblik zahteva uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    }
+  },
+  {
+    "word": "knightliest",
+    "slug": "knightliest",
+    "level": "c1",
+    "partOfSpeech": "superlativ prideva",
+    "translations": ["viteski"],
+    "examples": [],
+    "relatedWords": ["knightly"],
+    "collocations": [],
+    "definitionEn": "An inflected form of “knightly”.",
+    "formOf": "knightly",
+    "qualityStatus": "derived-form",
+    "usageNote": "Automatski prepoznat gramatički oblik. Srpsko značenje je nasleđeno od osnovnog oblika; oblik zahteva uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    }
+  },
+  {
+    "word": "knightly",
+    "slug": "knightly",
+    "level": "a2",
+    "partOfSpeech": "pridev",
+    "translations": ["viteski"],
+    "examples": [
+      {
+        "en": "chivalric rites",
+        "attribution": "Open English WordNet 2025, CC BY 4.0"
+      }
+    ],
+    "relatedWords": [
+      "chivalrous",
+      "gallant",
+      "chivalric",
+      "medieval",
+      "mediaeval"
+    ],
+    "collocations": [],
+    "definitionEn": "being attentive to women like an ideal knight",
+    "qualityStatus": "translation-source-only",
+    "usageNote": "Srpski prevod potiče iz javnodomenskog istorijskog izvora i zahteva dodatnu savremenu uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    },
+    "lexicalSource": {
+      "name": "Open English WordNet 2025",
+      "url": "https://en-word.net/",
+      "license": "CC BY 4.0"
+    }
+  },
+  {
+    "word": "knights",
+    "slug": "knights",
+    "level": "c1",
+    "partOfSpeech": "množina imenice",
+    "translations": ["vitez"],
+    "examples": [],
+    "relatedWords": ["knight"],
+    "collocations": [],
+    "definitionEn": "An inflected form of “knight”.",
+    "formOf": "knight",
+    "qualityStatus": "derived-form",
+    "usageNote": "Automatski prepoznat gramatički oblik. Srpsko značenje je nasleđeno od osnovnog oblika; oblik zahteva uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    }
+  },
+  {
+    "word": "knitter",
+    "slug": "knitter",
+    "level": "a2",
+    "partOfSpeech": "imenica",
+    "translations": ["pletad"],
+    "examples": [],
+    "relatedWords": [],
+    "collocations": [],
+    "definitionEn": "someone who makes garments (or fabrics) by intertwining yarn or thread",
+    "qualityStatus": "translation-source-only",
+    "usageNote": "Srpski prevod potiče iz javnodomenskog istorijskog izvora i zahteva dodatnu savremenu uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    },
+    "lexicalSource": {
+      "name": "Open English WordNet 2025",
+      "url": "https://en-word.net/",
+      "license": "CC BY 4.0"
+    }
+  },
+  {
+    "word": "knitter's",
+    "slug": "knitter-possessive",
+    "level": "c1",
+    "partOfSpeech": "prisvojni oblik imenice",
+    "translations": ["pletad"],
+    "examples": [],
+    "relatedWords": ["knitter"],
+    "collocations": [],
+    "definitionEn": "An inflected form of “knitter”.",
+    "formOf": "knitter",
+    "qualityStatus": "derived-form",
+    "usageNote": "Automatski prepoznat gramatički oblik. Srpsko značenje je nasleđeno od osnovnog oblika; oblik zahteva uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    }
+  },
+  {
+    "word": "knitters",
+    "slug": "knitters",
+    "level": "c1",
+    "partOfSpeech": "množina imenice",
+    "translations": ["pletad"],
+    "examples": [],
+    "relatedWords": ["knitter"],
+    "collocations": [],
+    "definitionEn": "An inflected form of “knitter”.",
+    "formOf": "knitter",
+    "qualityStatus": "derived-form",
+    "usageNote": "Automatski prepoznat gramatički oblik. Srpsko značenje je nasleđeno od osnovnog oblika; oblik zahteva uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    }
+  },
+  {
+    "word": "knitting",
+    "slug": "knitting",
+    "level": "a2",
+    "partOfSpeech": "imenica",
+    "translations": ["pletenje"],
+    "examples": [],
+    "relatedWords": ["knit", "knitwork"],
+    "collocations": [],
+    "definitionEn": "creating knitted wear",
+    "qualityStatus": "translation-source-only",
+    "usageNote": "Srpski prevod potiče iz javnodomenskog istorijskog izvora i zahteva dodatnu savremenu uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    },
+    "lexicalSource": {
+      "name": "Open English WordNet 2025",
+      "url": "https://en-word.net/",
+      "license": "CC BY 4.0"
+    }
+  },
+  {
+    "word": "knitting's",
+    "slug": "knitting-possessive",
+    "level": "c1",
+    "partOfSpeech": "prisvojni oblik imenice",
+    "translations": ["pletenje"],
+    "examples": [],
+    "relatedWords": ["knitting"],
+    "collocations": [],
+    "definitionEn": "An inflected form of “knitting”.",
+    "formOf": "knitting",
+    "qualityStatus": "derived-form",
+    "usageNote": "Automatski prepoznat gramatički oblik. Srpsko značenje je nasleđeno od osnovnog oblika; oblik zahteva uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    }
+  },
+  {
+    "word": "knittings",
+    "slug": "knittings",
+    "level": "c1",
+    "partOfSpeech": "množina imenice",
+    "translations": ["pletenje"],
+    "examples": [],
+    "relatedWords": ["knitting"],
+    "collocations": [],
+    "definitionEn": "An inflected form of “knitting”.",
+    "formOf": "knitting",
+    "qualityStatus": "derived-form",
+    "usageNote": "Automatski prepoznat gramatički oblik. Srpsko značenje je nasleđeno od osnovnog oblika; oblik zahteva uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    }
+  },
+  {
+    "word": "knives",
+    "slug": "knives",
+    "level": "b1",
+    "partOfSpeech": "množina imenice",
+    "translations": ["nož"],
+    "examples": [],
+    "relatedWords": ["knife"],
+    "collocations": [],
+    "definitionEn": "An inflected form of “knife”.",
+    "formOf": "knife",
+    "qualityStatus": "derived-form",
+    "usageNote": "Automatski prepoznat gramatički oblik. Srpsko značenje je nasleđeno od osnovnog oblika; oblik zahteva uredničku proveru.",
+    "source": {
+      "name": "FreeDict English–Serbian",
+      "url": "https://github.com/freedict/fd-dictionaries",
+      "license": "GPL-2.0-or-later"
+    }
+  },
+  {
+    "word": "knob",
+    "slug": "knob",
+    "level": "a1",
+    "partOfSpeech": "imenica",
+    "translations": ["puce"],
+    "examples": [
+      {
+        "en": "Tom tried the knob.",
+        "sr": "Tom je probao dugme.",
+        "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #2476536 (arnxy20) & #4247148 (Lebad)"
+      }
+    ],
+    "relatedWords": ["boss", "pommel", "node", "thickening"],
+    "collocations": ["the knob"],
+    "definitionEn": "a round handle",
+    "qualityStatus": "source-backed-example",
+    "usageNote": "Srpski prevod potiče iz javnodomenskog istorijskog izvora i zahteva dodatnu savremenu uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    },
+    "lexicalSource": {
+      "name": "Open English WordNet 2025",
+      "url": "https://en-word.net/",
+      "license": "CC BY 4.0"
+    }
+  },
+  {
+    "word": "knob's",
+    "slug": "knob-possessive",
+    "level": "b1",
+    "partOfSpeech": "prisvojni oblik imenice",
+    "translations": ["puce"],
+    "examples": [],
+    "relatedWords": ["knob"],
+    "collocations": [],
+    "definitionEn": "An inflected form of “knob”.",
+    "formOf": "knob",
+    "qualityStatus": "derived-form",
+    "usageNote": "Automatski prepoznat gramatički oblik. Srpsko značenje je nasleđeno od osnovnog oblika; oblik zahteva uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    }
+  },
+  {
+    "word": "knobs",
+    "slug": "knobs",
+    "level": "b1",
+    "partOfSpeech": "množina imenice",
+    "translations": ["puce"],
+    "examples": [],
+    "relatedWords": ["knob"],
+    "collocations": [],
+    "definitionEn": "An inflected form of “knob”.",
+    "formOf": "knob",
+    "qualityStatus": "derived-form",
+    "usageNote": "Automatski prepoznat gramatički oblik. Srpsko značenje je nasleđeno od osnovnog oblika; oblik zahteva uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    }
+  },
+  {
+    "word": "knock",
+    "slug": "knock",
+    "level": "a1",
+    "partOfSpeech": "imenica",
+    "translations": ["udarac"],
+    "examples": [
+      {
+        "en": "Knock it off, Tom.",
+        "sr": "Mani se, Tome.",
+        "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #2648476 (CK) & #4247135 (Lebad)"
+      }
+    ],
+    "relatedWords": ["belt", "rap", "whack", "whang", "roast"],
+    "collocations": ["knock it"],
+    "definitionEn": "the act of hitting vigorously",
+    "qualityStatus": "source-backed-example",
+    "usageNote": "Srpski prevod potiče iz javnodomenskog istorijskog izvora i zahteva dodatnu savremenu uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    },
+    "lexicalSource": {
+      "name": "Open English WordNet 2025",
+      "url": "https://en-word.net/",
+      "license": "CC BY 4.0"
+    }
+  },
+  {
+    "word": "knock's",
+    "slug": "knock-possessive",
+    "level": "b1",
+    "partOfSpeech": "prisvojni oblik imenice",
+    "translations": ["udarac"],
+    "examples": [],
+    "relatedWords": ["knock"],
+    "collocations": [],
+    "definitionEn": "An inflected form of “knock”.",
+    "formOf": "knock",
+    "qualityStatus": "derived-form",
+    "usageNote": "Automatski prepoznat gramatički oblik. Srpsko značenje je nasleđeno od osnovnog oblika; oblik zahteva uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    }
+  },
+  {
+    "word": "knocker",
+    "slug": "knocker",
+    "level": "a2",
+    "partOfSpeech": "imenica",
+    "translations": ["alka"],
+    "examples": [
+      {
+        "en": "open the door and see who the knocker is",
+        "attribution": "Open English WordNet 2025, CC BY 4.0"
+      }
+    ],
+    "relatedWords": ["doorknocker", "rapper", "breast", "bosom", "boob"],
+    "collocations": ["the knocker", "knocker is"],
+    "definitionEn": "a device (usually metal and ornamental) attached by a hinge to a door",
+    "qualityStatus": "translation-source-only",
+    "usageNote": "Srpski prevod potiče iz javnodomenskog istorijskog izvora i zahteva dodatnu savremenu uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    },
+    "lexicalSource": {
+      "name": "Open English WordNet 2025",
+      "url": "https://en-word.net/",
+      "license": "CC BY 4.0"
+    }
+  },
+  {
+    "word": "knocker's",
+    "slug": "knocker-possessive",
+    "level": "c1",
+    "partOfSpeech": "prisvojni oblik imenice",
+    "translations": ["alka"],
+    "examples": [],
+    "relatedWords": ["knocker"],
+    "collocations": [],
+    "definitionEn": "An inflected form of “knocker”.",
+    "formOf": "knocker",
+    "qualityStatus": "derived-form",
+    "usageNote": "Automatski prepoznat gramatički oblik. Srpsko značenje je nasleđeno od osnovnog oblika; oblik zahteva uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    }
+  },
+  {
+    "word": "knockers",
+    "slug": "knockers",
+    "level": "c1",
+    "partOfSpeech": "množina imenice",
+    "translations": ["alka"],
+    "examples": [],
+    "relatedWords": ["knocker"],
+    "collocations": [],
+    "definitionEn": "An inflected form of “knocker”.",
+    "formOf": "knocker",
+    "qualityStatus": "derived-form",
+    "usageNote": "Automatski prepoznat gramatički oblik. Srpsko značenje je nasleđeno od osnovnog oblika; oblik zahteva uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    }
+  },
+  {
+    "word": "knocks",
+    "slug": "knocks",
+    "level": "b1",
+    "partOfSpeech": "množina imenice",
+    "translations": ["udarac"],
+    "examples": [],
+    "relatedWords": ["knock"],
+    "collocations": [],
+    "definitionEn": "An inflected form of “knock”.",
+    "formOf": "knock",
+    "qualityStatus": "derived-form",
+    "usageNote": "Automatski prepoznat gramatički oblik. Srpsko značenje je nasleđeno od osnovnog oblika; oblik zahteva uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    }
+  },
+  {
+    "word": "knot",
+    "slug": "knot",
+    "level": "a2",
+    "partOfSpeech": "imenica",
+    "translations": ["zavezak"],
+    "examples": [
+      {
+        "en": "a small knot of women listened to his sermon",
+        "attribution": "Open English WordNet 2025, CC BY 4.0"
+      }
+    ],
+    "relatedWords": [
+      "greyback",
+      "grayback",
+      "calidris canutus",
+      "slub",
+      "burl"
+    ],
+    "collocations": ["small knot", "knot of"],
+    "definitionEn": "a sandpiper that breeds in the Arctic and winters in the Southern Hemisphere",
+    "qualityStatus": "translation-source-only",
+    "usageNote": "Srpski prevod potiče iz javnodomenskog istorijskog izvora i zahteva dodatnu savremenu uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    },
+    "lexicalSource": {
+      "name": "Open English WordNet 2025",
+      "url": "https://en-word.net/",
+      "license": "CC BY 4.0"
+    }
+  },
+  {
+    "word": "knot's",
+    "slug": "knot-possessive",
+    "level": "c1",
+    "partOfSpeech": "prisvojni oblik imenice",
+    "translations": ["zavezak"],
+    "examples": [],
+    "relatedWords": ["knot"],
+    "collocations": [],
+    "definitionEn": "An inflected form of “knot”.",
+    "formOf": "knot",
+    "qualityStatus": "derived-form",
+    "usageNote": "Automatski prepoznat gramatički oblik. Srpsko značenje je nasleđeno od osnovnog oblika; oblik zahteva uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    }
+  },
+  {
+    "word": "knots",
+    "slug": "knots",
+    "level": "c1",
+    "partOfSpeech": "množina imenice",
+    "translations": ["zavezak"],
+    "examples": [],
+    "relatedWords": ["knot"],
+    "collocations": [],
+    "definitionEn": "An inflected form of “knot”.",
+    "formOf": "knot",
+    "qualityStatus": "derived-form",
+    "usageNote": "Automatski prepoznat gramatički oblik. Srpsko značenje je nasleđeno od osnovnog oblika; oblik zahteva uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    }
+  },
+  {
+    "word": "knowledge",
+    "slug": "knowledge",
+    "level": "a1",
+    "partOfSpeech": "imenica",
+    "translations": ["znanje"],
+    "examples": [
+      {
+        "en": "Knowledge is power.",
+        "sr": "Znanje je moć.",
+        "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #277046 (LowMemory) & #8842663 (Lebad)"
+      }
+    ],
+    "relatedWords": ["cognition", "noesis"],
+    "collocations": ["knowledge is"],
+    "definitionEn": "the psychological result of perception and learning and reasoning",
+    "qualityStatus": "source-backed-example",
+    "usageNote": "Srpski prevod potiče iz javnodomenskog istorijskog izvora i zahteva dodatnu savremenu uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    },
+    "lexicalSource": {
+      "name": "Open English WordNet 2025",
+      "url": "https://en-word.net/",
+      "license": "CC BY 4.0"
+    }
+  },
+  {
+    "word": "knowledge's",
+    "slug": "knowledge-possessive",
+    "level": "b1",
+    "partOfSpeech": "prisvojni oblik imenice",
+    "translations": ["znanje"],
+    "examples": [],
+    "relatedWords": ["knowledge"],
+    "collocations": [],
+    "definitionEn": "An inflected form of “knowledge”.",
+    "formOf": "knowledge",
+    "qualityStatus": "derived-form",
+    "usageNote": "Automatski prepoznat gramatički oblik. Srpsko značenje je nasleđeno od osnovnog oblika; oblik zahteva uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    }
+  },
+  {
+    "word": "knowledges",
+    "slug": "knowledges",
+    "level": "b1",
+    "partOfSpeech": "množina imenice",
+    "translations": ["znanje"],
+    "examples": [],
+    "relatedWords": ["knowledge"],
+    "collocations": [],
+    "definitionEn": "An inflected form of “knowledge”.",
+    "formOf": "knowledge",
+    "qualityStatus": "derived-form",
+    "usageNote": "Automatski prepoznat gramatički oblik. Srpsko značenje je nasleđeno od osnovnog oblika; oblik zahteva uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    }
+  },
+  {
+    "word": "knuckle",
+    "slug": "knuckle",
+    "level": "a2",
+    "partOfSpeech": "imenica",
+    "translations": ["zglob"],
+    "examples": [],
+    "relatedWords": ["knuckle joint", "metacarpophalangeal joint"],
+    "collocations": [],
+    "definitionEn": "a joint of a finger when the fist is closed",
+    "qualityStatus": "translation-source-only",
+    "usageNote": "Srpski prevod potiče iz javnodomenskog istorijskog izvora i zahteva dodatnu savremenu uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    },
+    "lexicalSource": {
+      "name": "Open English WordNet 2025",
+      "url": "https://en-word.net/",
+      "license": "CC BY 4.0"
+    }
+  },
+  {
+    "word": "knuckle's",
+    "slug": "knuckle-possessive",
+    "level": "c1",
+    "partOfSpeech": "prisvojni oblik imenice",
+    "translations": ["zglob"],
+    "examples": [],
+    "relatedWords": ["knuckle"],
+    "collocations": [],
+    "definitionEn": "An inflected form of “knuckle”.",
+    "formOf": "knuckle",
+    "qualityStatus": "derived-form",
+    "usageNote": "Automatski prepoznat gramatički oblik. Srpsko značenje je nasleđeno od osnovnog oblika; oblik zahteva uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    }
+  },
+  {
+    "word": "knuckles",
+    "slug": "knuckles",
+    "level": "c1",
+    "partOfSpeech": "množina imenice",
+    "translations": ["zglob"],
+    "examples": [],
+    "relatedWords": ["knuckle"],
+    "collocations": [],
+    "definitionEn": "(used in the plural) a small metal weapon; worn over the knuckles on the back of the hand",
+    "formOf": "knuckle",
+    "qualityStatus": "derived-form",
+    "usageNote": "Automatski prepoznat gramatički oblik. Srpsko značenje je nasleđeno od osnovnog oblika; oblik zahteva uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    },
+    "lexicalSource": {
+      "name": "Open English WordNet 2025",
+      "url": "https://en-word.net/",
+      "license": "CC BY 4.0"
+    }
+  },
+  {
+    "word": "koran",
+    "slug": "koran",
+    "level": "a2",
+    "partOfSpeech": "imenica",
+    "translations": ["koran"],
+    "examples": [],
+    "relatedWords": [],
+    "collocations": [],
+    "qualityStatus": "translation-source-only",
+    "usageNote": "Srpski prevod potiče iz javnodomenskog istorijskog izvora i zahteva dodatnu savremenu uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    }
+  },
+  {
+    "word": "koran's",
+    "slug": "koran-possessive",
+    "level": "c1",
+    "partOfSpeech": "prisvojni oblik imenice",
+    "translations": ["koran"],
+    "examples": [],
+    "relatedWords": ["koran"],
+    "collocations": [],
+    "definitionEn": "An inflected form of “koran”.",
+    "formOf": "koran",
+    "qualityStatus": "derived-form",
+    "usageNote": "Automatski prepoznat gramatički oblik. Srpsko značenje je nasleđeno od osnovnog oblika; oblik zahteva uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    }
+  },
+  {
+    "word": "korans",
+    "slug": "korans",
+    "level": "c1",
+    "partOfSpeech": "množina imenice",
+    "translations": ["koran"],
+    "examples": [],
+    "relatedWords": ["koran"],
+    "collocations": [],
+    "definitionEn": "An inflected form of “koran”.",
+    "formOf": "koran",
+    "qualityStatus": "derived-form",
+    "usageNote": "Automatski prepoznat gramatički oblik. Srpsko značenje je nasleđeno od osnovnog oblika; oblik zahteva uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    }
+  }
+]

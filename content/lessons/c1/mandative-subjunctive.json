@@ -1,0 +1,125 @@
+{
+  "id": "c1-04",
+  "slug": "mandative-subjunctive",
+  "level": "c1",
+  "order": 106,
+  "title": "The mandative subjunctive",
+  "titleSr": "Mandativni subjunktiv",
+  "description": "Koristi formalan obrazac posle zahteva, preporuke i nužnosti.",
+  "prerequisites": [
+    "c1-03"
+  ],
+  "tags": [
+    "Mandativni subjunktiv",
+    "program"
+  ],
+  "grammarTopics": [
+    "mandative-subjunctive"
+  ],
+  "sections": [
+    {
+      "type": "introduction",
+      "title": "Šta ćeš naučiti",
+      "body": [
+        "Koristi formalan obrazac posle zahteva, preporuke i nužnosti."
+      ]
+    },
+    {
+      "type": "explanation",
+      "title": "Pravilo i značenje",
+      "body": [
+        "Posle suggest, recommend, insist i izraza it is essential that u formalnom stilu može stajati osnovni oblik glagola za sve subjekte."
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "Obrazac",
+      "formula": "suggest/essential that + S + base verb"
+    },
+    {
+      "type": "examples",
+      "title": "Primer u kontekstu",
+      "examples": [
+        {
+          "en": "The committee recommended that the proposal be revised.",
+          "sr": "Komisija je preporučila da se predlog izmeni."
+        }
+      ]
+    },
+    {
+      "type": "serbian-speaker-note",
+      "title": "Obrati pažnju",
+      "body": [
+        "U formalnom mandativnom subjunktivu koristimo osnovni oblik be, ne is."
+      ]
+    },
+    {
+      "type": "common-mistakes",
+      "title": "Česta greška",
+      "mistakes": [
+        {
+          "wrong": "They recommended that the proposal is revised.",
+          "correct": "They recommended that the proposal be revised.",
+          "explanation": "U formalnom mandativnom subjunktivu koristimo osnovni oblik be, ne is."
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "title": "Proveri razumevanje",
+      "questions": [
+        {
+          "id": "q1",
+          "prompt": "Izaberi pravilnu rečenicu.",
+          "options": [
+            "They recommended that the proposal is revised.",
+            "They recommended that the proposal be revised."
+          ],
+          "correctAnswer": "They recommended that the proposal be revised.",
+          "explanation": "U formalnom mandativnom subjunktivu koristimo osnovni oblik be, ne is."
+        },
+        {
+          "id": "q2",
+          "prompt": "Koji obrazac pripada ovoj temi?",
+          "options": [
+            "suggest/essential that + S + base verb",
+            "Pogrešan obrazac: They recommended that the proposal is revised."
+          ],
+          "correctAnswer": "suggest/essential that + S + base verb",
+          "explanation": "Za temu „Mandativni subjunktiv” koristi se obrazac: suggest/essential that + S + base verb"
+        },
+        {
+          "id": "q3",
+          "prompt": "Koje objašnjenje pravila je tačno?",
+          "options": [
+            "Posle suggest, recommend, insist i izraza it is essential that u formalnom stilu može stajati osnovni oblik glagola za sve subjekte.",
+            "Ova konstrukcija se ne koristi u savremenom engleskom jeziku."
+          ],
+          "correctAnswer": "Posle suggest, recommend, insist i izraza it is essential that u formalnom stilu može stajati osnovni oblik glagola za sve subjekte.",
+          "explanation": "Posle suggest, recommend, insist i izraza it is essential that u formalnom stilu može stajati osnovni oblik glagola za sve subjekte."
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "title": "Zapamti",
+      "items": [
+        "Posle suggest, recommend, insist i izraza it is essential that u formalnom stilu može stajati osnovni oblik glagola za sve subjekte.",
+        "suggest/essential that + S + base verb"
+      ]
+    }
+  ],
+  "previousLesson": "c1-03",
+  "nextLesson": "c1-05",
+  "relatedWords": [],
+  "seo": {
+    "title": "Mandativni subjunktiv — engleski C1",
+    "description": "Koristi formalan obrazac posle zahteva, preporuke i nužnosti. Jasno objašnjenje na srpskom sa prirodnim primerom, čestom greškom i kratkom proverom znanja."
+  },
+  "status": "published",
+  "review": {
+    "contentReviewed": true,
+    "reviewedBy": "Automatska sadržajna provera portala",
+    "reviewedAt": "2026-08-24"
+  }
+}

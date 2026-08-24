@@ -1,0 +1,125 @@
+{
+  "id": "a1-06",
+  "slug": "pitanja-sa-do",
+  "level": "a1",
+  "order": 27,
+  "title": "Questions with do",
+  "titleSr": "Pitanja sa pomoćnim do",
+  "description": "Postavljaj pitanja o navikama i svakodnevnim aktivnostima.",
+  "prerequisites": [
+    "a1-05"
+  ],
+  "tags": [
+    "Pitanja sa pomoćnim do",
+    "program"
+  ],
+  "grammarTopics": [
+    "pitanja-sa-do"
+  ],
+  "sections": [
+    {
+      "type": "introduction",
+      "title": "Šta ćeš naučiti",
+      "body": [
+        "Postavljaj pitanja o navikama i svakodnevnim aktivnostima."
+      ]
+    },
+    {
+      "type": "explanation",
+      "title": "Pravilo i značenje",
+      "body": [
+        "U Present Simple pitanju stavi do/does ispred subjekta, a glavni glagol ostavi u osnovnom obliku."
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "Obrazac",
+      "formula": "Do/Does + subjekat + osnovni glagol?"
+    },
+    {
+      "type": "examples",
+      "title": "Primer u kontekstu",
+      "examples": [
+        {
+          "en": "Where does your brother live?",
+          "sr": "Gde živi tvoj brat?"
+        }
+      ]
+    },
+    {
+      "type": "serbian-speaker-note",
+      "title": "Obrati pažnju",
+      "body": [
+        "Engleskom pitanju je potreban does; nastavak -s je već u does pa glagol ostaje live."
+      ]
+    },
+    {
+      "type": "common-mistakes",
+      "title": "Česta greška",
+      "mistakes": [
+        {
+          "wrong": "Where your brother lives?",
+          "correct": "Where does your brother live?",
+          "explanation": "Engleskom pitanju je potreban does; nastavak -s je već u does pa glagol ostaje live."
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "title": "Proveri razumevanje",
+      "questions": [
+        {
+          "id": "q1",
+          "prompt": "Izaberi pravilnu rečenicu.",
+          "options": [
+            "Where your brother lives?",
+            "Where does your brother live?"
+          ],
+          "correctAnswer": "Where does your brother live?",
+          "explanation": "Engleskom pitanju je potreban does; nastavak -s je već u does pa glagol ostaje live."
+        },
+        {
+          "id": "q2",
+          "prompt": "Koji obrazac pripada ovoj temi?",
+          "options": [
+            "Do/Does + subjekat + osnovni glagol?",
+            "Pogrešan obrazac: Where your brother lives?"
+          ],
+          "correctAnswer": "Do/Does + subjekat + osnovni glagol?",
+          "explanation": "Za temu „Pitanja sa pomoćnim do” koristi se obrazac: Do/Does + subjekat + osnovni glagol?"
+        },
+        {
+          "id": "q3",
+          "prompt": "Koje objašnjenje pravila je tačno?",
+          "options": [
+            "U Present Simple pitanju stavi do/does ispred subjekta, a glavni glagol ostavi u osnovnom obliku.",
+            "Ova konstrukcija se ne koristi u savremenom engleskom jeziku."
+          ],
+          "correctAnswer": "U Present Simple pitanju stavi do/does ispred subjekta, a glavni glagol ostavi u osnovnom obliku.",
+          "explanation": "U Present Simple pitanju stavi do/does ispred subjekta, a glavni glagol ostavi u osnovnom obliku."
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "title": "Zapamti",
+      "items": [
+        "U Present Simple pitanju stavi do/does ispred subjekta, a glavni glagol ostavi u osnovnom obliku.",
+        "Do/Does + subjekat + osnovni glagol?"
+      ]
+    }
+  ],
+  "previousLesson": "a1-05",
+  "nextLesson": "a1-07",
+  "relatedWords": [],
+  "seo": {
+    "title": "Pitanja sa pomoćnim do — engleski A1",
+    "description": "Postavljaj pitanja o navikama i svakodnevnim aktivnostima. Jasno objašnjenje na srpskom sa prirodnim primerom, čestom greškom i kratkom proverom znanja."
+  },
+  "status": "published",
+  "review": {
+    "contentReviewed": true,
+    "reviewedBy": "Automatska sadržajna provera portala",
+    "reviewedAt": "2026-08-24"
+  }
+}

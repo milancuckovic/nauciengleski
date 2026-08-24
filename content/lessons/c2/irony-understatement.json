@@ -1,0 +1,125 @@
+{
+  "id": "c2-12",
+  "slug": "irony-understatement",
+  "level": "c2",
+  "order": 134,
+  "title": "Irony and understatement",
+  "titleSr": "Ironija i ublažavanje",
+  "description": "Razumi kada pozitivna ili blaga formulacija prenosi suprotno ili snažnije značenje.",
+  "prerequisites": [
+    "c2-11"
+  ],
+  "tags": [
+    "Ironija i ublažavanje",
+    "program"
+  ],
+  "grammarTopics": [
+    "irony-understatement"
+  ],
+  "sections": [
+    {
+      "type": "introduction",
+      "title": "Šta ćeš naučiti",
+      "body": [
+        "Razumi kada pozitivna ili blaga formulacija prenosi suprotno ili snažnije značenje."
+      ]
+    },
+    {
+      "type": "explanation",
+      "title": "Pravilo i značenje",
+      "body": [
+        "Ironija zavisi od nesklada između reči i konteksta; understatement namerno umanjuje intenzitet."
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "Obrazac",
+      "formula": "literal wording + contextual mismatch"
+    },
+    {
+      "type": "examples",
+      "title": "Primer u kontekstu",
+      "examples": [
+        {
+          "en": "Calling the two-hour delay 'slightly inconvenient' was an understatement.",
+          "sr": "Nazvati dvočasovno kašnjenje „pomalo nezgodnim” bilo je ublažavanje."
+        }
+      ]
+    },
+    {
+      "type": "serbian-speaker-note",
+      "title": "Obrati pažnju",
+      "body": [
+        "Kontekst pokazuje da blaga fraza namerno umanjuje problem."
+      ]
+    },
+    {
+      "type": "common-mistakes",
+      "title": "Česta greška",
+      "mistakes": [
+        {
+          "wrong": "The delay was literally slightly inconvenient only.",
+          "correct": "Calling the delay 'slightly inconvenient' was an understatement.",
+          "explanation": "Kontekst pokazuje da blaga fraza namerno umanjuje problem."
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "title": "Proveri razumevanje",
+      "questions": [
+        {
+          "id": "q1",
+          "prompt": "Izaberi pravilnu rečenicu.",
+          "options": [
+            "The delay was literally slightly inconvenient only.",
+            "Calling the delay 'slightly inconvenient' was an understatement."
+          ],
+          "correctAnswer": "Calling the delay 'slightly inconvenient' was an understatement.",
+          "explanation": "Kontekst pokazuje da blaga fraza namerno umanjuje problem."
+        },
+        {
+          "id": "q2",
+          "prompt": "Koji obrazac pripada ovoj temi?",
+          "options": [
+            "literal wording + contextual mismatch",
+            "Pogrešan obrazac: The delay was literally slightly inconvenient only."
+          ],
+          "correctAnswer": "literal wording + contextual mismatch",
+          "explanation": "Za temu „Ironija i ublažavanje” koristi se obrazac: literal wording + contextual mismatch"
+        },
+        {
+          "id": "q3",
+          "prompt": "Koje objašnjenje pravila je tačno?",
+          "options": [
+            "Ironija zavisi od nesklada između reči i konteksta; understatement namerno umanjuje intenzitet.",
+            "Ova konstrukcija se ne koristi u savremenom engleskom jeziku."
+          ],
+          "correctAnswer": "Ironija zavisi od nesklada između reči i konteksta; understatement namerno umanjuje intenzitet.",
+          "explanation": "Ironija zavisi od nesklada između reči i konteksta; understatement namerno umanjuje intenzitet."
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "title": "Zapamti",
+      "items": [
+        "Ironija zavisi od nesklada između reči i konteksta; understatement namerno umanjuje intenzitet.",
+        "literal wording + contextual mismatch"
+      ]
+    }
+  ],
+  "previousLesson": "c2-11",
+  "nextLesson": "c2-13",
+  "relatedWords": [],
+  "seo": {
+    "title": "Ironija i ublažavanje — engleski C2",
+    "description": "Razumi kada pozitivna ili blaga formulacija prenosi suprotno ili snažnije značenje. Jasno objašnjenje na srpskom sa prirodnim primerom, čestom greškom i kratkom prov"
+  },
+  "status": "published",
+  "review": {
+    "contentReviewed": true,
+    "reviewedBy": "Automatska sadržajna provera portala",
+    "reviewedAt": "2026-08-24"
+  }
+}

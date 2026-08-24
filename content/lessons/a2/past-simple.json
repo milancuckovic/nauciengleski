@@ -1,0 +1,125 @@
+{
+  "id": "a2-01",
+  "slug": "past-simple",
+  "level": "a2",
+  "order": 43,
+  "title": "Past Simple",
+  "titleSr": "Past Simple vreme",
+  "description": "Govori o završenim događajima u prošlosti i navedi kada su se desili.",
+  "prerequisites": [
+    "a1-21"
+  ],
+  "tags": [
+    "Past Simple vreme",
+    "program"
+  ],
+  "grammarTopics": [
+    "past-simple"
+  ],
+  "sections": [
+    {
+      "type": "introduction",
+      "title": "Šta ćeš naučiti",
+      "body": [
+        "Govori o završenim događajima u prošlosti i navedi kada su se desili."
+      ]
+    },
+    {
+      "type": "explanation",
+      "title": "Pravilo i značenje",
+      "body": [
+        "Pravilni glagoli dobijaju -ed, a nepravilni imaju poseban oblik. Za pitanja i negaciju koristi did/didn't i osnovni glagol."
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "Obrazac",
+      "formula": "S + V2 | S + didn't + V | Did + S + V?"
+    },
+    {
+      "type": "examples",
+      "title": "Primer u kontekstu",
+      "examples": [
+        {
+          "en": "We visited Novi Sad last weekend.",
+          "sr": "Prošlog vikenda smo posetili Novi Sad."
+        }
+      ]
+    },
+    {
+      "type": "serbian-speaker-note",
+      "title": "Obrati pažnju",
+      "body": [
+        "Posle didn't koristi se osnovni oblik visit; prošlost je već označena pomoćnim did."
+      ]
+    },
+    {
+      "type": "common-mistakes",
+      "title": "Česta greška",
+      "mistakes": [
+        {
+          "wrong": "We didn't visited Novi Sad.",
+          "correct": "We didn't visit Novi Sad.",
+          "explanation": "Posle didn't koristi se osnovni oblik visit; prošlost je već označena pomoćnim did."
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "title": "Proveri razumevanje",
+      "questions": [
+        {
+          "id": "q1",
+          "prompt": "Izaberi pravilnu rečenicu.",
+          "options": [
+            "We didn't visited Novi Sad.",
+            "We didn't visit Novi Sad."
+          ],
+          "correctAnswer": "We didn't visit Novi Sad.",
+          "explanation": "Posle didn't koristi se osnovni oblik visit; prošlost je već označena pomoćnim did."
+        },
+        {
+          "id": "q2",
+          "prompt": "Koji obrazac pripada ovoj temi?",
+          "options": [
+            "S + V2 | S + didn't + V | Did + S + V?",
+            "Pogrešan obrazac: We didn't visited Novi Sad."
+          ],
+          "correctAnswer": "S + V2 | S + didn't + V | Did + S + V?",
+          "explanation": "Za temu „Past Simple vreme” koristi se obrazac: S + V2 | S + didn't + V | Did + S + V?"
+        },
+        {
+          "id": "q3",
+          "prompt": "Koje objašnjenje pravila je tačno?",
+          "options": [
+            "Pravilni glagoli dobijaju -ed, a nepravilni imaju poseban oblik. Za pitanja i negaciju koristi did/didn't i osnovni glagol.",
+            "Ova konstrukcija se ne koristi u savremenom engleskom jeziku."
+          ],
+          "correctAnswer": "Pravilni glagoli dobijaju -ed, a nepravilni imaju poseban oblik. Za pitanja i negaciju koristi did/didn't i osnovni glagol.",
+          "explanation": "Pravilni glagoli dobijaju -ed, a nepravilni imaju poseban oblik. Za pitanja i negaciju koristi did/didn't i osnovni glagol."
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "title": "Zapamti",
+      "items": [
+        "Pravilni glagoli dobijaju -ed, a nepravilni imaju poseban oblik. Za pitanja i negaciju koristi did/didn't i osnovni glagol.",
+        "S + V2 | S + didn't + V | Did + S + V?"
+      ]
+    }
+  ],
+  "previousLesson": "a1-21",
+  "nextLesson": "a2-02",
+  "relatedWords": [],
+  "seo": {
+    "title": "Past Simple vreme — engleski A2",
+    "description": "Govori o završenim događajima u prošlosti i navedi kada su se desili. Jasno objašnjenje na srpskom sa prirodnim primerom, čestom greškom i kratkom proverom znanja."
+  },
+  "status": "published",
+  "review": {
+    "contentReviewed": true,
+    "reviewedBy": "Automatska sadržajna provera portala",
+    "reviewedAt": "2026-08-24"
+  }
+}

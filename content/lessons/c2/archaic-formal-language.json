@@ -1,0 +1,125 @@
+{
+  "id": "c2-13",
+  "slug": "archaic-formal-language",
+  "level": "c2",
+  "order": 135,
+  "title": "Archaic and highly formal language",
+  "titleSr": "Arhaični i izrazito formalni jezik",
+  "description": "Prepoznaj oblike hereby, therein, henceforth i shall bez nepotrebnog oponašanja.",
+  "prerequisites": [
+    "c2-12"
+  ],
+  "tags": [
+    "Arhaični i izrazito formalni jezik",
+    "program"
+  ],
+  "grammarTopics": [
+    "archaic-formal-language"
+  ],
+  "sections": [
+    {
+      "type": "introduction",
+      "title": "Šta ćeš naučiti",
+      "body": [
+        "Prepoznaj oblike hereby, therein, henceforth i shall bez nepotrebnog oponašanja."
+      ]
+    },
+    {
+      "type": "explanation",
+      "title": "Pravilo i značenje",
+      "body": [
+        "Takvi oblici pripadaju ograničenim pravnim, administrativnim ili stilizovanim registrima."
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "Obrazac",
+      "formula": "formal marker + register-specific clause"
+    },
+    {
+      "type": "examples",
+      "title": "Primer u kontekstu",
+      "examples": [
+        {
+          "en": "The parties hereby agree to the following terms.",
+          "sr": "Strane ovim pristaju na sledeće uslove."
+        }
+      ]
+    },
+    {
+      "type": "serbian-speaker-note",
+      "title": "Obrati pažnju",
+      "body": [
+        "Hereby je prirodan u formalnom pravnom činu, ne u običnom razgovoru."
+      ]
+    },
+    {
+      "type": "common-mistakes",
+      "title": "Česta greška",
+      "mistakes": [
+        {
+          "wrong": "I hereby agree with you in casual chat.",
+          "correct": "The parties hereby agree to the following terms.",
+          "explanation": "Hereby je prirodan u formalnom pravnom činu, ne u običnom razgovoru."
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "title": "Proveri razumevanje",
+      "questions": [
+        {
+          "id": "q1",
+          "prompt": "Izaberi pravilnu rečenicu.",
+          "options": [
+            "I hereby agree with you in casual chat.",
+            "The parties hereby agree to the following terms."
+          ],
+          "correctAnswer": "The parties hereby agree to the following terms.",
+          "explanation": "Hereby je prirodan u formalnom pravnom činu, ne u običnom razgovoru."
+        },
+        {
+          "id": "q2",
+          "prompt": "Koji obrazac pripada ovoj temi?",
+          "options": [
+            "formal marker + register-specific clause",
+            "Pogrešan obrazac: I hereby agree with you in casual chat."
+          ],
+          "correctAnswer": "formal marker + register-specific clause",
+          "explanation": "Za temu „Arhaični i izrazito formalni jezik” koristi se obrazac: formal marker + register-specific clause"
+        },
+        {
+          "id": "q3",
+          "prompt": "Koje objašnjenje pravila je tačno?",
+          "options": [
+            "Takvi oblici pripadaju ograničenim pravnim, administrativnim ili stilizovanim registrima.",
+            "Ova konstrukcija se ne koristi u savremenom engleskom jeziku."
+          ],
+          "correctAnswer": "Takvi oblici pripadaju ograničenim pravnim, administrativnim ili stilizovanim registrima.",
+          "explanation": "Takvi oblici pripadaju ograničenim pravnim, administrativnim ili stilizovanim registrima."
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "title": "Zapamti",
+      "items": [
+        "Takvi oblici pripadaju ograničenim pravnim, administrativnim ili stilizovanim registrima.",
+        "formal marker + register-specific clause"
+      ]
+    }
+  ],
+  "previousLesson": "c2-12",
+  "nextLesson": "c2-14",
+  "relatedWords": [],
+  "seo": {
+    "title": "Arhaični i izrazito formalni jezik — engleski C2",
+    "description": "Prepoznaj oblike hereby, therein, henceforth i shall bez nepotrebnog oponašanja. Jasno objašnjenje na srpskom sa prirodnim primerom, čestom greškom i kratkom provero"
+  },
+  "status": "published",
+  "review": {
+    "contentReviewed": true,
+    "reviewedBy": "Automatska sadržajna provera portala",
+    "reviewedAt": "2026-08-24"
+  }
+}

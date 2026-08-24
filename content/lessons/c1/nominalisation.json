@@ -1,0 +1,125 @@
+{
+  "id": "c1-06",
+  "slug": "nominalisation",
+  "level": "c1",
+  "order": 108,
+  "title": "Nominalisation",
+  "titleSr": "Nominalizacija u formalnom stilu",
+  "description": "Preoblikuj glagolske radnje u imenice kada formalni tekst zahteva gušću strukturu.",
+  "prerequisites": [
+    "c1-05"
+  ],
+  "tags": [
+    "Nominalizacija u formalnom stilu",
+    "program"
+  ],
+  "grammarTopics": [
+    "nominalisation"
+  ],
+  "sections": [
+    {
+      "type": "introduction",
+      "title": "Šta ćeš naučiti",
+      "body": [
+        "Preoblikuj glagolske radnje u imenice kada formalni tekst zahteva gušću strukturu."
+      ]
+    },
+    {
+      "type": "explanation",
+      "title": "Pravilo i značenje",
+      "body": [
+        "Nominalizacija može povezati ideje i ukloniti nevažnog izvršioca, ali preterivanje čini tekst težim i manje direktnim."
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "Obrazac",
+      "formula": "decide → decision | analyse → analysis"
+    },
+    {
+      "type": "examples",
+      "title": "Primer u kontekstu",
+      "examples": [
+        {
+          "en": "A careful analysis of the data revealed two trends.",
+          "sr": "Pažljiva analiza podataka otkrila je dva trenda."
+        }
+      ]
+    },
+    {
+      "type": "serbian-speaker-note",
+      "title": "Obrati pažnju",
+      "body": [
+        "Nominalizacija nije automatski bolja; ovde aktivna rečenica jasnije i kraće prenosi istu informaciju."
+      ]
+    },
+    {
+      "type": "common-mistakes",
+      "title": "Česta greška",
+      "mistakes": [
+        {
+          "wrong": "The carrying out of an analysis was done by us.",
+          "correct": "We analysed the data carefully.",
+          "explanation": "Nominalizacija nije automatski bolja; ovde aktivna rečenica jasnije i kraće prenosi istu informaciju."
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "title": "Proveri razumevanje",
+      "questions": [
+        {
+          "id": "q1",
+          "prompt": "Izaberi pravilnu rečenicu.",
+          "options": [
+            "The carrying out of an analysis was done by us.",
+            "We analysed the data carefully."
+          ],
+          "correctAnswer": "We analysed the data carefully.",
+          "explanation": "Nominalizacija nije automatski bolja; ovde aktivna rečenica jasnije i kraće prenosi istu informaciju."
+        },
+        {
+          "id": "q2",
+          "prompt": "Koji obrazac pripada ovoj temi?",
+          "options": [
+            "decide → decision | analyse → analysis",
+            "Pogrešan obrazac: The carrying out of an analysis was done by us."
+          ],
+          "correctAnswer": "decide → decision | analyse → analysis",
+          "explanation": "Za temu „Nominalizacija u formalnom stilu” koristi se obrazac: decide → decision | analyse → analysis"
+        },
+        {
+          "id": "q3",
+          "prompt": "Koje objašnjenje pravila je tačno?",
+          "options": [
+            "Nominalizacija može povezati ideje i ukloniti nevažnog izvršioca, ali preterivanje čini tekst težim i manje direktnim.",
+            "Ova konstrukcija se ne koristi u savremenom engleskom jeziku."
+          ],
+          "correctAnswer": "Nominalizacija može povezati ideje i ukloniti nevažnog izvršioca, ali preterivanje čini tekst težim i manje direktnim.",
+          "explanation": "Nominalizacija može povezati ideje i ukloniti nevažnog izvršioca, ali preterivanje čini tekst težim i manje direktnim."
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "title": "Zapamti",
+      "items": [
+        "Nominalizacija može povezati ideje i ukloniti nevažnog izvršioca, ali preterivanje čini tekst težim i manje direktnim.",
+        "decide → decision | analyse → analysis"
+      ]
+    }
+  ],
+  "previousLesson": "c1-05",
+  "nextLesson": "c1-07",
+  "relatedWords": [],
+  "seo": {
+    "title": "Nominalizacija u formalnom stilu — engleski C1",
+    "description": "Preoblikuj glagolske radnje u imenice kada formalni tekst zahteva gušću strukturu. Jasno objašnjenje na srpskom sa prirodnim primerom, čestom greškom i kratkom prove"
+  },
+  "status": "published",
+  "review": {
+    "contentReviewed": true,
+    "reviewedBy": "Automatska sadržajna provera portala",
+    "reviewedAt": "2026-08-24"
+  }
+}

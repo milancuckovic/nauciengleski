@@ -1,0 +1,125 @@
+{
+  "id": "b1-07",
+  "slug": "modalni-glagoli-zakljucivanja",
+  "level": "b1",
+  "order": 69,
+  "title": "Modals of deduction",
+  "titleSr": "Modalni glagoli zaključivanja",
+  "description": "Izrazi koliko si siguran/na u zaključak o sadašnjoj situaciji.",
+  "prerequisites": [
+    "b1-06"
+  ],
+  "tags": [
+    "Modalni glagoli zaključivanja",
+    "program"
+  ],
+  "grammarTopics": [
+    "modalni-glagoli-zakljucivanja"
+  ],
+  "sections": [
+    {
+      "type": "introduction",
+      "title": "Šta ćeš naučiti",
+      "body": [
+        "Izrazi koliko si siguran/na u zaključak o sadašnjoj situaciji."
+      ]
+    },
+    {
+      "type": "explanation",
+      "title": "Pravilo i značenje",
+      "body": [
+        "Must izražava jak pozitivan zaključak, might/could mogućnost, a can't jak negativan zaključak."
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "Obrazac",
+      "formula": "must/might/could/can't + osnovni glagol"
+    },
+    {
+      "type": "examples",
+      "title": "Primer u kontekstu",
+      "examples": [
+        {
+          "en": "The lights are off. They might be asleep.",
+          "sr": "Svetla su ugašena. Možda spavaju."
+        }
+      ]
+    },
+    {
+      "type": "serbian-speaker-note",
+      "title": "Obrati pažnju",
+      "body": [
+        "Posle modalnog glagola nema to; might odgovara nesigurnom zaključku."
+      ]
+    },
+    {
+      "type": "common-mistakes",
+      "title": "Česta greška",
+      "mistakes": [
+        {
+          "wrong": "They must to be asleep.",
+          "correct": "They might be asleep.",
+          "explanation": "Posle modalnog glagola nema to; might odgovara nesigurnom zaključku."
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "title": "Proveri razumevanje",
+      "questions": [
+        {
+          "id": "q1",
+          "prompt": "Izaberi pravilnu rečenicu.",
+          "options": [
+            "They must to be asleep.",
+            "They might be asleep."
+          ],
+          "correctAnswer": "They might be asleep.",
+          "explanation": "Posle modalnog glagola nema to; might odgovara nesigurnom zaključku."
+        },
+        {
+          "id": "q2",
+          "prompt": "Koji obrazac pripada ovoj temi?",
+          "options": [
+            "must/might/could/can't + osnovni glagol",
+            "Pogrešan obrazac: They must to be asleep."
+          ],
+          "correctAnswer": "must/might/could/can't + osnovni glagol",
+          "explanation": "Za temu „Modalni glagoli zaključivanja” koristi se obrazac: must/might/could/can't + osnovni glagol"
+        },
+        {
+          "id": "q3",
+          "prompt": "Koje objašnjenje pravila je tačno?",
+          "options": [
+            "Must izražava jak pozitivan zaključak, might/could mogućnost, a can't jak negativan zaključak.",
+            "Ova konstrukcija se ne koristi u savremenom engleskom jeziku."
+          ],
+          "correctAnswer": "Must izražava jak pozitivan zaključak, might/could mogućnost, a can't jak negativan zaključak.",
+          "explanation": "Must izražava jak pozitivan zaključak, might/could mogućnost, a can't jak negativan zaključak."
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "title": "Zapamti",
+      "items": [
+        "Must izražava jak pozitivan zaključak, might/could mogućnost, a can't jak negativan zaključak.",
+        "must/might/could/can't + osnovni glagol"
+      ]
+    }
+  ],
+  "previousLesson": "b1-06",
+  "nextLesson": "b1-08",
+  "relatedWords": [],
+  "seo": {
+    "title": "Modalni glagoli zaključivanja — engleski B1",
+    "description": "Izrazi koliko si siguran/na u zaključak o sadašnjoj situaciji. Jasno objašnjenje na srpskom sa prirodnim primerom, čestom greškom i kratkom proverom znanja."
+  },
+  "status": "published",
+  "review": {
+    "contentReviewed": true,
+    "reviewedBy": "Automatska sadržajna provera portala",
+    "reviewedAt": "2026-08-24"
+  }
+}

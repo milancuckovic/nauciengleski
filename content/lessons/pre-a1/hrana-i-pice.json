@@ -1,0 +1,125 @@
+{
+  "id": "pre-a1-09",
+  "slug": "hrana-i-pice",
+  "level": "pre-a1",
+  "order": 9,
+  "title": "Food and drinks",
+  "titleSr": "Hrana i piće",
+  "description": "Imenuj osnovnu hranu i reci šta želiš da jedeš ili piješ.",
+  "prerequisites": [
+    "pre-a1-08"
+  ],
+  "tags": [
+    "Hrana i piće",
+    "program"
+  ],
+  "grammarTopics": [
+    "hrana-i-pice"
+  ],
+  "sections": [
+    {
+      "type": "introduction",
+      "title": "Šta ćeš naučiti",
+      "body": [
+        "Imenuj osnovnu hranu i reci šta želiš da jedeš ili piješ."
+      ]
+    },
+    {
+      "type": "explanation",
+      "title": "Pravilo i značenje",
+      "body": [
+        "Za jednostavnu želju koristi I'd like ...; ovaj oblik je ljubazniji od direktnog I want u kafiću ili prodavnici."
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "Obrazac",
+      "formula": "I'd like + hrana/piće, please."
+    },
+    {
+      "type": "examples",
+      "title": "Primer u kontekstu",
+      "examples": [
+        {
+          "en": "I'd like a glass of water, please.",
+          "sr": "Želeo/la bih čašu vode, molim vas."
+        }
+      ]
+    },
+    {
+      "type": "serbian-speaker-note",
+      "title": "Obrati pažnju",
+      "body": [
+        "I'd like izražava trenutnu želju, dok I like govori šta generalno voliš; water nije brojiva imenica bez mere."
+      ]
+    },
+    {
+      "type": "common-mistakes",
+      "title": "Česta greška",
+      "mistakes": [
+        {
+          "wrong": "I like one water, please.",
+          "correct": "I'd like a glass of water, please.",
+          "explanation": "I'd like izražava trenutnu želju, dok I like govori šta generalno voliš; water nije brojiva imenica bez mere."
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "title": "Proveri razumevanje",
+      "questions": [
+        {
+          "id": "q1",
+          "prompt": "Izaberi pravilnu rečenicu.",
+          "options": [
+            "I like one water, please.",
+            "I'd like a glass of water, please."
+          ],
+          "correctAnswer": "I'd like a glass of water, please.",
+          "explanation": "I'd like izražava trenutnu želju, dok I like govori šta generalno voliš; water nije brojiva imenica bez mere."
+        },
+        {
+          "id": "q2",
+          "prompt": "Koji obrazac pripada ovoj temi?",
+          "options": [
+            "I'd like + hrana/piće, please.",
+            "Pogrešan obrazac: I like one water, please."
+          ],
+          "correctAnswer": "I'd like + hrana/piće, please.",
+          "explanation": "Za temu „Hrana i piće” koristi se obrazac: I'd like + hrana/piće, please."
+        },
+        {
+          "id": "q3",
+          "prompt": "Koje objašnjenje pravila je tačno?",
+          "options": [
+            "Za jednostavnu želju koristi I'd like ...; ovaj oblik je ljubazniji od direktnog I want u kafiću ili prodavnici.",
+            "Ova konstrukcija se ne koristi u savremenom engleskom jeziku."
+          ],
+          "correctAnswer": "Za jednostavnu želju koristi I'd like ...; ovaj oblik je ljubazniji od direktnog I want u kafiću ili prodavnici.",
+          "explanation": "Za jednostavnu želju koristi I'd like ...; ovaj oblik je ljubazniji od direktnog I want u kafiću ili prodavnici."
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "title": "Zapamti",
+      "items": [
+        "Za jednostavnu želju koristi I'd like ...; ovaj oblik je ljubazniji od direktnog I want u kafiću ili prodavnici.",
+        "I'd like + hrana/piće, please."
+      ]
+    }
+  ],
+  "previousLesson": "pre-a1-08",
+  "nextLesson": "pre-a1-10",
+  "relatedWords": [],
+  "seo": {
+    "title": "Hrana i piće — engleski PRE-A1",
+    "description": "Imenuj osnovnu hranu i reci šta želiš da jedeš ili piješ. Jasno objašnjenje na srpskom sa prirodnim primerom, čestom greškom i kratkom proverom znanja."
+  },
+  "status": "published",
+  "review": {
+    "contentReviewed": true,
+    "reviewedBy": "Automatska sadržajna provera portala",
+    "reviewedAt": "2026-08-24"
+  }
+}

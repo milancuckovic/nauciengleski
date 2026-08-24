@@ -1,0 +1,125 @@
+{
+  "id": "c2-09",
+  "slug": "academic-synthesis",
+  "level": "c2",
+  "order": 131,
+  "title": "Academic synthesis",
+  "titleSr": "Akademska sinteza izvora",
+  "description": "Poveži više izvora u sopstveni argument umesto da ih samo prepričavaš jedan za drugim.",
+  "prerequisites": [
+    "c2-08"
+  ],
+  "tags": [
+    "Akademska sinteza izvora",
+    "program"
+  ],
+  "grammarTopics": [
+    "academic-synthesis"
+  ],
+  "sections": [
+    {
+      "type": "introduction",
+      "title": "Šta ćeš naučiti",
+      "body": [
+        "Poveži više izvora u sopstveni argument umesto da ih samo prepričavaš jedan za drugim."
+      ]
+    },
+    {
+      "type": "explanation",
+      "title": "Pravilo i značenje",
+      "body": [
+        "Sinteza organizuje izvore prema tvrdnji, saglasnosti, razlici ili metodu. Jasno označi šta tvrdi izvor, a šta zaključuješ ti."
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "Obrazac",
+      "formula": "claim → source relationship → evaluated conclusion"
+    },
+    {
+      "type": "examples",
+      "title": "Primer u kontekstu",
+      "examples": [
+        {
+          "en": "While both studies identify the same trend, only the longitudinal data offer a plausible account of its development.",
+          "sr": "Iako obe studije prepoznaju isti trend, samo longitudinalni podaci nude uverljivo objašnjenje njegovog razvoja."
+        }
+      ]
+    },
+    {
+      "type": "serbian-speaker-note",
+      "title": "Obrati pažnju",
+      "body": [
+        "Sinteza eksplicitno povezuje izvore; niz odvojenih sažetaka ne pokazuje njihov međusobni odnos."
+      ]
+    },
+    {
+      "type": "common-mistakes",
+      "title": "Česta greška",
+      "mistakes": [
+        {
+          "wrong": "Study A says this. Study B says that. They are both interesting.",
+          "correct": "Both studies identify the trend, but they explain it differently.",
+          "explanation": "Sinteza eksplicitno povezuje izvore; niz odvojenih sažetaka ne pokazuje njihov međusobni odnos."
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "title": "Proveri razumevanje",
+      "questions": [
+        {
+          "id": "q1",
+          "prompt": "Izaberi pravilnu rečenicu.",
+          "options": [
+            "Study A says this. Study B says that. They are both interesting.",
+            "Both studies identify the trend, but they explain it differently."
+          ],
+          "correctAnswer": "Both studies identify the trend, but they explain it differently.",
+          "explanation": "Sinteza eksplicitno povezuje izvore; niz odvojenih sažetaka ne pokazuje njihov međusobni odnos."
+        },
+        {
+          "id": "q2",
+          "prompt": "Koji obrazac pripada ovoj temi?",
+          "options": [
+            "claim → source relationship → evaluated conclusion",
+            "Pogrešan obrazac: Study A says this. Study B says that. They are both interesting."
+          ],
+          "correctAnswer": "claim → source relationship → evaluated conclusion",
+          "explanation": "Za temu „Akademska sinteza izvora” koristi se obrazac: claim → source relationship → evaluated conclusion"
+        },
+        {
+          "id": "q3",
+          "prompt": "Koje objašnjenje pravila je tačno?",
+          "options": [
+            "Sinteza organizuje izvore prema tvrdnji, saglasnosti, razlici ili metodu. Jasno označi šta tvrdi izvor, a šta zaključuješ ti.",
+            "Ova konstrukcija se ne koristi u savremenom engleskom jeziku."
+          ],
+          "correctAnswer": "Sinteza organizuje izvore prema tvrdnji, saglasnosti, razlici ili metodu. Jasno označi šta tvrdi izvor, a šta zaključuješ ti.",
+          "explanation": "Sinteza organizuje izvore prema tvrdnji, saglasnosti, razlici ili metodu. Jasno označi šta tvrdi izvor, a šta zaključuješ ti."
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "title": "Zapamti",
+      "items": [
+        "Sinteza organizuje izvore prema tvrdnji, saglasnosti, razlici ili metodu. Jasno označi šta tvrdi izvor, a šta zaključuješ ti.",
+        "claim → source relationship → evaluated conclusion"
+      ]
+    }
+  ],
+  "previousLesson": "c2-08",
+  "nextLesson": "c2-10",
+  "relatedWords": [],
+  "seo": {
+    "title": "Akademska sinteza izvora — engleski C2",
+    "description": "Poveži više izvora u sopstveni argument umesto da ih samo prepričavaš jedan za drugim. Jasno objašnjenje na srpskom sa prirodnim primerom, čestom greškom i kratkom p"
+  },
+  "status": "published",
+  "review": {
+    "contentReviewed": true,
+    "reviewedBy": "Automatska sadržajna provera portala",
+    "reviewedAt": "2026-08-24"
+  }
+}

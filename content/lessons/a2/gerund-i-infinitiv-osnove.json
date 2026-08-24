@@ -1,0 +1,125 @@
+{
+  "id": "a2-10",
+  "slug": "gerund-i-infinitiv-osnove",
+  "level": "a2",
+  "order": 52,
+  "title": "Gerund and infinitive basics",
+  "titleSr": "Osnove gerunda i infinitiva",
+  "description": "Koristi -ing ili to + glagol posle čestih glagola.",
+  "prerequisites": [
+    "a2-09"
+  ],
+  "tags": [
+    "Osnove gerunda i infinitiva",
+    "program"
+  ],
+  "grammarTopics": [
+    "gerund-i-infinitiv-osnove"
+  ],
+  "sections": [
+    {
+      "type": "introduction",
+      "title": "Šta ćeš naučiti",
+      "body": [
+        "Koristi -ing ili to + glagol posle čestih glagola."
+      ]
+    },
+    {
+      "type": "explanation",
+      "title": "Pravilo i značenje",
+      "body": [
+        "Posle enjoy, avoid i finish tipično ide -ing; posle want, need i decide ide to + osnovni glagol. Obrazac se uči zajedno sa glagolom."
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "Obrazac",
+      "formula": "enjoy doing | want to do"
+    },
+    {
+      "type": "examples",
+      "title": "Primer u kontekstu",
+      "examples": [
+        {
+          "en": "I enjoy cooking, but I don't want to cook tonight.",
+          "sr": "Uživam u kuvanju, ali večeras ne želim da kuvam."
+        }
+      ]
+    },
+    {
+      "type": "serbian-speaker-note",
+      "title": "Obrati pažnju",
+      "body": [
+        "Posle enjoy standardno koristimo gerund, odnosno oblik na -ing."
+      ]
+    },
+    {
+      "type": "common-mistakes",
+      "title": "Česta greška",
+      "mistakes": [
+        {
+          "wrong": "I enjoy to cook.",
+          "correct": "I enjoy cooking.",
+          "explanation": "Posle enjoy standardno koristimo gerund, odnosno oblik na -ing."
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "title": "Proveri razumevanje",
+      "questions": [
+        {
+          "id": "q1",
+          "prompt": "Izaberi pravilnu rečenicu.",
+          "options": [
+            "I enjoy to cook.",
+            "I enjoy cooking."
+          ],
+          "correctAnswer": "I enjoy cooking.",
+          "explanation": "Posle enjoy standardno koristimo gerund, odnosno oblik na -ing."
+        },
+        {
+          "id": "q2",
+          "prompt": "Koji obrazac pripada ovoj temi?",
+          "options": [
+            "enjoy doing | want to do",
+            "Pogrešan obrazac: I enjoy to cook."
+          ],
+          "correctAnswer": "enjoy doing | want to do",
+          "explanation": "Za temu „Osnove gerunda i infinitiva” koristi se obrazac: enjoy doing | want to do"
+        },
+        {
+          "id": "q3",
+          "prompt": "Koje objašnjenje pravila je tačno?",
+          "options": [
+            "Posle enjoy, avoid i finish tipično ide -ing; posle want, need i decide ide to + osnovni glagol. Obrazac se uči zajedno sa glagolom.",
+            "Ova konstrukcija se ne koristi u savremenom engleskom jeziku."
+          ],
+          "correctAnswer": "Posle enjoy, avoid i finish tipično ide -ing; posle want, need i decide ide to + osnovni glagol. Obrazac se uči zajedno sa glagolom.",
+          "explanation": "Posle enjoy, avoid i finish tipično ide -ing; posle want, need i decide ide to + osnovni glagol. Obrazac se uči zajedno sa glagolom."
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "title": "Zapamti",
+      "items": [
+        "Posle enjoy, avoid i finish tipično ide -ing; posle want, need i decide ide to + osnovni glagol. Obrazac se uči zajedno sa glagolom.",
+        "enjoy doing | want to do"
+      ]
+    }
+  ],
+  "previousLesson": "a2-09",
+  "nextLesson": "a2-11",
+  "relatedWords": [],
+  "seo": {
+    "title": "Osnove gerunda i infinitiva — engleski A2",
+    "description": "Koristi -ing ili to + glagol posle čestih glagola. Jasno objašnjenje na srpskom sa prirodnim primerom, čestom greškom i kratkom proverom znanja."
+  },
+  "status": "published",
+  "review": {
+    "contentReviewed": true,
+    "reviewedBy": "Automatska sadržajna provera portala",
+    "reviewedAt": "2026-08-24"
+  }
+}

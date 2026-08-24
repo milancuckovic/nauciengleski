@@ -1,0 +1,125 @@
+{
+  "id": "c1-03",
+  "slug": "napredne-modalne-nijanse",
+  "level": "c1",
+  "order": 105,
+  "title": "Advanced modal nuances",
+  "titleSr": "Napredne modalne nijanse",
+  "description": "Precizno izrazi verovatnoću, očekivanje, obavezu i kritiku u različitim vremenskim okvirima.",
+  "prerequisites": [
+    "c1-02"
+  ],
+  "tags": [
+    "Napredne modalne nijanse",
+    "program"
+  ],
+  "grammarTopics": [
+    "napredne-modalne-nijanse"
+  ],
+  "sections": [
+    {
+      "type": "introduction",
+      "title": "Šta ćeš naučiti",
+      "body": [
+        "Precizno izrazi verovatnoću, očekivanje, obavezu i kritiku u različitim vremenskim okvirima."
+      ]
+    },
+    {
+      "type": "explanation",
+      "title": "Pravilo i značenje",
+      "body": [
+        "Be bound to označava skoro izvesno; be supposed to očekivanje ili pravilo; needn't have + V3 nepotrebno izvršenu radnju."
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "Obrazac",
+      "formula": "be bound to | be supposed to | needn't have + V3"
+    },
+    {
+      "type": "examples",
+      "title": "Primer u kontekstu",
+      "examples": [
+        {
+          "en": "You needn't have printed the report; a PDF was enough.",
+          "sr": "Nije bilo potrebno da štampaš izveštaj; PDF je bio dovoljan."
+        }
+      ]
+    },
+    {
+      "type": "serbian-speaker-note",
+      "title": "Obrati pažnju",
+      "body": [
+        "Needn't have + V3 jasno kaže da je radnja izvršena, ali nije bila potrebna."
+      ]
+    },
+    {
+      "type": "common-mistakes",
+      "title": "Česta greška",
+      "mistakes": [
+        {
+          "wrong": "You didn't need print the report, but you did.",
+          "correct": "You needn't have printed the report.",
+          "explanation": "Needn't have + V3 jasno kaže da je radnja izvršena, ali nije bila potrebna."
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "title": "Proveri razumevanje",
+      "questions": [
+        {
+          "id": "q1",
+          "prompt": "Izaberi pravilnu rečenicu.",
+          "options": [
+            "You didn't need print the report, but you did.",
+            "You needn't have printed the report."
+          ],
+          "correctAnswer": "You needn't have printed the report.",
+          "explanation": "Needn't have + V3 jasno kaže da je radnja izvršena, ali nije bila potrebna."
+        },
+        {
+          "id": "q2",
+          "prompt": "Koji obrazac pripada ovoj temi?",
+          "options": [
+            "be bound to | be supposed to | needn't have + V3",
+            "Pogrešan obrazac: You didn't need print the report, but you did."
+          ],
+          "correctAnswer": "be bound to | be supposed to | needn't have + V3",
+          "explanation": "Za temu „Napredne modalne nijanse” koristi se obrazac: be bound to | be supposed to | needn't have + V3"
+        },
+        {
+          "id": "q3",
+          "prompt": "Koje objašnjenje pravila je tačno?",
+          "options": [
+            "Be bound to označava skoro izvesno; be supposed to očekivanje ili pravilo; needn't have + V3 nepotrebno izvršenu radnju.",
+            "Ova konstrukcija se ne koristi u savremenom engleskom jeziku."
+          ],
+          "correctAnswer": "Be bound to označava skoro izvesno; be supposed to očekivanje ili pravilo; needn't have + V3 nepotrebno izvršenu radnju.",
+          "explanation": "Be bound to označava skoro izvesno; be supposed to očekivanje ili pravilo; needn't have + V3 nepotrebno izvršenu radnju."
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "title": "Zapamti",
+      "items": [
+        "Be bound to označava skoro izvesno; be supposed to očekivanje ili pravilo; needn't have + V3 nepotrebno izvršenu radnju.",
+        "be bound to | be supposed to | needn't have + V3"
+      ]
+    }
+  ],
+  "previousLesson": "c1-02",
+  "nextLesson": "c1-04",
+  "relatedWords": [],
+  "seo": {
+    "title": "Napredne modalne nijanse — engleski C1",
+    "description": "Precizno izrazi verovatnoću, očekivanje, obavezu i kritiku u različitim vremenskim okvirima. Jasno objašnjenje na srpskom sa prirodnim primerom, čestom greškom i kra"
+  },
+  "status": "published",
+  "review": {
+    "contentReviewed": true,
+    "reviewedBy": "Automatska sadržajna provera portala",
+    "reviewedAt": "2026-08-24"
+  }
+}

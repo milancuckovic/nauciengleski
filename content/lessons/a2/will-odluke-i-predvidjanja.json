@@ -1,0 +1,125 @@
+{
+  "id": "a2-04",
+  "slug": "will-odluke-i-predvidjanja",
+  "level": "a2",
+  "order": 46,
+  "title": "Will for decisions and predictions",
+  "titleSr": "Will za odluke i predviđanja",
+  "description": "Izrazi spontanu odluku, obećanje ili predviđanje.",
+  "prerequisites": [
+    "a2-03"
+  ],
+  "tags": [
+    "Will za odluke i predviđanja",
+    "program"
+  ],
+  "grammarTopics": [
+    "will-odluke-i-predvidjanja"
+  ],
+  "sections": [
+    {
+      "type": "introduction",
+      "title": "Šta ćeš naučiti",
+      "body": [
+        "Izrazi spontanu odluku, obećanje ili predviđanje."
+      ]
+    },
+    {
+      "type": "explanation",
+      "title": "Pravilo i značenje",
+      "body": [
+        "Will + osnovni glagol često koristimo za odluku donesenu u trenutku govora i za predviđanje zasnovano na mišljenju."
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "Obrazac",
+      "formula": "S + will/won't + osnovni glagol"
+    },
+    {
+      "type": "examples",
+      "title": "Primer u kontekstu",
+      "examples": [
+        {
+          "en": "The bags look heavy. I'll help you.",
+          "sr": "Torbe izgledaju teško. Pomoći ću ti."
+        }
+      ]
+    },
+    {
+      "type": "serbian-speaker-note",
+      "title": "Obrati pažnju",
+      "body": [
+        "Posle will ide osnovni glagol bez rečce to."
+      ]
+    },
+    {
+      "type": "common-mistakes",
+      "title": "Česta greška",
+      "mistakes": [
+        {
+          "wrong": "I will to help you.",
+          "correct": "I'll help you.",
+          "explanation": "Posle will ide osnovni glagol bez rečce to."
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "title": "Proveri razumevanje",
+      "questions": [
+        {
+          "id": "q1",
+          "prompt": "Izaberi pravilnu rečenicu.",
+          "options": [
+            "I will to help you.",
+            "I'll help you."
+          ],
+          "correctAnswer": "I'll help you.",
+          "explanation": "Posle will ide osnovni glagol bez rečce to."
+        },
+        {
+          "id": "q2",
+          "prompt": "Koji obrazac pripada ovoj temi?",
+          "options": [
+            "S + will/won't + osnovni glagol",
+            "Pogrešan obrazac: I will to help you."
+          ],
+          "correctAnswer": "S + will/won't + osnovni glagol",
+          "explanation": "Za temu „Will za odluke i predviđanja” koristi se obrazac: S + will/won't + osnovni glagol"
+        },
+        {
+          "id": "q3",
+          "prompt": "Koje objašnjenje pravila je tačno?",
+          "options": [
+            "Will + osnovni glagol često koristimo za odluku donesenu u trenutku govora i za predviđanje zasnovano na mišljenju.",
+            "Ova konstrukcija se ne koristi u savremenom engleskom jeziku."
+          ],
+          "correctAnswer": "Will + osnovni glagol često koristimo za odluku donesenu u trenutku govora i za predviđanje zasnovano na mišljenju.",
+          "explanation": "Will + osnovni glagol često koristimo za odluku donesenu u trenutku govora i za predviđanje zasnovano na mišljenju."
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "title": "Zapamti",
+      "items": [
+        "Will + osnovni glagol često koristimo za odluku donesenu u trenutku govora i za predviđanje zasnovano na mišljenju.",
+        "S + will/won't + osnovni glagol"
+      ]
+    }
+  ],
+  "previousLesson": "a2-03",
+  "nextLesson": "a2-05",
+  "relatedWords": [],
+  "seo": {
+    "title": "Will za odluke i predviđanja — engleski A2",
+    "description": "Izrazi spontanu odluku, obećanje ili predviđanje. Jasno objašnjenje na srpskom sa prirodnim primerom, čestom greškom i kratkom proverom znanja."
+  },
+  "status": "published",
+  "review": {
+    "contentReviewed": true,
+    "reviewedBy": "Automatska sadržajna provera portala",
+    "reviewedAt": "2026-08-24"
+  }
+}

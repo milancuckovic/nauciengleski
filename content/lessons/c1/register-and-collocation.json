@@ -1,0 +1,125 @@
+{
+  "id": "c1-10",
+  "slug": "register-and-collocation",
+  "level": "c1",
+  "order": 112,
+  "title": "Register and collocation",
+  "titleSr": "Registar i kolokacije",
+  "description": "Biraj kombinacije reči koje odgovaraju formalnom, neutralnom ili razgovornom kontekstu.",
+  "prerequisites": [
+    "c1-09"
+  ],
+  "tags": [
+    "Registar i kolokacije",
+    "program"
+  ],
+  "grammarTopics": [
+    "register-and-collocation"
+  ],
+  "sections": [
+    {
+      "type": "introduction",
+      "title": "Šta ćeš naučiti",
+      "body": [
+        "Biraj kombinacije reči koje odgovaraju formalnom, neutralnom ili razgovornom kontekstu."
+      ]
+    },
+    {
+      "type": "explanation",
+      "title": "Pravilo i značenje",
+      "body": [
+        "Gramatički moguća kombinacija nije uvek prirodna. Uči strong evidence, heavy rain i raise an issue kao celine i proveri da li odgovaraju registru."
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "Obrazac",
+      "formula": "pridev + imenica | glagol + imenica u ustaljenoj vezi"
+    },
+    {
+      "type": "examples",
+      "title": "Primer u kontekstu",
+      "examples": [
+        {
+          "en": "The report raises a serious concern about data quality.",
+          "sr": "Izveštaj otvara ozbiljno pitanje kvaliteta podataka."
+        }
+      ]
+    },
+    {
+      "type": "serbian-speaker-note",
+      "title": "Obrati pažnju",
+      "body": [
+        "Raise a concern je prirodna formalna kolokacija; doslovno prevođenje glagola podići daje neprirodan rezultat."
+      ]
+    },
+    {
+      "type": "common-mistakes",
+      "title": "Česta greška",
+      "mistakes": [
+        {
+          "wrong": "The report lifts a strong worry.",
+          "correct": "The report raises a serious concern.",
+          "explanation": "Raise a concern je prirodna formalna kolokacija; doslovno prevođenje glagola podići daje neprirodan rezultat."
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "title": "Proveri razumevanje",
+      "questions": [
+        {
+          "id": "q1",
+          "prompt": "Izaberi pravilnu rečenicu.",
+          "options": [
+            "The report lifts a strong worry.",
+            "The report raises a serious concern."
+          ],
+          "correctAnswer": "The report raises a serious concern.",
+          "explanation": "Raise a concern je prirodna formalna kolokacija; doslovno prevođenje glagola podići daje neprirodan rezultat."
+        },
+        {
+          "id": "q2",
+          "prompt": "Koji obrazac pripada ovoj temi?",
+          "options": [
+            "pridev + imenica | glagol + imenica u ustaljenoj vezi",
+            "Pogrešan obrazac: The report lifts a strong worry."
+          ],
+          "correctAnswer": "pridev + imenica | glagol + imenica u ustaljenoj vezi",
+          "explanation": "Za temu „Registar i kolokacije” koristi se obrazac: pridev + imenica | glagol + imenica u ustaljenoj vezi"
+        },
+        {
+          "id": "q3",
+          "prompt": "Koje objašnjenje pravila je tačno?",
+          "options": [
+            "Gramatički moguća kombinacija nije uvek prirodna. Uči strong evidence, heavy rain i raise an issue kao celine i proveri da li odgovaraju registru.",
+            "Ova konstrukcija se ne koristi u savremenom engleskom jeziku."
+          ],
+          "correctAnswer": "Gramatički moguća kombinacija nije uvek prirodna. Uči strong evidence, heavy rain i raise an issue kao celine i proveri da li odgovaraju registru.",
+          "explanation": "Gramatički moguća kombinacija nije uvek prirodna. Uči strong evidence, heavy rain i raise an issue kao celine i proveri da li odgovaraju registru."
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "title": "Zapamti",
+      "items": [
+        "Gramatički moguća kombinacija nije uvek prirodna. Uči strong evidence, heavy rain i raise an issue kao celine i proveri da li odgovaraju registru.",
+        "pridev + imenica | glagol + imenica u ustaljenoj vezi"
+      ]
+    }
+  ],
+  "previousLesson": "c1-09",
+  "nextLesson": "c1-11",
+  "relatedWords": [],
+  "seo": {
+    "title": "Registar i kolokacije — engleski C1",
+    "description": "Biraj kombinacije reči koje odgovaraju formalnom, neutralnom ili razgovornom kontekstu. Jasno objašnjenje na srpskom sa prirodnim primerom, čestom greškom i kratkom "
+  },
+  "status": "published",
+  "review": {
+    "contentReviewed": true,
+    "reviewedBy": "Automatska sadržajna provera portala",
+    "reviewedAt": "2026-08-24"
+  }
+}

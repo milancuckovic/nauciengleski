@@ -1,0 +1,141 @@
+{
+  "id": "a1-01",
+  "slug": "clanovi-a-an-the",
+  "level": "a1",
+  "order": 22,
+  "title": "Articles: a, an and the",
+  "titleSr": "Članovi a, an i the",
+  "description": "Razumi kada se koristi neodređeni član a/an, a kada određeni član the.",
+  "prerequisites": [
+    "pre-a1-21"
+  ],
+  "tags": [
+    "članovi",
+    "imenice",
+    "a",
+    "an",
+    "the"
+  ],
+  "grammarTopics": [
+    "articles-a-an-the"
+  ],
+  "sections": [
+    {
+      "type": "introduction",
+      "title": "Zašto su članovi važni",
+      "body": [
+        "Srpski nema članove, pa ih često izostavljamo u engleskom. Ipak, a, an i the sagovorniku pokazuju da li prvi put pominjemo nešto ili govorimo o već poznatoj stvari."
+      ]
+    },
+    {
+      "type": "rule",
+      "title": "A ili an: jedna, još neodređena stvar",
+      "body": [
+        "Koristi a ili an uz brojivu imenicu u jednini kada je prvi put pominješ: a phone, an email. A ide ispred suglasničkog glasa, a an ispred samoglasničkog glasa.",
+        "Važan je glas, ne slovo: an hour jer se h ne čuje, ali a university jer početak zvuči kao /j/."
+      ]
+    },
+    {
+      "type": "rule",
+      "title": "The: znamo na šta mislimo",
+      "body": [
+        "Koristi the kada je stvar već pomenuta ili je iz situacije jasno koja je: I saw a dog. The dog was friendly. U drugoj rečenici oboje znamo o kom psu govorimo."
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "Brzi obrazac",
+      "formula": "prvo pominjanje: a/an + imenica → sledeće pominjanje: the + imenica"
+    },
+    {
+      "type": "examples",
+      "title": "Primeri iz svakodnevice",
+      "examples": [
+        {
+          "en": "I need a charger.",
+          "sr": "Treba mi punjač.",
+          "note": "Nije važno koji punjač; prvi put ga pominjemo."
+        },
+        {
+          "en": "She sent me an email.",
+          "sr": "Poslala mi je imejl."
+        },
+        {
+          "en": "Please close the window.",
+          "sr": "Molim te, zatvori prozor.",
+          "note": "Iz situacije je jasno koji prozor."
+        }
+      ]
+    },
+    {
+      "type": "common-mistakes",
+      "title": "Tipične greške",
+      "mistakes": [
+        {
+          "wrong": "I bought new laptop.",
+          "correct": "I bought a new laptop.",
+          "explanation": "Laptop je brojiva imenica u jednini i prvi put ga pominjemo, pa je potreban a."
+        },
+        {
+          "wrong": "She is an university student.",
+          "correct": "She is a university student.",
+          "explanation": "University počinje glasom /j/, kao u srpskom „ju”, pa koristimo a."
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "title": "Proveri razumevanje",
+      "questions": [
+        {
+          "id": "q1",
+          "prompt": "I have ___ idea.",
+          "options": [
+            "a",
+            "an",
+            "the"
+          ],
+          "correctAnswer": "an",
+          "explanation": "Idea počinje samoglasničkim glasom, zato koristimo an."
+        },
+        {
+          "id": "q2",
+          "prompt": "I saw a film last night. ___ film was excellent.",
+          "options": [
+            "A",
+            "An",
+            "The"
+          ],
+          "correctAnswer": "The",
+          "explanation": "Film je već pomenut i sada je jasno o kom filmu govorimo."
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "title": "Suština",
+      "items": [
+        "A/an koristimo kada prvi put pominjemo jednu brojivu stvar.",
+        "Izbor a ili an zavisi od prvog glasa.",
+        "The koristimo kada sagovornik zna na koju stvar mislimo."
+      ]
+    }
+  ],
+  "previousLesson": "pre-a1-21",
+  "nextLesson": "a1-02",
+  "relatedWords": [
+    "idea",
+    "hour",
+    "university"
+  ],
+  "seo": {
+    "title": "A, an i the: engleski članovi jasno objašnjeni — A1",
+    "description": "Naučite kada se u engleskom koriste članovi a, an i the. Pravila su objašnjena na srpskom uz prirodne primere, tipične greške i vežbe."
+  },
+  "status": "published",
+  "review": {
+    "contentReviewed": true,
+    "reviewedBy": "Urednička provera portala",
+    "reviewedAt": "2026-08-24"
+  }
+}

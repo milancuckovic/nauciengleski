@@ -1,0 +1,125 @@
+{
+  "id": "pre-a1-19",
+  "slug": "mesta-u-gradu",
+  "level": "pre-a1",
+  "order": 19,
+  "title": "Places in town",
+  "titleSr": "Mesta u gradu",
+  "description": "Prepoznaj prodavnicu, školu, park i druga mesta u gradu.",
+  "prerequisites": [
+    "pre-a1-18"
+  ],
+  "tags": [
+    "Mesta u gradu",
+    "program"
+  ],
+  "grammarTopics": [
+    "mesta-u-gradu"
+  ],
+  "sections": [
+    {
+      "type": "introduction",
+      "title": "Šta ćeš naučiti",
+      "body": [
+        "Prepoznaj prodavnicu, školu, park i druga mesta u gradu."
+      ]
+    },
+    {
+      "type": "explanation",
+      "title": "Pravilo i značenje",
+      "body": [
+        "Za lokaciju jednog mesta koristi there is, a za više mesta there are."
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "Obrazac",
+      "formula": "There is + singular | There are + plural"
+    },
+    {
+      "type": "examples",
+      "title": "Primer u kontekstu",
+      "examples": [
+        {
+          "en": "There is a pharmacy near the park.",
+          "sr": "Postoji apoteka blizu parka."
+        }
+      ]
+    },
+    {
+      "type": "serbian-speaker-note",
+      "title": "Obrati pažnju",
+      "body": [
+        "Jednina a pharmacy traži there is."
+      ]
+    },
+    {
+      "type": "common-mistakes",
+      "title": "Česta greška",
+      "mistakes": [
+        {
+          "wrong": "There are a pharmacy near the park.",
+          "correct": "There is a pharmacy near the park.",
+          "explanation": "Jednina a pharmacy traži there is."
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "title": "Proveri razumevanje",
+      "questions": [
+        {
+          "id": "q1",
+          "prompt": "Izaberi pravilnu rečenicu.",
+          "options": [
+            "There are a pharmacy near the park.",
+            "There is a pharmacy near the park."
+          ],
+          "correctAnswer": "There is a pharmacy near the park.",
+          "explanation": "Jednina a pharmacy traži there is."
+        },
+        {
+          "id": "q2",
+          "prompt": "Koji obrazac pripada ovoj temi?",
+          "options": [
+            "There is + singular | There are + plural",
+            "Pogrešan obrazac: There are a pharmacy near the park."
+          ],
+          "correctAnswer": "There is + singular | There are + plural",
+          "explanation": "Za temu „Mesta u gradu” koristi se obrazac: There is + singular | There are + plural"
+        },
+        {
+          "id": "q3",
+          "prompt": "Koje objašnjenje pravila je tačno?",
+          "options": [
+            "Za lokaciju jednog mesta koristi there is, a za više mesta there are.",
+            "Ova konstrukcija se ne koristi u savremenom engleskom jeziku."
+          ],
+          "correctAnswer": "Za lokaciju jednog mesta koristi there is, a za više mesta there are.",
+          "explanation": "Za lokaciju jednog mesta koristi there is, a za više mesta there are."
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "title": "Zapamti",
+      "items": [
+        "Za lokaciju jednog mesta koristi there is, a za više mesta there are.",
+        "There is + singular | There are + plural"
+      ]
+    }
+  ],
+  "previousLesson": "pre-a1-18",
+  "nextLesson": "pre-a1-20",
+  "relatedWords": [],
+  "seo": {
+    "title": "Mesta u gradu — engleski PRE-A1",
+    "description": "Prepoznaj prodavnicu, školu, park i druga mesta u gradu. Jasno objašnjenje na srpskom sa prirodnim primerom, čestom greškom i kratkom proverom znanja."
+  },
+  "status": "published",
+  "review": {
+    "contentReviewed": true,
+    "reviewedBy": "Automatska sadržajna provera portala",
+    "reviewedAt": "2026-08-24"
+  }
+}

@@ -1,0 +1,125 @@
+{
+  "id": "c1-13",
+  "slug": "concessive-clauses",
+  "level": "c1",
+  "order": 115,
+  "title": "Advanced concessive clauses",
+  "titleSr": "Napredne dopusne rečenice",
+  "description": "Izrazi neočekivan ishod pomoću much as, while i adjective + though.",
+  "prerequisites": [
+    "c1-12"
+  ],
+  "tags": [
+    "Napredne dopusne rečenice",
+    "program"
+  ],
+  "grammarTopics": [
+    "concessive-clauses"
+  ],
+  "sections": [
+    {
+      "type": "introduction",
+      "title": "Šta ćeš naučiti",
+      "body": [
+        "Izrazi neočekivan ishod pomoću much as, while i adjective + though."
+      ]
+    },
+    {
+      "type": "explanation",
+      "title": "Pravilo i značenje",
+      "body": [
+        "Dopusna konstrukcija priznaje jednu činjenicu pre nego što uvede suprotan zaključak."
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "Obrazac",
+      "formula": "Much as + clause, main clause | adjective though + S + V"
+    },
+    {
+      "type": "examples",
+      "title": "Primer u kontekstu",
+      "examples": [
+        {
+          "en": "Much as I appreciate the offer, I must decline.",
+          "sr": "Koliko god cenim ponudu, moram da je odbijem."
+        }
+      ]
+    },
+    {
+      "type": "serbian-speaker-note",
+      "title": "Obrati pažnju",
+      "body": [
+        "U ovoj dopusnoj konstrukciji obavezan je spoj much as."
+      ]
+    },
+    {
+      "type": "common-mistakes",
+      "title": "Česta greška",
+      "mistakes": [
+        {
+          "wrong": "Much I appreciate the offer, I must decline.",
+          "correct": "Much as I appreciate the offer, I must decline.",
+          "explanation": "U ovoj dopusnoj konstrukciji obavezan je spoj much as."
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "title": "Proveri razumevanje",
+      "questions": [
+        {
+          "id": "q1",
+          "prompt": "Izaberi pravilnu rečenicu.",
+          "options": [
+            "Much I appreciate the offer, I must decline.",
+            "Much as I appreciate the offer, I must decline."
+          ],
+          "correctAnswer": "Much as I appreciate the offer, I must decline.",
+          "explanation": "U ovoj dopusnoj konstrukciji obavezan je spoj much as."
+        },
+        {
+          "id": "q2",
+          "prompt": "Koji obrazac pripada ovoj temi?",
+          "options": [
+            "Much as + clause, main clause | adjective though + S + V",
+            "Pogrešan obrazac: Much I appreciate the offer, I must decline."
+          ],
+          "correctAnswer": "Much as + clause, main clause | adjective though + S + V",
+          "explanation": "Za temu „Napredne dopusne rečenice” koristi se obrazac: Much as + clause, main clause | adjective though + S + V"
+        },
+        {
+          "id": "q3",
+          "prompt": "Koje objašnjenje pravila je tačno?",
+          "options": [
+            "Dopusna konstrukcija priznaje jednu činjenicu pre nego što uvede suprotan zaključak.",
+            "Ova konstrukcija se ne koristi u savremenom engleskom jeziku."
+          ],
+          "correctAnswer": "Dopusna konstrukcija priznaje jednu činjenicu pre nego što uvede suprotan zaključak.",
+          "explanation": "Dopusna konstrukcija priznaje jednu činjenicu pre nego što uvede suprotan zaključak."
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "title": "Zapamti",
+      "items": [
+        "Dopusna konstrukcija priznaje jednu činjenicu pre nego što uvede suprotan zaključak.",
+        "Much as + clause, main clause | adjective though + S + V"
+      ]
+    }
+  ],
+  "previousLesson": "c1-12",
+  "nextLesson": "c1-14",
+  "relatedWords": [],
+  "seo": {
+    "title": "Napredne dopusne rečenice — engleski C1",
+    "description": "Izrazi neočekivan ishod pomoću much as, while i adjective + though. Jasno objašnjenje na srpskom sa prirodnim primerom, čestom greškom i kratkom proverom znanja."
+  },
+  "status": "published",
+  "review": {
+    "contentReviewed": true,
+    "reviewedBy": "Automatska sadržajna provera portala",
+    "reviewedAt": "2026-08-24"
+  }
+}

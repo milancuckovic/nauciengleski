@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "updatedAt": "2026-08-24",
+  "total": 20000,
+  "target": 20000,
+  "status": "target-reached",
+  "architecture": "Reči su podeljene u javne pakete po početnom slovu; samo ručno uređeni unosi imaju zasebne statičke stranice.",
+  "sourceCounts": {
+    "freedict": 1550,
+    "publicDomain": 18441,
+    "original": 9,
+    "openEnglishWordNet": 7660,
+    "tatoebaExamples": 2000
+  },
+  "qualityCounts": {
+    "curated": 9,
+    "sourceBackedExample": 2000,
+    "translationSourceOnly": 5133,
+    "derivedForm": 12858
+  },
+  "qualityNotes": [
+    "Originalni unosi imaju ručno pisane primere i napomene.",
+    "Unosi sa Tatoeba primerom imaju savremen dvojezični primer i atribuciju.",
+    "Unosi bez srpskog primera zadržavaju izvorni prevod i mogu imati engleski WordNet primer.",
+    "Izvedeni oblici nasleđuju značenje leme i jasno su označeni za dodatnu uredničku proveru.",
+    "Istorijski prevodi nose vidljivu napomenu i nisu predstavljeni kao nezavisno stručno pregledani."
+  ]
+}

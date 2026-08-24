@@ -1,0 +1,125 @@
+{
+  "id": "c2-20",
+  "slug": "global-coherence-editing",
+  "level": "c2",
+  "order": 142,
+  "title": "Editing for global coherence",
+  "titleSr": "Uređivanje globalne koherentnosti",
+  "description": "Preuredi duži tekst tako da tvrdnje, referenti i prelazi grade jedan jasan argument.",
+  "prerequisites": [
+    "c2-19"
+  ],
+  "tags": [
+    "Uređivanje globalne koherentnosti",
+    "program"
+  ],
+  "grammarTopics": [
+    "global-coherence-editing"
+  ],
+  "sections": [
+    {
+      "type": "introduction",
+      "title": "Šta ćeš naučiti",
+      "body": [
+        "Preuredi duži tekst tako da tvrdnje, referenti i prelazi grade jedan jasan argument."
+      ]
+    },
+    {
+      "type": "explanation",
+      "title": "Pravilo i značenje",
+      "body": [
+        "Koherentnost zahteva logičan red pasusa, stabilne referente i eksplicitne veze između ključnih koraka."
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "Obrazac",
+      "formula": "thesis → ordered claims → evidence → synthesis"
+    },
+    {
+      "type": "examples",
+      "title": "Primer u kontekstu",
+      "examples": [
+        {
+          "en": "Having established the cause, the final section evaluates the proposed remedy.",
+          "sr": "Pošto je utvrđen uzrok, završni deo procenjuje predloženo rešenje."
+        }
+      ]
+    },
+    {
+      "type": "serbian-speaker-note",
+      "title": "Obrati pažnju",
+      "body": [
+        "Uvodna participna klauza eksplicitno povezuje prethodni nalaz sa sledećim korakom."
+      ]
+    },
+    {
+      "type": "common-mistakes",
+      "title": "Česta greška",
+      "mistakes": [
+        {
+          "wrong": "The remedy is evaluated. Previously something caused it. Final section.",
+          "correct": "Having established the cause, the final section evaluates the proposed remedy.",
+          "explanation": "Uvodna participna klauza eksplicitno povezuje prethodni nalaz sa sledećim korakom."
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "title": "Proveri razumevanje",
+      "questions": [
+        {
+          "id": "q1",
+          "prompt": "Izaberi pravilnu rečenicu.",
+          "options": [
+            "The remedy is evaluated. Previously something caused it. Final section.",
+            "Having established the cause, the final section evaluates the proposed remedy."
+          ],
+          "correctAnswer": "Having established the cause, the final section evaluates the proposed remedy.",
+          "explanation": "Uvodna participna klauza eksplicitno povezuje prethodni nalaz sa sledećim korakom."
+        },
+        {
+          "id": "q2",
+          "prompt": "Koji obrazac pripada ovoj temi?",
+          "options": [
+            "thesis → ordered claims → evidence → synthesis",
+            "Pogrešan obrazac: The remedy is evaluated. Previously something caused it. Final section."
+          ],
+          "correctAnswer": "thesis → ordered claims → evidence → synthesis",
+          "explanation": "Za temu „Uređivanje globalne koherentnosti” koristi se obrazac: thesis → ordered claims → evidence → synthesis"
+        },
+        {
+          "id": "q3",
+          "prompt": "Koje objašnjenje pravila je tačno?",
+          "options": [
+            "Koherentnost zahteva logičan red pasusa, stabilne referente i eksplicitne veze između ključnih koraka.",
+            "Ova konstrukcija se ne koristi u savremenom engleskom jeziku."
+          ],
+          "correctAnswer": "Koherentnost zahteva logičan red pasusa, stabilne referente i eksplicitne veze između ključnih koraka.",
+          "explanation": "Koherentnost zahteva logičan red pasusa, stabilne referente i eksplicitne veze između ključnih koraka."
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "title": "Zapamti",
+      "items": [
+        "Koherentnost zahteva logičan red pasusa, stabilne referente i eksplicitne veze između ključnih koraka.",
+        "thesis → ordered claims → evidence → synthesis"
+      ]
+    }
+  ],
+  "previousLesson": "c2-19",
+  "nextLesson": null,
+  "relatedWords": [],
+  "seo": {
+    "title": "Uređivanje globalne koherentnosti — engleski C2",
+    "description": "Preuredi duži tekst tako da tvrdnje, referenti i prelazi grade jedan jasan argument. Jasno objašnjenje na srpskom sa prirodnim primerom, čestom greškom i kratkom pro"
+  },
+  "status": "published",
+  "review": {
+    "contentReviewed": true,
+    "reviewedBy": "Automatska sadržajna provera portala",
+    "reviewedAt": "2026-08-24"
+  }
+}

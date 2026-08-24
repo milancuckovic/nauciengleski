@@ -1,0 +1,147 @@
+{
+  "id": "b1-01",
+  "slug": "present-perfect-ili-past-simple",
+  "level": "b1",
+  "order": 63,
+  "title": "Present Perfect or Past Simple?",
+  "titleSr": "Present Perfect ili Past Simple?",
+  "description": "Nauči da biraš vreme prema vezi sa sadašnjošću, a ne prema prevodu na srpski.",
+  "prerequisites": [
+    "a2-20"
+  ],
+  "tags": [
+    "vremena",
+    "iskustvo",
+    "završena prošlost"
+  ],
+  "grammarTopics": [
+    "present-perfect-past-simple"
+  ],
+  "sections": [
+    {
+      "type": "introduction",
+      "title": "Jedan srpski prevod, dva engleska vremena",
+      "body": [
+        "Rečenica „Bio sam u Londonu” može na engleskom biti I have been to London ili I went to London. Izbor zavisi od toga da li govoriš o iskustvu do sada ili o konkretnom završenom putovanju."
+      ]
+    },
+    {
+      "type": "comparison",
+      "title": "Veza sa sadašnjošću",
+      "body": [
+        "Present Perfect koristimo za iskustvo ili rezultat koji je važan sada, bez završenog vremena: I've lost my keys. Rezultat je da ključeve sada nemam.",
+        "Past Simple koristimo uz završeno vreme ili detalje završenog događaja: I lost my keys yesterday. Reč yesterday smešta događaj u završenu prošlost."
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "Formiranje",
+      "formula": "Present Perfect: have/has + past participle | Past Simple: glagol u prošlom obliku"
+    },
+    {
+      "type": "rule",
+      "title": "Potvrdni, odrični i upitni oblici",
+      "body": [
+        "Present Perfect: She has finished. / She hasn't finished. / Has she finished? Past Simple: She finished. / She didn't finish. / Did she finish? Posle did i didn't glagol se vraća u osnovni oblik."
+      ]
+    },
+    {
+      "type": "examples",
+      "title": "Uporedi značenje",
+      "examples": [
+        {
+          "en": "Have you ever worked remotely?",
+          "sr": "Da li si ikada radio/la na daljinu?",
+          "note": "Pitanje o iskustvu do sada."
+        },
+        {
+          "en": "Did you work from home yesterday?",
+          "sr": "Da li si juče radio/la od kuće?",
+          "note": "Yesterday je završeno vreme."
+        },
+        {
+          "en": "I've just sent the file.",
+          "sr": "Upravo sam poslao/la fajl.",
+          "note": "Rezultat je važan sada: fajl je poslat."
+        }
+      ]
+    },
+    {
+      "type": "serbian-speaker-note",
+      "title": "Ne prevodi vreme mehanički",
+      "body": [
+        "Srpski perfekt ne određuje automatski englesko vreme. Najpre pitaj: da li navodim završeno vreme? Ako da, obično biram Past Simple. Da li govorim o iskustvu ili sadašnjem rezultatu bez završenog vremena? Tada biram Present Perfect."
+      ]
+    },
+    {
+      "type": "common-mistakes",
+      "title": "Česte greške",
+      "mistakes": [
+        {
+          "wrong": "I have seen her yesterday.",
+          "correct": "I saw her yesterday.",
+          "explanation": "Yesterday je završena tačka u prošlosti, zato koristimo Past Simple."
+        },
+        {
+          "wrong": "Did you ever visit Italy?",
+          "correct": "Have you ever visited Italy?",
+          "explanation": "Kada pitamo za životno iskustvo do sada i ne navodimo završeno vreme, prirodan izbor je Present Perfect."
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "title": "Izaberi vreme",
+      "questions": [
+        {
+          "id": "q1",
+          "prompt": "I ___ that series three times.",
+          "options": [
+            "have watched",
+            "watched last night",
+            "did watched"
+          ],
+          "correctAnswer": "have watched",
+          "explanation": "Brojimo iskustvo do sada, bez završenog vremenskog izraza."
+        },
+        {
+          "id": "q2",
+          "prompt": "We ___ the contract on Monday.",
+          "options": [
+            "have signed",
+            "signed",
+            "have sign"
+          ],
+          "correctAnswer": "signed",
+          "explanation": "On Monday označava završeno vreme, zato biramo Past Simple."
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "title": "Praktično pravilo",
+      "items": [
+        "Završeno vreme traži Past Simple.",
+        "Iskustvo do sada i sadašnji rezultat često traže Present Perfect.",
+        "Posle did/didn't koristi osnovni oblik glagola."
+      ]
+    }
+  ],
+  "previousLesson": "a2-20",
+  "nextLesson": "b1-02",
+  "relatedWords": [
+    "ever",
+    "already",
+    "yesterday"
+  ],
+  "seo": {
+    "title": "Present Perfect ili Past Simple — razlika i vežbe B1",
+    "description": "Jasno razlikujte Present Perfect i Past Simple prema vezi sa sadašnjošću i završenom vremenu, uz primere, tipične greške i vežbe."
+  },
+  "status": "published",
+  "review": {
+    "contentReviewed": true,
+    "reviewedBy": "Urednička provera portala",
+    "reviewedAt": "2026-08-24"
+  }
+}

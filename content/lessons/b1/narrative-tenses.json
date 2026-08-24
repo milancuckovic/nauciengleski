@@ -1,0 +1,125 @@
+{
+  "id": "b1-18",
+  "slug": "narrative-tenses",
+  "level": "b1",
+  "order": 80,
+  "title": "Narrative tenses",
+  "titleSr": "Vremena u pripovedanju",
+  "description": "Kombinuj Past Simple, Past Continuous i Past Perfect u priči.",
+  "prerequisites": [
+    "b1-17"
+  ],
+  "tags": [
+    "Vremena u pripovedanju",
+    "program"
+  ],
+  "grammarTopics": [
+    "narrative-tenses"
+  ],
+  "sections": [
+    {
+      "type": "introduction",
+      "title": "Šta ćeš naučiti",
+      "body": [
+        "Kombinuj Past Simple, Past Continuous i Past Perfect u priči."
+      ]
+    },
+    {
+      "type": "explanation",
+      "title": "Pravilo i značenje",
+      "body": [
+        "Past Continuous daje pozadinu, Past Simple glavni događaj, a Past Perfect raniji događaj."
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "Obrazac",
+      "formula": "background + event + earlier event"
+    },
+    {
+      "type": "examples",
+      "title": "Primer u kontekstu",
+      "examples": [
+        {
+          "en": "I was walking home when I realised I had lost my wallet.",
+          "sr": "Išao/la sam kući kada sam shvatio/la da sam izgubio/la novčanik."
+        }
+      ]
+    },
+    {
+      "type": "serbian-speaker-note",
+      "title": "Obrati pažnju",
+      "body": [
+        "Tri vremena jasno razdvajaju pozadinu, trenutak spoznaje i raniji gubitak."
+      ]
+    },
+    {
+      "type": "common-mistakes",
+      "title": "Česta greška",
+      "mistakes": [
+        {
+          "wrong": "I walked home when I was realising I lost my wallet.",
+          "correct": "I was walking home when I realised I had lost my wallet.",
+          "explanation": "Tri vremena jasno razdvajaju pozadinu, trenutak spoznaje i raniji gubitak."
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "title": "Proveri razumevanje",
+      "questions": [
+        {
+          "id": "q1",
+          "prompt": "Izaberi pravilnu rečenicu.",
+          "options": [
+            "I walked home when I was realising I lost my wallet.",
+            "I was walking home when I realised I had lost my wallet."
+          ],
+          "correctAnswer": "I was walking home when I realised I had lost my wallet.",
+          "explanation": "Tri vremena jasno razdvajaju pozadinu, trenutak spoznaje i raniji gubitak."
+        },
+        {
+          "id": "q2",
+          "prompt": "Koji obrazac pripada ovoj temi?",
+          "options": [
+            "background + event + earlier event",
+            "Pogrešan obrazac: I walked home when I was realising I lost my wallet."
+          ],
+          "correctAnswer": "background + event + earlier event",
+          "explanation": "Za temu „Vremena u pripovedanju” koristi se obrazac: background + event + earlier event"
+        },
+        {
+          "id": "q3",
+          "prompt": "Koje objašnjenje pravila je tačno?",
+          "options": [
+            "Past Continuous daje pozadinu, Past Simple glavni događaj, a Past Perfect raniji događaj.",
+            "Ova konstrukcija se ne koristi u savremenom engleskom jeziku."
+          ],
+          "correctAnswer": "Past Continuous daje pozadinu, Past Simple glavni događaj, a Past Perfect raniji događaj.",
+          "explanation": "Past Continuous daje pozadinu, Past Simple glavni događaj, a Past Perfect raniji događaj."
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "title": "Zapamti",
+      "items": [
+        "Past Continuous daje pozadinu, Past Simple glavni događaj, a Past Perfect raniji događaj.",
+        "background + event + earlier event"
+      ]
+    }
+  ],
+  "previousLesson": "b1-17",
+  "nextLesson": "b1-19",
+  "relatedWords": [],
+  "seo": {
+    "title": "Vremena u pripovedanju — engleski B1",
+    "description": "Kombinuj Past Simple, Past Continuous i Past Perfect u priči. Jasno objašnjenje na srpskom sa prirodnim primerom, čestom greškom i kratkom proverom znanja."
+  },
+  "status": "published",
+  "review": {
+    "contentReviewed": true,
+    "reviewedBy": "Automatska sadržajna provera portala",
+    "reviewedAt": "2026-08-24"
+  }
+}

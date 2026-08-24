@@ -1,0 +1,125 @@
+{
+  "id": "b2-20",
+  "slug": "noun-compounds",
+  "level": "b2",
+  "order": 102,
+  "title": "Noun compounds",
+  "titleSr": "Složene imenice",
+  "description": "Gradi precizne pojmove nizom imenica kao customer service team.",
+  "prerequisites": [
+    "b2-19"
+  ],
+  "tags": [
+    "Složene imenice",
+    "program"
+  ],
+  "grammarTopics": [
+    "noun-compounds"
+  ],
+  "sections": [
+    {
+      "type": "introduction",
+      "title": "Šta ćeš naučiti",
+      "body": [
+        "Gradi precizne pojmove nizom imenica kao customer service team."
+      ]
+    },
+    {
+      "type": "explanation",
+      "title": "Pravilo i značenje",
+      "body": [
+        "U složenoj imenici poslednja imenica je glava i dobija množinu; prethodne je određuju."
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "Obrazac",
+      "formula": "modifier noun(s) + head noun"
+    },
+    {
+      "type": "examples",
+      "title": "Primer u kontekstu",
+      "examples": [
+        {
+          "en": "The customer service teams meet weekly.",
+          "sr": "Timovi korisničke podrške sastaju se nedeljno."
+        }
+      ]
+    },
+    {
+      "type": "serbian-speaker-note",
+      "title": "Obrati pažnju",
+      "body": [
+        "Množina se dodaje glavnoj imenici teams, ne svim delovima."
+      ]
+    },
+    {
+      "type": "common-mistakes",
+      "title": "Česta greška",
+      "mistakes": [
+        {
+          "wrong": "The customers services team meet weekly.",
+          "correct": "The customer service teams meet weekly.",
+          "explanation": "Množina se dodaje glavnoj imenici teams, ne svim delovima."
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "title": "Proveri razumevanje",
+      "questions": [
+        {
+          "id": "q1",
+          "prompt": "Izaberi pravilnu rečenicu.",
+          "options": [
+            "The customers services team meet weekly.",
+            "The customer service teams meet weekly."
+          ],
+          "correctAnswer": "The customer service teams meet weekly.",
+          "explanation": "Množina se dodaje glavnoj imenici teams, ne svim delovima."
+        },
+        {
+          "id": "q2",
+          "prompt": "Koji obrazac pripada ovoj temi?",
+          "options": [
+            "modifier noun(s) + head noun",
+            "Pogrešan obrazac: The customers services team meet weekly."
+          ],
+          "correctAnswer": "modifier noun(s) + head noun",
+          "explanation": "Za temu „Složene imenice” koristi se obrazac: modifier noun(s) + head noun"
+        },
+        {
+          "id": "q3",
+          "prompt": "Koje objašnjenje pravila je tačno?",
+          "options": [
+            "U složenoj imenici poslednja imenica je glava i dobija množinu; prethodne je određuju.",
+            "Ova konstrukcija se ne koristi u savremenom engleskom jeziku."
+          ],
+          "correctAnswer": "U složenoj imenici poslednja imenica je glava i dobija množinu; prethodne je određuju.",
+          "explanation": "U složenoj imenici poslednja imenica je glava i dobija množinu; prethodne je određuju."
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "title": "Zapamti",
+      "items": [
+        "U složenoj imenici poslednja imenica je glava i dobija množinu; prethodne je određuju.",
+        "modifier noun(s) + head noun"
+      ]
+    }
+  ],
+  "previousLesson": "b2-19",
+  "nextLesson": "c1-01",
+  "relatedWords": [],
+  "seo": {
+    "title": "Složene imenice — engleski B2",
+    "description": "Gradi precizne pojmove nizom imenica kao customer service team. Jasno objašnjenje na srpskom sa prirodnim primerom, čestom greškom i kratkom proverom znanja."
+  },
+  "status": "published",
+  "review": {
+    "contentReviewed": true,
+    "reviewedBy": "Automatska sadržajna provera portala",
+    "reviewedAt": "2026-08-24"
+  }
+}

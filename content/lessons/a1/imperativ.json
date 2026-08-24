@@ -1,0 +1,125 @@
+{
+  "id": "a1-14",
+  "slug": "imperativ",
+  "level": "a1",
+  "order": 35,
+  "title": "Imperatives",
+  "titleSr": "Imperativ",
+  "description": "Daj kratka uputstva, naredbe i zabrane.",
+  "prerequisites": [
+    "a1-13"
+  ],
+  "tags": [
+    "Imperativ",
+    "program"
+  ],
+  "grammarTopics": [
+    "imperativ"
+  ],
+  "sections": [
+    {
+      "type": "introduction",
+      "title": "Šta ćeš naučiti",
+      "body": [
+        "Daj kratka uputstva, naredbe i zabrane."
+      ]
+    },
+    {
+      "type": "explanation",
+      "title": "Pravilo i značenje",
+      "body": [
+        "Potvrdni imperativ počinje osnovnim glagolom; zabrana počinje sa Don't."
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "Obrazac",
+      "formula": "base verb ... | Don't + base verb ..."
+    },
+    {
+      "type": "examples",
+      "title": "Primer u kontekstu",
+      "examples": [
+        {
+          "en": "Please close the window.",
+          "sr": "Molim te zatvori prozor."
+        }
+      ]
+    },
+    {
+      "type": "serbian-speaker-note",
+      "title": "Obrati pažnju",
+      "body": [
+        "Imperativ koristi osnovni oblik bez to."
+      ]
+    },
+    {
+      "type": "common-mistakes",
+      "title": "Česta greška",
+      "mistakes": [
+        {
+          "wrong": "Please to close the window.",
+          "correct": "Please close the window.",
+          "explanation": "Imperativ koristi osnovni oblik bez to."
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "title": "Proveri razumevanje",
+      "questions": [
+        {
+          "id": "q1",
+          "prompt": "Izaberi pravilnu rečenicu.",
+          "options": [
+            "Please to close the window.",
+            "Please close the window."
+          ],
+          "correctAnswer": "Please close the window.",
+          "explanation": "Imperativ koristi osnovni oblik bez to."
+        },
+        {
+          "id": "q2",
+          "prompt": "Koji obrazac pripada ovoj temi?",
+          "options": [
+            "base verb ... | Don't + base verb ...",
+            "Pogrešan obrazac: Please to close the window."
+          ],
+          "correctAnswer": "base verb ... | Don't + base verb ...",
+          "explanation": "Za temu „Imperativ” koristi se obrazac: base verb ... | Don't + base verb ..."
+        },
+        {
+          "id": "q3",
+          "prompt": "Koje objašnjenje pravila je tačno?",
+          "options": [
+            "Potvrdni imperativ počinje osnovnim glagolom; zabrana počinje sa Don't.",
+            "Ova konstrukcija se ne koristi u savremenom engleskom jeziku."
+          ],
+          "correctAnswer": "Potvrdni imperativ počinje osnovnim glagolom; zabrana počinje sa Don't.",
+          "explanation": "Potvrdni imperativ počinje osnovnim glagolom; zabrana počinje sa Don't."
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "title": "Zapamti",
+      "items": [
+        "Potvrdni imperativ počinje osnovnim glagolom; zabrana počinje sa Don't.",
+        "base verb ... | Don't + base verb ..."
+      ]
+    }
+  ],
+  "previousLesson": "a1-13",
+  "nextLesson": "a1-15",
+  "relatedWords": [],
+  "seo": {
+    "title": "Imperativ — engleski A1",
+    "description": "Daj kratka uputstva, naredbe i zabrane. Jasno objašnjenje na srpskom sa prirodnim primerom, čestom greškom i kratkom proverom znanja."
+  },
+  "status": "published",
+  "review": {
+    "contentReviewed": true,
+    "reviewedBy": "Automatska sadržajna provera portala",
+    "reviewedAt": "2026-08-24"
+  }
+}

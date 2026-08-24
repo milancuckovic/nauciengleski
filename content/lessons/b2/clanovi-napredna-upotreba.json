@@ -1,0 +1,125 @@
+{
+  "id": "b2-08",
+  "slug": "clanovi-napredna-upotreba",
+  "level": "b2",
+  "order": 90,
+  "title": "Articles: advanced use",
+  "titleSr": "Napredna upotreba članova",
+  "description": "Razlikuj opšte i određeno značenje uz institucije, geografiju i apstraktne imenice.",
+  "prerequisites": [
+    "b2-07"
+  ],
+  "tags": [
+    "Napredna upotreba članova",
+    "program"
+  ],
+  "grammarTopics": [
+    "clanovi-napredna-upotreba"
+  ],
+  "sections": [
+    {
+      "type": "introduction",
+      "title": "Šta ćeš naučiti",
+      "body": [
+        "Razlikuj opšte i određeno značenje uz institucije, geografiju i apstraktne imenice."
+      ]
+    },
+    {
+      "type": "explanation",
+      "title": "Pravilo i značenje",
+      "body": [
+        "Nulti član često daje opšte značenje; the određuje poznat ili jedinstven referent. School, prison i hospital mogu biti bez člana kada mislimo na osnovnu funkciju."
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "Obrazac",
+      "formula": "life in general | the life we shared"
+    },
+    {
+      "type": "examples",
+      "title": "Primer u kontekstu",
+      "examples": [
+        {
+          "en": "Education changes lives, but the education he received was unusual.",
+          "sr": "Obrazovanje menja živote, ali obrazovanje koje je on stekao bilo je neobično."
+        }
+      ]
+    },
+    {
+      "type": "serbian-speaker-note",
+      "title": "Obrati pažnju",
+      "body": [
+        "Kada govorimo o obrazovanju kao opštem pojmu, obično ne koristimo the."
+      ]
+    },
+    {
+      "type": "common-mistakes",
+      "title": "Česta greška",
+      "mistakes": [
+        {
+          "wrong": "The education is important for everyone.",
+          "correct": "Education is important for everyone.",
+          "explanation": "Kada govorimo o obrazovanju kao opštem pojmu, obično ne koristimo the."
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "title": "Proveri razumevanje",
+      "questions": [
+        {
+          "id": "q1",
+          "prompt": "Izaberi pravilnu rečenicu.",
+          "options": [
+            "The education is important for everyone.",
+            "Education is important for everyone."
+          ],
+          "correctAnswer": "Education is important for everyone.",
+          "explanation": "Kada govorimo o obrazovanju kao opštem pojmu, obično ne koristimo the."
+        },
+        {
+          "id": "q2",
+          "prompt": "Koji obrazac pripada ovoj temi?",
+          "options": [
+            "life in general | the life we shared",
+            "Pogrešan obrazac: The education is important for everyone."
+          ],
+          "correctAnswer": "life in general | the life we shared",
+          "explanation": "Za temu „Napredna upotreba članova” koristi se obrazac: life in general | the life we shared"
+        },
+        {
+          "id": "q3",
+          "prompt": "Koje objašnjenje pravila je tačno?",
+          "options": [
+            "Nulti član često daje opšte značenje; the određuje poznat ili jedinstven referent. School, prison i hospital mogu biti bez člana kada mislimo na osnovnu funkciju.",
+            "Ova konstrukcija se ne koristi u savremenom engleskom jeziku."
+          ],
+          "correctAnswer": "Nulti član često daje opšte značenje; the određuje poznat ili jedinstven referent. School, prison i hospital mogu biti bez člana kada mislimo na osnovnu funkciju.",
+          "explanation": "Nulti član često daje opšte značenje; the određuje poznat ili jedinstven referent. School, prison i hospital mogu biti bez člana kada mislimo na osnovnu funkciju."
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "title": "Zapamti",
+      "items": [
+        "Nulti član često daje opšte značenje; the određuje poznat ili jedinstven referent. School, prison i hospital mogu biti bez člana kada mislimo na osnovnu funkciju.",
+        "life in general | the life we shared"
+      ]
+    }
+  ],
+  "previousLesson": "b2-07",
+  "nextLesson": "b2-09",
+  "relatedWords": [],
+  "seo": {
+    "title": "Napredna upotreba članova — engleski B2",
+    "description": "Razlikuj opšte i određeno značenje uz institucije, geografiju i apstraktne imenice. Jasno objašnjenje na srpskom sa prirodnim primerom, čestom greškom i kratkom prov"
+  },
+  "status": "published",
+  "review": {
+    "contentReviewed": true,
+    "reviewedBy": "Automatska sadržajna provera portala",
+    "reviewedAt": "2026-08-24"
+  }
+}

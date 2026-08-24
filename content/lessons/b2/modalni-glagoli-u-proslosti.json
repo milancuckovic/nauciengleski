@@ -1,0 +1,125 @@
+{
+  "id": "b2-06",
+  "slug": "modalni-glagoli-u-proslosti",
+  "level": "b2",
+  "order": 88,
+  "title": "Past modal meanings",
+  "titleSr": "Modalni glagoli za prošlost",
+  "description": "Izrazi zaključak, kritiku ili propuštenu mogućnost u prošlosti.",
+  "prerequisites": [
+    "b2-05"
+  ],
+  "tags": [
+    "Modalni glagoli za prošlost",
+    "program"
+  ],
+  "grammarTopics": [
+    "modalni-glagoli-u-proslosti"
+  ],
+  "sections": [
+    {
+      "type": "introduction",
+      "title": "Šta ćeš naučiti",
+      "body": [
+        "Izrazi zaključak, kritiku ili propuštenu mogućnost u prošlosti."
+      ]
+    },
+    {
+      "type": "explanation",
+      "title": "Pravilo i značenje",
+      "body": [
+        "Must have + V3 izražava jak zaključak; might have mogućnost; should have kritiku ili žaljenje; can't have nemogućnost."
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "Obrazac",
+      "formula": "modal + have + V3"
+    },
+    {
+      "type": "examples",
+      "title": "Primer u kontekstu",
+      "examples": [
+        {
+          "en": "You should have backed up the files.",
+          "sr": "Trebalo je da napraviš rezervnu kopiju fajlova."
+        }
+      ]
+    },
+    {
+      "type": "serbian-speaker-note",
+      "title": "Obrati pažnju",
+      "body": [
+        "Prošlo modalno značenje gradi se sa have + past participle."
+      ]
+    },
+    {
+      "type": "common-mistakes",
+      "title": "Česta greška",
+      "mistakes": [
+        {
+          "wrong": "You should backed up the files.",
+          "correct": "You should have backed up the files.",
+          "explanation": "Prošlo modalno značenje gradi se sa have + past participle."
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "title": "Proveri razumevanje",
+      "questions": [
+        {
+          "id": "q1",
+          "prompt": "Izaberi pravilnu rečenicu.",
+          "options": [
+            "You should backed up the files.",
+            "You should have backed up the files."
+          ],
+          "correctAnswer": "You should have backed up the files.",
+          "explanation": "Prošlo modalno značenje gradi se sa have + past participle."
+        },
+        {
+          "id": "q2",
+          "prompt": "Koji obrazac pripada ovoj temi?",
+          "options": [
+            "modal + have + V3",
+            "Pogrešan obrazac: You should backed up the files."
+          ],
+          "correctAnswer": "modal + have + V3",
+          "explanation": "Za temu „Modalni glagoli za prošlost” koristi se obrazac: modal + have + V3"
+        },
+        {
+          "id": "q3",
+          "prompt": "Koje objašnjenje pravila je tačno?",
+          "options": [
+            "Must have + V3 izražava jak zaključak; might have mogućnost; should have kritiku ili žaljenje; can't have nemogućnost.",
+            "Ova konstrukcija se ne koristi u savremenom engleskom jeziku."
+          ],
+          "correctAnswer": "Must have + V3 izražava jak zaključak; might have mogućnost; should have kritiku ili žaljenje; can't have nemogućnost.",
+          "explanation": "Must have + V3 izražava jak zaključak; might have mogućnost; should have kritiku ili žaljenje; can't have nemogućnost."
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "title": "Zapamti",
+      "items": [
+        "Must have + V3 izražava jak zaključak; might have mogućnost; should have kritiku ili žaljenje; can't have nemogućnost.",
+        "modal + have + V3"
+      ]
+    }
+  ],
+  "previousLesson": "b2-05",
+  "nextLesson": "b2-07",
+  "relatedWords": [],
+  "seo": {
+    "title": "Modalni glagoli za prošlost — engleski B2",
+    "description": "Izrazi zaključak, kritiku ili propuštenu mogućnost u prošlosti. Jasno objašnjenje na srpskom sa prirodnim primerom, čestom greškom i kratkom proverom znanja."
+  },
+  "status": "published",
+  "review": {
+    "contentReviewed": true,
+    "reviewedBy": "Automatska sadržajna provera portala",
+    "reviewedAt": "2026-08-24"
+  }
+}

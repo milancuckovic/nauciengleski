@@ -1,0 +1,125 @@
+{
+  "id": "b1-16",
+  "slug": "obaveza-u-proslosti",
+  "level": "b1",
+  "order": 78,
+  "title": "Past obligation",
+  "titleSr": "Obaveza u prošlosti",
+  "description": "Razlikuj had to i must have u pričanju o prošlosti.",
+  "prerequisites": [
+    "b1-15"
+  ],
+  "tags": [
+    "Obaveza u prošlosti",
+    "program"
+  ],
+  "grammarTopics": [
+    "obaveza-u-proslosti"
+  ],
+  "sections": [
+    {
+      "type": "introduction",
+      "title": "Šta ćeš naučiti",
+      "body": [
+        "Razlikuj had to i must have u pričanju o prošlosti."
+      ]
+    },
+    {
+      "type": "explanation",
+      "title": "Pravilo i značenje",
+      "body": [
+        "Had to znači prošlu obavezu; must have + particip izražava zaključak o prošlosti."
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "Obrazac",
+      "formula": "had to + V | must have + past participle"
+    },
+    {
+      "type": "examples",
+      "title": "Primer u kontekstu",
+      "examples": [
+        {
+          "en": "We had to show our passports.",
+          "sr": "Morali smo da pokažemo pasoše."
+        }
+      ]
+    },
+    {
+      "type": "serbian-speaker-note",
+      "title": "Obrati pažnju",
+      "body": [
+        "Prošla obaveza se izražava sa had to."
+      ]
+    },
+    {
+      "type": "common-mistakes",
+      "title": "Česta greška",
+      "mistakes": [
+        {
+          "wrong": "We must to show our passports yesterday.",
+          "correct": "We had to show our passports yesterday.",
+          "explanation": "Prošla obaveza se izražava sa had to."
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "title": "Proveri razumevanje",
+      "questions": [
+        {
+          "id": "q1",
+          "prompt": "Izaberi pravilnu rečenicu.",
+          "options": [
+            "We must to show our passports yesterday.",
+            "We had to show our passports yesterday."
+          ],
+          "correctAnswer": "We had to show our passports yesterday.",
+          "explanation": "Prošla obaveza se izražava sa had to."
+        },
+        {
+          "id": "q2",
+          "prompt": "Koji obrazac pripada ovoj temi?",
+          "options": [
+            "had to + V | must have + past participle",
+            "Pogrešan obrazac: We must to show our passports yesterday."
+          ],
+          "correctAnswer": "had to + V | must have + past participle",
+          "explanation": "Za temu „Obaveza u prošlosti” koristi se obrazac: had to + V | must have + past participle"
+        },
+        {
+          "id": "q3",
+          "prompt": "Koje objašnjenje pravila je tačno?",
+          "options": [
+            "Had to znači prošlu obavezu; must have + particip izražava zaključak o prošlosti.",
+            "Ova konstrukcija se ne koristi u savremenom engleskom jeziku."
+          ],
+          "correctAnswer": "Had to znači prošlu obavezu; must have + particip izražava zaključak o prošlosti.",
+          "explanation": "Had to znači prošlu obavezu; must have + particip izražava zaključak o prošlosti."
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "title": "Zapamti",
+      "items": [
+        "Had to znači prošlu obavezu; must have + particip izražava zaključak o prošlosti.",
+        "had to + V | must have + past participle"
+      ]
+    }
+  ],
+  "previousLesson": "b1-15",
+  "nextLesson": "b1-17",
+  "relatedWords": [],
+  "seo": {
+    "title": "Obaveza u prošlosti — engleski B1",
+    "description": "Razlikuj had to i must have u pričanju o prošlosti. Jasno objašnjenje na srpskom sa prirodnim primerom, čestom greškom i kratkom proverom znanja."
+  },
+  "status": "published",
+  "review": {
+    "contentReviewed": true,
+    "reviewedBy": "Automatska sadržajna provera portala",
+    "reviewedAt": "2026-08-24"
+  }
+}

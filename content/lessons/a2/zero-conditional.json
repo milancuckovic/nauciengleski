@@ -1,0 +1,125 @@
+{
+  "id": "a2-13",
+  "slug": "zero-conditional",
+  "level": "a2",
+  "order": 55,
+  "title": "Zero Conditional",
+  "titleSr": "Nulti kondicional",
+  "description": "Govori o činjenicama, pravilima i rezultatima koji se uvek ponavljaju.",
+  "prerequisites": [
+    "a2-12"
+  ],
+  "tags": [
+    "Nulti kondicional",
+    "program"
+  ],
+  "grammarTopics": [
+    "zero-conditional"
+  ],
+  "sections": [
+    {
+      "type": "introduction",
+      "title": "Šta ćeš naučiti",
+      "body": [
+        "Govori o činjenicama, pravilima i rezultatima koji se uvek ponavljaju."
+      ]
+    },
+    {
+      "type": "explanation",
+      "title": "Pravilo i značenje",
+      "body": [
+        "U obe klauze koristi Present Simple kada je rezultat opšta istina."
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "Obrazac",
+      "formula": "If + Present Simple, Present Simple"
+    },
+    {
+      "type": "examples",
+      "title": "Primer u kontekstu",
+      "examples": [
+        {
+          "en": "If you heat ice, it melts.",
+          "sr": "Ako zagreješ led, on se topi."
+        }
+      ]
+    },
+    {
+      "type": "serbian-speaker-note",
+      "title": "Obrati pažnju",
+      "body": [
+        "Nulti kondicional ne koristi will u if klauzi."
+      ]
+    },
+    {
+      "type": "common-mistakes",
+      "title": "Česta greška",
+      "mistakes": [
+        {
+          "wrong": "If you will heat ice, it melts.",
+          "correct": "If you heat ice, it melts.",
+          "explanation": "Nulti kondicional ne koristi will u if klauzi."
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "title": "Proveri razumevanje",
+      "questions": [
+        {
+          "id": "q1",
+          "prompt": "Izaberi pravilnu rečenicu.",
+          "options": [
+            "If you will heat ice, it melts.",
+            "If you heat ice, it melts."
+          ],
+          "correctAnswer": "If you heat ice, it melts.",
+          "explanation": "Nulti kondicional ne koristi will u if klauzi."
+        },
+        {
+          "id": "q2",
+          "prompt": "Koji obrazac pripada ovoj temi?",
+          "options": [
+            "If + Present Simple, Present Simple",
+            "Pogrešan obrazac: If you will heat ice, it melts."
+          ],
+          "correctAnswer": "If + Present Simple, Present Simple",
+          "explanation": "Za temu „Nulti kondicional” koristi se obrazac: If + Present Simple, Present Simple"
+        },
+        {
+          "id": "q3",
+          "prompt": "Koje objašnjenje pravila je tačno?",
+          "options": [
+            "U obe klauze koristi Present Simple kada je rezultat opšta istina.",
+            "Ova konstrukcija se ne koristi u savremenom engleskom jeziku."
+          ],
+          "correctAnswer": "U obe klauze koristi Present Simple kada je rezultat opšta istina.",
+          "explanation": "U obe klauze koristi Present Simple kada je rezultat opšta istina."
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "title": "Zapamti",
+      "items": [
+        "U obe klauze koristi Present Simple kada je rezultat opšta istina.",
+        "If + Present Simple, Present Simple"
+      ]
+    }
+  ],
+  "previousLesson": "a2-12",
+  "nextLesson": "a2-14",
+  "relatedWords": [],
+  "seo": {
+    "title": "Nulti kondicional — engleski A2",
+    "description": "Govori o činjenicama, pravilima i rezultatima koji se uvek ponavljaju. Jasno objašnjenje na srpskom sa prirodnim primerom, čestom greškom i kratkom proverom znanja."
+  },
+  "status": "published",
+  "review": {
+    "contentReviewed": true,
+    "reviewedBy": "Automatska sadržajna provera portala",
+    "reviewedAt": "2026-08-24"
+  }
+}

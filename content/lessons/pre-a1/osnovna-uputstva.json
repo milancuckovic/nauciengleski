@@ -1,0 +1,125 @@
+{
+  "id": "pre-a1-11",
+  "slug": "osnovna-uputstva",
+  "level": "pre-a1",
+  "order": 11,
+  "title": "Simple directions",
+  "titleSr": "Osnovna uputstva",
+  "description": "Razumi kratka uputstva kao što su levo, desno, pravo, stani i kreni.",
+  "prerequisites": [
+    "pre-a1-10"
+  ],
+  "tags": [
+    "Osnovna uputstva",
+    "program"
+  ],
+  "grammarTopics": [
+    "osnovna-uputstva"
+  ],
+  "sections": [
+    {
+      "type": "introduction",
+      "title": "Šta ćeš naučiti",
+      "body": [
+        "Razumi kratka uputstva kao što su levo, desno, pravo, stani i kreni."
+      ]
+    },
+    {
+      "type": "explanation",
+      "title": "Pravilo i značenje",
+      "body": [
+        "Kratko uputstvo često počinje osnovnim oblikom glagola bez subjekta: Turn left. Go straight. Stop here."
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "Obrazac",
+      "formula": "osnovni glagol + pravac/mesto"
+    },
+    {
+      "type": "examples",
+      "title": "Primer u kontekstu",
+      "examples": [
+        {
+          "en": "Go straight and turn right.",
+          "sr": "Idi pravo i skreni desno."
+        }
+      ]
+    },
+    {
+      "type": "serbian-speaker-note",
+      "title": "Obrati pažnju",
+      "body": [
+        "U direktnom uputstvu subjekat you se obično izostavlja; koristi se imperativ sa osnovnim oblikom glagola."
+      ]
+    },
+    {
+      "type": "common-mistakes",
+      "title": "Česta greška",
+      "mistakes": [
+        {
+          "wrong": "You go straight and you turn right.",
+          "correct": "Go straight and turn right.",
+          "explanation": "U direktnom uputstvu subjekat you se obično izostavlja; koristi se imperativ sa osnovnim oblikom glagola."
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "title": "Proveri razumevanje",
+      "questions": [
+        {
+          "id": "q1",
+          "prompt": "Izaberi pravilnu rečenicu.",
+          "options": [
+            "You go straight and you turn right.",
+            "Go straight and turn right."
+          ],
+          "correctAnswer": "Go straight and turn right.",
+          "explanation": "U direktnom uputstvu subjekat you se obično izostavlja; koristi se imperativ sa osnovnim oblikom glagola."
+        },
+        {
+          "id": "q2",
+          "prompt": "Koji obrazac pripada ovoj temi?",
+          "options": [
+            "osnovni glagol + pravac/mesto",
+            "Pogrešan obrazac: You go straight and you turn right."
+          ],
+          "correctAnswer": "osnovni glagol + pravac/mesto",
+          "explanation": "Za temu „Osnovna uputstva” koristi se obrazac: osnovni glagol + pravac/mesto"
+        },
+        {
+          "id": "q3",
+          "prompt": "Koje objašnjenje pravila je tačno?",
+          "options": [
+            "Kratko uputstvo često počinje osnovnim oblikom glagola bez subjekta: Turn left. Go straight. Stop here.",
+            "Ova konstrukcija se ne koristi u savremenom engleskom jeziku."
+          ],
+          "correctAnswer": "Kratko uputstvo često počinje osnovnim oblikom glagola bez subjekta: Turn left. Go straight. Stop here.",
+          "explanation": "Kratko uputstvo često počinje osnovnim oblikom glagola bez subjekta: Turn left. Go straight. Stop here."
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "title": "Zapamti",
+      "items": [
+        "Kratko uputstvo često počinje osnovnim oblikom glagola bez subjekta: Turn left. Go straight. Stop here.",
+        "osnovni glagol + pravac/mesto"
+      ]
+    }
+  ],
+  "previousLesson": "pre-a1-10",
+  "nextLesson": "pre-a1-12",
+  "relatedWords": [],
+  "seo": {
+    "title": "Osnovna uputstva — engleski PRE-A1",
+    "description": "Razumi kratka uputstva kao što su levo, desno, pravo, stani i kreni. Jasno objašnjenje na srpskom sa prirodnim primerom, čestom greškom i kratkom proverom znanja."
+  },
+  "status": "published",
+  "review": {
+    "contentReviewed": true,
+    "reviewedBy": "Automatska sadržajna provera portala",
+    "reviewedAt": "2026-08-24"
+  }
+}

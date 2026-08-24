@@ -1,0 +1,125 @@
+{
+  "id": "b1-09",
+  "slug": "gerund-i-infinitiv-promena-znacenja",
+  "level": "b1",
+  "order": 71,
+  "title": "Gerund or infinitive: meaning changes",
+  "titleSr": "Gerund i infinitiv: promena značenja",
+  "description": "Razumi kako remember, stop i try menjaju značenje uz -ing ili to-infinitive.",
+  "prerequisites": [
+    "b1-08"
+  ],
+  "tags": [
+    "Gerund i infinitiv: promena značenja",
+    "program"
+  ],
+  "grammarTopics": [
+    "gerund-i-infinitiv-promena-znacenja"
+  ],
+  "sections": [
+    {
+      "type": "introduction",
+      "title": "Šta ćeš naučiti",
+      "body": [
+        "Razumi kako remember, stop i try menjaju značenje uz -ing ili to-infinitive."
+      ]
+    },
+    {
+      "type": "explanation",
+      "title": "Pravilo i značenje",
+      "body": [
+        "Stop doing znači prekinuti radnju; stop to do znači zastati radi druge radnje. Remember doing je sećanje, remember to do obaveza."
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "Obrazac",
+      "formula": "stop doing ≠ stop to do"
+    },
+    {
+      "type": "examples",
+      "title": "Primer u kontekstu",
+      "examples": [
+        {
+          "en": "We stopped to buy coffee on the way.",
+          "sr": "Usput smo zastali da kupimo kafu."
+        }
+      ]
+    },
+    {
+      "type": "serbian-speaker-note",
+      "title": "Obrati pažnju",
+      "body": [
+        "Ako si prekinuo/la naviku pušenja, koristi stop + -ing; stop to smoke bi značilo da si zastao/la da zapališ."
+      ]
+    },
+    {
+      "type": "common-mistakes",
+      "title": "Česta greška",
+      "mistakes": [
+        {
+          "wrong": "I stopped to smoke last year.",
+          "correct": "I stopped smoking last year.",
+          "explanation": "Ako si prekinuo/la naviku pušenja, koristi stop + -ing; stop to smoke bi značilo da si zastao/la da zapališ."
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "title": "Proveri razumevanje",
+      "questions": [
+        {
+          "id": "q1",
+          "prompt": "Izaberi pravilnu rečenicu.",
+          "options": [
+            "I stopped to smoke last year.",
+            "I stopped smoking last year."
+          ],
+          "correctAnswer": "I stopped smoking last year.",
+          "explanation": "Ako si prekinuo/la naviku pušenja, koristi stop + -ing; stop to smoke bi značilo da si zastao/la da zapališ."
+        },
+        {
+          "id": "q2",
+          "prompt": "Koji obrazac pripada ovoj temi?",
+          "options": [
+            "stop doing ≠ stop to do",
+            "Pogrešan obrazac: I stopped to smoke last year."
+          ],
+          "correctAnswer": "stop doing ≠ stop to do",
+          "explanation": "Za temu „Gerund i infinitiv: promena značenja” koristi se obrazac: stop doing ≠ stop to do"
+        },
+        {
+          "id": "q3",
+          "prompt": "Koje objašnjenje pravila je tačno?",
+          "options": [
+            "Stop doing znači prekinuti radnju; stop to do znači zastati radi druge radnje. Remember doing je sećanje, remember to do obaveza.",
+            "Ova konstrukcija se ne koristi u savremenom engleskom jeziku."
+          ],
+          "correctAnswer": "Stop doing znači prekinuti radnju; stop to do znači zastati radi druge radnje. Remember doing je sećanje, remember to do obaveza.",
+          "explanation": "Stop doing znači prekinuti radnju; stop to do znači zastati radi druge radnje. Remember doing je sećanje, remember to do obaveza."
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "title": "Zapamti",
+      "items": [
+        "Stop doing znači prekinuti radnju; stop to do znači zastati radi druge radnje. Remember doing je sećanje, remember to do obaveza.",
+        "stop doing ≠ stop to do"
+      ]
+    }
+  ],
+  "previousLesson": "b1-08",
+  "nextLesson": "b1-10",
+  "relatedWords": [],
+  "seo": {
+    "title": "Gerund i infinitiv: promena značenja — engleski B1",
+    "description": "Razumi kako remember, stop i try menjaju značenje uz -ing ili to-infinitive. Jasno objašnjenje na srpskom sa prirodnim primerom, čestom greškom i kratkom proverom zn"
+  },
+  "status": "published",
+  "review": {
+    "contentReviewed": true,
+    "reviewedBy": "Automatska sadržajna provera portala",
+    "reviewedAt": "2026-08-24"
+  }
+}

@@ -1,0 +1,125 @@
+{
+  "id": "a2-05",
+  "slug": "komparativ-i-superlativ",
+  "level": "a2",
+  "order": 47,
+  "title": "Comparatives and superlatives",
+  "titleSr": "Komparativ i superlativ",
+  "description": "Uporedi osobe, mesta i stvari i izdvoji krajnost u grupi.",
+  "prerequisites": [
+    "a2-04"
+  ],
+  "tags": [
+    "Komparativ i superlativ",
+    "program"
+  ],
+  "grammarTopics": [
+    "komparativ-i-superlativ"
+  ],
+  "sections": [
+    {
+      "type": "introduction",
+      "title": "Šta ćeš naučiti",
+      "body": [
+        "Uporedi osobe, mesta i stvari i izdvoji krajnost u grupi."
+      ]
+    },
+    {
+      "type": "explanation",
+      "title": "Pravilo i značenje",
+      "body": [
+        "Kratki pridevi najčešće dobijaju -er/-est; duži koriste more/most. Posle komparativa koristi than."
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "Obrazac",
+      "formula": "taller than | more useful than | the most useful"
+    },
+    {
+      "type": "examples",
+      "title": "Primer u kontekstu",
+      "examples": [
+        {
+          "en": "This route is shorter than the motorway.",
+          "sr": "Ovaj put je kraći od autoputa."
+        }
+      ]
+    },
+    {
+      "type": "serbian-speaker-note",
+      "title": "Obrati pažnju",
+      "body": [
+        "Ne kombinujemo more sa komparativnim nastavkom -er kod prideva short."
+      ]
+    },
+    {
+      "type": "common-mistakes",
+      "title": "Česta greška",
+      "mistakes": [
+        {
+          "wrong": "This route is more shorter.",
+          "correct": "This route is shorter.",
+          "explanation": "Ne kombinujemo more sa komparativnim nastavkom -er kod prideva short."
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "title": "Proveri razumevanje",
+      "questions": [
+        {
+          "id": "q1",
+          "prompt": "Izaberi pravilnu rečenicu.",
+          "options": [
+            "This route is more shorter.",
+            "This route is shorter."
+          ],
+          "correctAnswer": "This route is shorter.",
+          "explanation": "Ne kombinujemo more sa komparativnim nastavkom -er kod prideva short."
+        },
+        {
+          "id": "q2",
+          "prompt": "Koji obrazac pripada ovoj temi?",
+          "options": [
+            "taller than | more useful than | the most useful",
+            "Pogrešan obrazac: This route is more shorter."
+          ],
+          "correctAnswer": "taller than | more useful than | the most useful",
+          "explanation": "Za temu „Komparativ i superlativ” koristi se obrazac: taller than | more useful than | the most useful"
+        },
+        {
+          "id": "q3",
+          "prompt": "Koje objašnjenje pravila je tačno?",
+          "options": [
+            "Kratki pridevi najčešće dobijaju -er/-est; duži koriste more/most. Posle komparativa koristi than.",
+            "Ova konstrukcija se ne koristi u savremenom engleskom jeziku."
+          ],
+          "correctAnswer": "Kratki pridevi najčešće dobijaju -er/-est; duži koriste more/most. Posle komparativa koristi than.",
+          "explanation": "Kratki pridevi najčešće dobijaju -er/-est; duži koriste more/most. Posle komparativa koristi than."
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "title": "Zapamti",
+      "items": [
+        "Kratki pridevi najčešće dobijaju -er/-est; duži koriste more/most. Posle komparativa koristi than.",
+        "taller than | more useful than | the most useful"
+      ]
+    }
+  ],
+  "previousLesson": "a2-04",
+  "nextLesson": "a2-06",
+  "relatedWords": [],
+  "seo": {
+    "title": "Komparativ i superlativ — engleski A2",
+    "description": "Uporedi osobe, mesta i stvari i izdvoji krajnost u grupi. Jasno objašnjenje na srpskom sa prirodnim primerom, čestom greškom i kratkom proverom znanja."
+  },
+  "status": "published",
+  "review": {
+    "contentReviewed": true,
+    "reviewedBy": "Automatska sadržajna provera portala",
+    "reviewedAt": "2026-08-24"
+  }
+}

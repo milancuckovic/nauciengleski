@@ -1,0 +1,125 @@
+{
+  "id": "pre-a1-06",
+  "slug": "boje-i-oblici",
+  "level": "pre-a1",
+  "order": 6,
+  "title": "Colours and shapes",
+  "titleSr": "Boje i oblici",
+  "description": "Opiši boju i osnovni oblik predmeta oko sebe.",
+  "prerequisites": [
+    "pre-a1-05"
+  ],
+  "tags": [
+    "Boje i oblici",
+    "program"
+  ],
+  "grammarTopics": [
+    "boje-i-oblici"
+  ],
+  "sections": [
+    {
+      "type": "introduction",
+      "title": "Šta ćeš naučiti",
+      "body": [
+        "Opiši boju i osnovni oblik predmeta oko sebe."
+      ]
+    },
+    {
+      "type": "explanation",
+      "title": "Pravilo i značenje",
+      "body": [
+        "Pridev u engleskom najčešće stoji ispred imenice i ne menja oblik prema rodu ili broju: a red bag, two red bags."
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "Obrazac",
+      "formula": "a/an + boja + imenica"
+    },
+    {
+      "type": "examples",
+      "title": "Primer u kontekstu",
+      "examples": [
+        {
+          "en": "It's a small blue box.",
+          "sr": "To je mala plava kutija."
+        }
+      ]
+    },
+    {
+      "type": "serbian-speaker-note",
+      "title": "Obrati pažnju",
+      "body": [
+        "Za razliku od srpskog, opisni pridev blue uobičajeno dolazi pre imenice box."
+      ]
+    },
+    {
+      "type": "common-mistakes",
+      "title": "Česta greška",
+      "mistakes": [
+        {
+          "wrong": "It is a box blue.",
+          "correct": "It is a blue box.",
+          "explanation": "Za razliku od srpskog, opisni pridev blue uobičajeno dolazi pre imenice box."
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "title": "Proveri razumevanje",
+      "questions": [
+        {
+          "id": "q1",
+          "prompt": "Izaberi pravilnu rečenicu.",
+          "options": [
+            "It is a box blue.",
+            "It is a blue box."
+          ],
+          "correctAnswer": "It is a blue box.",
+          "explanation": "Za razliku od srpskog, opisni pridev blue uobičajeno dolazi pre imenice box."
+        },
+        {
+          "id": "q2",
+          "prompt": "Koji obrazac pripada ovoj temi?",
+          "options": [
+            "a/an + boja + imenica",
+            "Pogrešan obrazac: It is a box blue."
+          ],
+          "correctAnswer": "a/an + boja + imenica",
+          "explanation": "Za temu „Boje i oblici” koristi se obrazac: a/an + boja + imenica"
+        },
+        {
+          "id": "q3",
+          "prompt": "Koje objašnjenje pravila je tačno?",
+          "options": [
+            "Pridev u engleskom najčešće stoji ispred imenice i ne menja oblik prema rodu ili broju: a red bag, two red bags.",
+            "Ova konstrukcija se ne koristi u savremenom engleskom jeziku."
+          ],
+          "correctAnswer": "Pridev u engleskom najčešće stoji ispred imenice i ne menja oblik prema rodu ili broju: a red bag, two red bags.",
+          "explanation": "Pridev u engleskom najčešće stoji ispred imenice i ne menja oblik prema rodu ili broju: a red bag, two red bags."
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "title": "Zapamti",
+      "items": [
+        "Pridev u engleskom najčešće stoji ispred imenice i ne menja oblik prema rodu ili broju: a red bag, two red bags.",
+        "a/an + boja + imenica"
+      ]
+    }
+  ],
+  "previousLesson": "pre-a1-05",
+  "nextLesson": "pre-a1-07",
+  "relatedWords": [],
+  "seo": {
+    "title": "Boje i oblici — engleski PRE-A1",
+    "description": "Opiši boju i osnovni oblik predmeta oko sebe. Jasno objašnjenje na srpskom sa prirodnim primerom, čestom greškom i kratkom proverom znanja."
+  },
+  "status": "published",
+  "review": {
+    "contentReviewed": true,
+    "reviewedBy": "Automatska sadržajna provera portala",
+    "reviewedAt": "2026-08-24"
+  }
+}

@@ -1,0 +1,125 @@
+{
+  "id": "c2-11",
+  "slug": "rhetorical-questions",
+  "level": "c2",
+  "order": 133,
+  "title": "Rhetorical questions",
+  "titleSr": "Retorička pitanja",
+  "description": "Prepoznaj i koristi pitanje koje vodi argument, a ne traži doslovan odgovor.",
+  "prerequisites": [
+    "c2-10"
+  ],
+  "tags": [
+    "Retorička pitanja",
+    "program"
+  ],
+  "grammarTopics": [
+    "rhetorical-questions"
+  ],
+  "sections": [
+    {
+      "type": "introduction",
+      "title": "Šta ćeš naučiti",
+      "body": [
+        "Prepoznaj i koristi pitanje koje vodi argument, a ne traži doslovan odgovor."
+      ]
+    },
+    {
+      "type": "explanation",
+      "title": "Pravilo i značenje",
+      "body": [
+        "Retoričko pitanje mora imati jasnu diskursnu funkciju i obično odmah vodi ka odgovoru ili poenti."
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "Obrazac",
+      "formula": "rhetorical question? → argued answer"
+    },
+    {
+      "type": "examples",
+      "title": "Primer u kontekstu",
+      "examples": [
+        {
+          "en": "What, then, are we to make of these conflicting findings?",
+          "sr": "Šta onda treba zaključiti iz ovih protivrečnih nalaza?"
+        }
+      ]
+    },
+    {
+      "type": "serbian-speaker-note",
+      "title": "Obrati pažnju",
+      "body": [
+        "Dodatak then i kontekst jasno usmeravaju argument."
+      ]
+    },
+    {
+      "type": "common-mistakes",
+      "title": "Česta greška",
+      "mistakes": [
+        {
+          "wrong": "What are we to make? Yes.",
+          "correct": "What, then, are we to make of these conflicting findings?",
+          "explanation": "Dodatak then i kontekst jasno usmeravaju argument."
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "title": "Proveri razumevanje",
+      "questions": [
+        {
+          "id": "q1",
+          "prompt": "Izaberi pravilnu rečenicu.",
+          "options": [
+            "What are we to make? Yes.",
+            "What, then, are we to make of these conflicting findings?"
+          ],
+          "correctAnswer": "What, then, are we to make of these conflicting findings?",
+          "explanation": "Dodatak then i kontekst jasno usmeravaju argument."
+        },
+        {
+          "id": "q2",
+          "prompt": "Koji obrazac pripada ovoj temi?",
+          "options": [
+            "rhetorical question? → argued answer",
+            "Pogrešan obrazac: What are we to make? Yes."
+          ],
+          "correctAnswer": "rhetorical question? → argued answer",
+          "explanation": "Za temu „Retorička pitanja” koristi se obrazac: rhetorical question? → argued answer"
+        },
+        {
+          "id": "q3",
+          "prompt": "Koje objašnjenje pravila je tačno?",
+          "options": [
+            "Retoričko pitanje mora imati jasnu diskursnu funkciju i obično odmah vodi ka odgovoru ili poenti.",
+            "Ova konstrukcija se ne koristi u savremenom engleskom jeziku."
+          ],
+          "correctAnswer": "Retoričko pitanje mora imati jasnu diskursnu funkciju i obično odmah vodi ka odgovoru ili poenti.",
+          "explanation": "Retoričko pitanje mora imati jasnu diskursnu funkciju i obično odmah vodi ka odgovoru ili poenti."
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "title": "Zapamti",
+      "items": [
+        "Retoričko pitanje mora imati jasnu diskursnu funkciju i obično odmah vodi ka odgovoru ili poenti.",
+        "rhetorical question? → argued answer"
+      ]
+    }
+  ],
+  "previousLesson": "c2-10",
+  "nextLesson": "c2-12",
+  "relatedWords": [],
+  "seo": {
+    "title": "Retorička pitanja — engleski C2",
+    "description": "Prepoznaj i koristi pitanje koje vodi argument, a ne traži doslovan odgovor. Jasno objašnjenje na srpskom sa prirodnim primerom, čestom greškom i kratkom proverom zn"
+  },
+  "status": "published",
+  "review": {
+    "contentReviewed": true,
+    "reviewedBy": "Automatska sadržajna provera portala",
+    "reviewedAt": "2026-08-24"
+  }
+}

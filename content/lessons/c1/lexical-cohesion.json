@@ -1,0 +1,125 @@
+{
+  "id": "c1-17",
+  "slug": "lexical-cohesion",
+  "level": "c1",
+  "order": 119,
+  "title": "Lexical cohesion",
+  "titleSr": "Leksička kohezija",
+  "description": "Poveži pasuse sinonimima, nadređenim pojmovima i kontrolisanim ponavljanjem.",
+  "prerequisites": [
+    "c1-16"
+  ],
+  "tags": [
+    "Leksička kohezija",
+    "program"
+  ],
+  "grammarTopics": [
+    "lexical-cohesion"
+  ],
+  "sections": [
+    {
+      "type": "introduction",
+      "title": "Šta ćeš naučiti",
+      "body": [
+        "Poveži pasuse sinonimima, nadređenim pojmovima i kontrolisanim ponavljanjem."
+      ]
+    },
+    {
+      "type": "explanation",
+      "title": "Pravilo i značenje",
+      "body": [
+        "Ne menjaj ključni termin nasumično; biraj povezane reči koje čuvaju isti referent."
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "Obrazac",
+      "formula": "key term → synonym/hypernym → controlled repetition"
+    },
+    {
+      "type": "examples",
+      "title": "Primer u kontekstu",
+      "examples": [
+        {
+          "en": "The device is affordable. This low-cost tool could broaden access.",
+          "sr": "Uređaj je pristupačan. Ovaj jeftin alat mogao bi proširiti pristup."
+        }
+      ]
+    },
+    {
+      "type": "serbian-speaker-note",
+      "title": "Obrati pažnju",
+      "body": [
+        "Tool čuva referencu na device, dok event menja značenje."
+      ]
+    },
+    {
+      "type": "common-mistakes",
+      "title": "Česta greška",
+      "mistakes": [
+        {
+          "wrong": "The device is affordable. This cheap event broadens access.",
+          "correct": "The device is affordable. This low-cost tool could broaden access.",
+          "explanation": "Tool čuva referencu na device, dok event menja značenje."
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "title": "Proveri razumevanje",
+      "questions": [
+        {
+          "id": "q1",
+          "prompt": "Izaberi pravilnu rečenicu.",
+          "options": [
+            "The device is affordable. This cheap event broadens access.",
+            "The device is affordable. This low-cost tool could broaden access."
+          ],
+          "correctAnswer": "The device is affordable. This low-cost tool could broaden access.",
+          "explanation": "Tool čuva referencu na device, dok event menja značenje."
+        },
+        {
+          "id": "q2",
+          "prompt": "Koji obrazac pripada ovoj temi?",
+          "options": [
+            "key term → synonym/hypernym → controlled repetition",
+            "Pogrešan obrazac: The device is affordable. This cheap event broadens access."
+          ],
+          "correctAnswer": "key term → synonym/hypernym → controlled repetition",
+          "explanation": "Za temu „Leksička kohezija” koristi se obrazac: key term → synonym/hypernym → controlled repetition"
+        },
+        {
+          "id": "q3",
+          "prompt": "Koje objašnjenje pravila je tačno?",
+          "options": [
+            "Ne menjaj ključni termin nasumično; biraj povezane reči koje čuvaju isti referent.",
+            "Ova konstrukcija se ne koristi u savremenom engleskom jeziku."
+          ],
+          "correctAnswer": "Ne menjaj ključni termin nasumično; biraj povezane reči koje čuvaju isti referent.",
+          "explanation": "Ne menjaj ključni termin nasumično; biraj povezane reči koje čuvaju isti referent."
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "title": "Zapamti",
+      "items": [
+        "Ne menjaj ključni termin nasumično; biraj povezane reči koje čuvaju isti referent.",
+        "key term → synonym/hypernym → controlled repetition"
+      ]
+    }
+  ],
+  "previousLesson": "c1-16",
+  "nextLesson": "c1-18",
+  "relatedWords": [],
+  "seo": {
+    "title": "Leksička kohezija — engleski C1",
+    "description": "Poveži pasuse sinonimima, nadređenim pojmovima i kontrolisanim ponavljanjem. Jasno objašnjenje na srpskom sa prirodnim primerom, čestom greškom i kratkom proverom zn"
+  },
+  "status": "published",
+  "review": {
+    "contentReviewed": true,
+    "reviewedBy": "Automatska sadržajna provera portala",
+    "reviewedAt": "2026-08-24"
+  }
+}

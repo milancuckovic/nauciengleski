@@ -1,0 +1,125 @@
+{
+  "id": "b2-10",
+  "slug": "cleft-sentences",
+  "level": "b2",
+  "order": 92,
+  "title": "Cleft sentences",
+  "titleSr": "Rascepljene rečenice za naglašavanje",
+  "description": "Naglašavaj osobu, stvar, vreme ili informaciju pomoću it-cleft i what-cleft obrazaca.",
+  "prerequisites": [
+    "b2-09"
+  ],
+  "tags": [
+    "Rascepljene rečenice za naglašavanje",
+    "program"
+  ],
+  "grammarTopics": [
+    "cleft-sentences"
+  ],
+  "sections": [
+    {
+      "type": "introduction",
+      "title": "Šta ćeš naučiti",
+      "body": [
+        "Naglašavaj osobu, stvar, vreme ili informaciju pomoću it-cleft i what-cleft obrazaca."
+      ]
+    },
+    {
+      "type": "explanation",
+      "title": "Pravilo i značenje",
+      "body": [
+        "It was X that/who... izdvaja jedan element; What + rečenica + be... naglašava celu informaciju ili potrebu."
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "Obrazac",
+      "formula": "It was X who/that... | What S V is..."
+    },
+    {
+      "type": "examples",
+      "title": "Primer u kontekstu",
+      "examples": [
+        {
+          "en": "What I need is a clear deadline.",
+          "sr": "Ono što mi je potrebno jeste jasan rok."
+        }
+      ]
+    },
+    {
+      "type": "serbian-speaker-note",
+      "title": "Obrati pažnju",
+      "body": [
+        "What-clause već funkcioniše kao subjekat, pa dodatno it nije potrebno."
+      ]
+    },
+    {
+      "type": "common-mistakes",
+      "title": "Česta greška",
+      "mistakes": [
+        {
+          "wrong": "What I need it is a clear deadline.",
+          "correct": "What I need is a clear deadline.",
+          "explanation": "What-clause već funkcioniše kao subjekat, pa dodatno it nije potrebno."
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "title": "Proveri razumevanje",
+      "questions": [
+        {
+          "id": "q1",
+          "prompt": "Izaberi pravilnu rečenicu.",
+          "options": [
+            "What I need it is a clear deadline.",
+            "What I need is a clear deadline."
+          ],
+          "correctAnswer": "What I need is a clear deadline.",
+          "explanation": "What-clause već funkcioniše kao subjekat, pa dodatno it nije potrebno."
+        },
+        {
+          "id": "q2",
+          "prompt": "Koji obrazac pripada ovoj temi?",
+          "options": [
+            "It was X who/that... | What S V is...",
+            "Pogrešan obrazac: What I need it is a clear deadline."
+          ],
+          "correctAnswer": "It was X who/that... | What S V is...",
+          "explanation": "Za temu „Rascepljene rečenice za naglašavanje” koristi se obrazac: It was X who/that... | What S V is..."
+        },
+        {
+          "id": "q3",
+          "prompt": "Koje objašnjenje pravila je tačno?",
+          "options": [
+            "It was X that/who... izdvaja jedan element; What + rečenica + be... naglašava celu informaciju ili potrebu.",
+            "Ova konstrukcija se ne koristi u savremenom engleskom jeziku."
+          ],
+          "correctAnswer": "It was X that/who... izdvaja jedan element; What + rečenica + be... naglašava celu informaciju ili potrebu.",
+          "explanation": "It was X that/who... izdvaja jedan element; What + rečenica + be... naglašava celu informaciju ili potrebu."
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "title": "Zapamti",
+      "items": [
+        "It was X that/who... izdvaja jedan element; What + rečenica + be... naglašava celu informaciju ili potrebu.",
+        "It was X who/that... | What S V is..."
+      ]
+    }
+  ],
+  "previousLesson": "b2-09",
+  "nextLesson": "b2-11",
+  "relatedWords": [],
+  "seo": {
+    "title": "Rascepljene rečenice za naglašavanje — engleski B2",
+    "description": "Naglašavaj osobu, stvar, vreme ili informaciju pomoću it-cleft i what-cleft obrazaca. Jasno objašnjenje na srpskom sa prirodnim primerom, čestom greškom i kratkom pr"
+  },
+  "status": "published",
+  "review": {
+    "contentReviewed": true,
+    "reviewedBy": "Automatska sadržajna provera portala",
+    "reviewedAt": "2026-08-24"
+  }
+}

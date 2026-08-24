@@ -1,0 +1,125 @@
+{
+  "id": "b1-06",
+  "slug": "reported-speech-osnove",
+  "level": "b1",
+  "order": 68,
+  "title": "Reported speech basics",
+  "titleSr": "Osnove indirektnog govora",
+  "description": "Prenesi nečije reči bez doslovnog citiranja.",
+  "prerequisites": [
+    "b1-05"
+  ],
+  "tags": [
+    "Osnove indirektnog govora",
+    "program"
+  ],
+  "grammarTopics": [
+    "reported-speech-osnove"
+  ],
+  "sections": [
+    {
+      "type": "introduction",
+      "title": "Šta ćeš naučiti",
+      "body": [
+        "Prenesi nečije reči bez doslovnog citiranja."
+      ]
+    },
+    {
+      "type": "explanation",
+      "title": "Pravilo i značenje",
+      "body": [
+        "Kada je uvodni glagol u prošlosti, vreme se često pomera unazad: am/is → was, will → would, have done → had done."
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "Obrazac",
+      "formula": "She said (that) + pomereno vreme"
+    },
+    {
+      "type": "examples",
+      "title": "Primer u kontekstu",
+      "examples": [
+        {
+          "en": "Mia said that she was tired.",
+          "sr": "Mia je rekla da je umorna."
+        }
+      ]
+    },
+    {
+      "type": "serbian-speaker-note",
+      "title": "Obrati pažnju",
+      "body": [
+        "Say obično nema direktan objekat osobe; kažemo said to me ili told me."
+      ]
+    },
+    {
+      "type": "common-mistakes",
+      "title": "Česta greška",
+      "mistakes": [
+        {
+          "wrong": "Mia said me that she was tired.",
+          "correct": "Mia told me that she was tired.",
+          "explanation": "Say obično nema direktan objekat osobe; kažemo said to me ili told me."
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "title": "Proveri razumevanje",
+      "questions": [
+        {
+          "id": "q1",
+          "prompt": "Izaberi pravilnu rečenicu.",
+          "options": [
+            "Mia said me that she was tired.",
+            "Mia told me that she was tired."
+          ],
+          "correctAnswer": "Mia told me that she was tired.",
+          "explanation": "Say obično nema direktan objekat osobe; kažemo said to me ili told me."
+        },
+        {
+          "id": "q2",
+          "prompt": "Koji obrazac pripada ovoj temi?",
+          "options": [
+            "She said (that) + pomereno vreme",
+            "Pogrešan obrazac: Mia said me that she was tired."
+          ],
+          "correctAnswer": "She said (that) + pomereno vreme",
+          "explanation": "Za temu „Osnove indirektnog govora” koristi se obrazac: She said (that) + pomereno vreme"
+        },
+        {
+          "id": "q3",
+          "prompt": "Koje objašnjenje pravila je tačno?",
+          "options": [
+            "Kada je uvodni glagol u prošlosti, vreme se često pomera unazad: am/is → was, will → would, have done → had done.",
+            "Ova konstrukcija se ne koristi u savremenom engleskom jeziku."
+          ],
+          "correctAnswer": "Kada je uvodni glagol u prošlosti, vreme se često pomera unazad: am/is → was, will → would, have done → had done.",
+          "explanation": "Kada je uvodni glagol u prošlosti, vreme se često pomera unazad: am/is → was, will → would, have done → had done."
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "title": "Zapamti",
+      "items": [
+        "Kada je uvodni glagol u prošlosti, vreme se često pomera unazad: am/is → was, will → would, have done → had done.",
+        "She said (that) + pomereno vreme"
+      ]
+    }
+  ],
+  "previousLesson": "b1-05",
+  "nextLesson": "b1-07",
+  "relatedWords": [],
+  "seo": {
+    "title": "Osnove indirektnog govora — engleski B1",
+    "description": "Prenesi nečije reči bez doslovnog citiranja. Jasno objašnjenje na srpskom sa prirodnim primerom, čestom greškom i kratkom proverom znanja."
+  },
+  "status": "published",
+  "review": {
+    "contentReviewed": true,
+    "reviewedBy": "Automatska sadržajna provera portala",
+    "reviewedAt": "2026-08-24"
+  }
+}

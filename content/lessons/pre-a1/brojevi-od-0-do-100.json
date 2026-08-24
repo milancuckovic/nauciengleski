@@ -1,0 +1,125 @@
+{
+  "id": "pre-a1-03",
+  "slug": "brojevi-od-0-do-100",
+  "level": "pre-a1",
+  "order": 3,
+  "title": "Numbers from 0 to 100",
+  "titleSr": "Brojevi od 0 do 100",
+  "description": "Izgovori osnovne brojeve, godine, cene i brojeve telefona.",
+  "prerequisites": [
+    "pre-a1-02"
+  ],
+  "tags": [
+    "Brojevi od 0 do 100",
+    "program"
+  ],
+  "grammarTopics": [
+    "brojevi-od-0-do-100"
+  ],
+  "sections": [
+    {
+      "type": "introduction",
+      "title": "Šta ćeš naučiti",
+      "body": [
+        "Izgovori osnovne brojeve, godine, cene i brojeve telefona."
+      ]
+    },
+    {
+      "type": "explanation",
+      "title": "Pravilo i značenje",
+      "body": [
+        "Kod brojeva 21–99 koji nisu pune desetice, prvo reci deseticu pa jedinicu: twenty-one, forty-six. Broj telefona obično čitamo cifru po cifru."
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "Obrazac",
+      "formula": "twenty/thirty/forty + one–nine"
+    },
+    {
+      "type": "examples",
+      "title": "Primer u kontekstu",
+      "examples": [
+        {
+          "en": "The ticket is twenty-four euros.",
+          "sr": "Karta košta dvadeset četiri evra."
+        }
+      ]
+    },
+    {
+      "type": "serbian-speaker-note",
+      "title": "Obrati pažnju",
+      "body": [
+        "U engleskom deseticu izgovaramo pre jedinice; four-twenty nije oblik broja 24."
+      ]
+    },
+    {
+      "type": "common-mistakes",
+      "title": "Česta greška",
+      "mistakes": [
+        {
+          "wrong": "The ticket is four-twenty euros.",
+          "correct": "The ticket is twenty-four euros.",
+          "explanation": "U engleskom deseticu izgovaramo pre jedinice; four-twenty nije oblik broja 24."
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "title": "Proveri razumevanje",
+      "questions": [
+        {
+          "id": "q1",
+          "prompt": "Izaberi pravilnu rečenicu.",
+          "options": [
+            "The ticket is four-twenty euros.",
+            "The ticket is twenty-four euros."
+          ],
+          "correctAnswer": "The ticket is twenty-four euros.",
+          "explanation": "U engleskom deseticu izgovaramo pre jedinice; four-twenty nije oblik broja 24."
+        },
+        {
+          "id": "q2",
+          "prompt": "Koji obrazac pripada ovoj temi?",
+          "options": [
+            "twenty/thirty/forty + one–nine",
+            "Pogrešan obrazac: The ticket is four-twenty euros."
+          ],
+          "correctAnswer": "twenty/thirty/forty + one–nine",
+          "explanation": "Za temu „Brojevi od 0 do 100” koristi se obrazac: twenty/thirty/forty + one–nine"
+        },
+        {
+          "id": "q3",
+          "prompt": "Koje objašnjenje pravila je tačno?",
+          "options": [
+            "Kod brojeva 21–99 koji nisu pune desetice, prvo reci deseticu pa jedinicu: twenty-one, forty-six. Broj telefona obično čitamo cifru po cifru.",
+            "Ova konstrukcija se ne koristi u savremenom engleskom jeziku."
+          ],
+          "correctAnswer": "Kod brojeva 21–99 koji nisu pune desetice, prvo reci deseticu pa jedinicu: twenty-one, forty-six. Broj telefona obično čitamo cifru po cifru.",
+          "explanation": "Kod brojeva 21–99 koji nisu pune desetice, prvo reci deseticu pa jedinicu: twenty-one, forty-six. Broj telefona obično čitamo cifru po cifru."
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "title": "Zapamti",
+      "items": [
+        "Kod brojeva 21–99 koji nisu pune desetice, prvo reci deseticu pa jedinicu: twenty-one, forty-six. Broj telefona obično čitamo cifru po cifru.",
+        "twenty/thirty/forty + one–nine"
+      ]
+    }
+  ],
+  "previousLesson": "pre-a1-02",
+  "nextLesson": "pre-a1-04",
+  "relatedWords": [],
+  "seo": {
+    "title": "Brojevi od 0 do 100 — engleski PRE-A1",
+    "description": "Izgovori osnovne brojeve, godine, cene i brojeve telefona. Jasno objašnjenje na srpskom sa prirodnim primerom, čestom greškom i kratkom proverom znanja."
+  },
+  "status": "published",
+  "review": {
+    "contentReviewed": true,
+    "reviewedBy": "Automatska sadržajna provera portala",
+    "reviewedAt": "2026-08-24"
+  }
+}

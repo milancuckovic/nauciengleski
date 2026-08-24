@@ -1,0 +1,125 @@
+{
+  "id": "pre-a1-16",
+  "slug": "vreme-napolju",
+  "level": "pre-a1",
+  "order": 16,
+  "title": "Basic weather",
+  "titleSr": "Osnovni izrazi za vreme",
+  "description": "Opiši sunce, kišu, vetar i temperaturu.",
+  "prerequisites": [
+    "pre-a1-15"
+  ],
+  "tags": [
+    "Osnovni izrazi za vreme",
+    "program"
+  ],
+  "grammarTopics": [
+    "vreme-napolju"
+  ],
+  "sections": [
+    {
+      "type": "introduction",
+      "title": "Šta ćeš naučiti",
+      "body": [
+        "Opiši sunce, kišu, vetar i temperaturu."
+      ]
+    },
+    {
+      "type": "explanation",
+      "title": "Pravilo i značenje",
+      "body": [
+        "Za vremenske prilike koristi bezlično it: It is sunny; It is raining."
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "Obrazac",
+      "formula": "It is + adjective | It is + weather verb-ing"
+    },
+    {
+      "type": "examples",
+      "title": "Primer u kontekstu",
+      "examples": [
+        {
+          "en": "It is cold and windy today.",
+          "sr": "Danas je hladno i vetrovito."
+        }
+      ]
+    },
+    {
+      "type": "serbian-speaker-note",
+      "title": "Obrati pažnju",
+      "body": [
+        "Engleska vremenska rečenica mora imati formalni subjekat it."
+      ]
+    },
+    {
+      "type": "common-mistakes",
+      "title": "Česta greška",
+      "mistakes": [
+        {
+          "wrong": "Is cold today.",
+          "correct": "It is cold today.",
+          "explanation": "Engleska vremenska rečenica mora imati formalni subjekat it."
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "title": "Proveri razumevanje",
+      "questions": [
+        {
+          "id": "q1",
+          "prompt": "Izaberi pravilnu rečenicu.",
+          "options": [
+            "Is cold today.",
+            "It is cold today."
+          ],
+          "correctAnswer": "It is cold today.",
+          "explanation": "Engleska vremenska rečenica mora imati formalni subjekat it."
+        },
+        {
+          "id": "q2",
+          "prompt": "Koji obrazac pripada ovoj temi?",
+          "options": [
+            "It is + adjective | It is + weather verb-ing",
+            "Pogrešan obrazac: Is cold today."
+          ],
+          "correctAnswer": "It is + adjective | It is + weather verb-ing",
+          "explanation": "Za temu „Osnovni izrazi za vreme” koristi se obrazac: It is + adjective | It is + weather verb-ing"
+        },
+        {
+          "id": "q3",
+          "prompt": "Koje objašnjenje pravila je tačno?",
+          "options": [
+            "Za vremenske prilike koristi bezlično it: It is sunny; It is raining.",
+            "Ova konstrukcija se ne koristi u savremenom engleskom jeziku."
+          ],
+          "correctAnswer": "Za vremenske prilike koristi bezlično it: It is sunny; It is raining.",
+          "explanation": "Za vremenske prilike koristi bezlično it: It is sunny; It is raining."
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "title": "Zapamti",
+      "items": [
+        "Za vremenske prilike koristi bezlično it: It is sunny; It is raining.",
+        "It is + adjective | It is + weather verb-ing"
+      ]
+    }
+  ],
+  "previousLesson": "pre-a1-15",
+  "nextLesson": "pre-a1-17",
+  "relatedWords": [],
+  "seo": {
+    "title": "Osnovni izrazi za vreme — engleski PRE-A1",
+    "description": "Opiši sunce, kišu, vetar i temperaturu. Jasno objašnjenje na srpskom sa prirodnim primerom, čestom greškom i kratkom proverom znanja."
+  },
+  "status": "published",
+  "review": {
+    "contentReviewed": true,
+    "reviewedBy": "Automatska sadržajna provera portala",
+    "reviewedAt": "2026-08-24"
+  }
+}

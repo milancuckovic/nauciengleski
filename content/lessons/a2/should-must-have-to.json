@@ -1,0 +1,125 @@
+{
+  "id": "a2-08",
+  "slug": "should-must-have-to",
+  "level": "a2",
+  "order": 50,
+  "title": "Should, must and have to",
+  "titleSr": "Should, must i have to",
+  "description": "Razlikuj savet, ličnu obavezu i obavezu koju nameću okolnosti.",
+  "prerequisites": [
+    "a2-07"
+  ],
+  "tags": [
+    "Should, must i have to",
+    "program"
+  ],
+  "grammarTopics": [
+    "should-must-have-to"
+  ],
+  "sections": [
+    {
+      "type": "introduction",
+      "title": "Šta ćeš naučiti",
+      "body": [
+        "Razlikuj savet, ličnu obavezu i obavezu koju nameću okolnosti."
+      ]
+    },
+    {
+      "type": "explanation",
+      "title": "Pravilo i značenje",
+      "body": [
+        "Should daje savet; must izražava snažnu obavezu govornika; have to često opisuje spoljašnje pravilo ili nužnost."
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "Obrazac",
+      "formula": "should/must + V | have/has to + V"
+    },
+    {
+      "type": "examples",
+      "title": "Primer u kontekstu",
+      "examples": [
+        {
+          "en": "You should rest, but you don't have to stay in bed.",
+          "sr": "Trebalo bi da se odmoriš, ali ne moraš da ostaneš u krevetu."
+        }
+      ]
+    },
+    {
+      "type": "serbian-speaker-note",
+      "title": "Obrati pažnju",
+      "body": [
+        "Posle modalnog must ide osnovni glagol bez to."
+      ]
+    },
+    {
+      "type": "common-mistakes",
+      "title": "Česta greška",
+      "mistakes": [
+        {
+          "wrong": "You must to rest.",
+          "correct": "You must rest.",
+          "explanation": "Posle modalnog must ide osnovni glagol bez to."
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "title": "Proveri razumevanje",
+      "questions": [
+        {
+          "id": "q1",
+          "prompt": "Izaberi pravilnu rečenicu.",
+          "options": [
+            "You must to rest.",
+            "You must rest."
+          ],
+          "correctAnswer": "You must rest.",
+          "explanation": "Posle modalnog must ide osnovni glagol bez to."
+        },
+        {
+          "id": "q2",
+          "prompt": "Koji obrazac pripada ovoj temi?",
+          "options": [
+            "should/must + V | have/has to + V",
+            "Pogrešan obrazac: You must to rest."
+          ],
+          "correctAnswer": "should/must + V | have/has to + V",
+          "explanation": "Za temu „Should, must i have to” koristi se obrazac: should/must + V | have/has to + V"
+        },
+        {
+          "id": "q3",
+          "prompt": "Koje objašnjenje pravila je tačno?",
+          "options": [
+            "Should daje savet; must izražava snažnu obavezu govornika; have to često opisuje spoljašnje pravilo ili nužnost.",
+            "Ova konstrukcija se ne koristi u savremenom engleskom jeziku."
+          ],
+          "correctAnswer": "Should daje savet; must izražava snažnu obavezu govornika; have to često opisuje spoljašnje pravilo ili nužnost.",
+          "explanation": "Should daje savet; must izražava snažnu obavezu govornika; have to često opisuje spoljašnje pravilo ili nužnost."
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "title": "Zapamti",
+      "items": [
+        "Should daje savet; must izražava snažnu obavezu govornika; have to često opisuje spoljašnje pravilo ili nužnost.",
+        "should/must + V | have/has to + V"
+      ]
+    }
+  ],
+  "previousLesson": "a2-07",
+  "nextLesson": "a2-09",
+  "relatedWords": [],
+  "seo": {
+    "title": "Should, must i have to — engleski A2",
+    "description": "Razlikuj savet, ličnu obavezu i obavezu koju nameću okolnosti. Jasno objašnjenje na srpskom sa prirodnim primerom, čestom greškom i kratkom proverom znanja."
+  },
+  "status": "published",
+  "review": {
+    "contentReviewed": true,
+    "reviewedBy": "Automatska sadržajna provera portala",
+    "reviewedAt": "2026-08-24"
+  }
+}

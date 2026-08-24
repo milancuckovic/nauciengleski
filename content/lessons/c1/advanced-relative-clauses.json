@@ -1,0 +1,125 @@
+{
+  "id": "c1-08",
+  "slug": "advanced-relative-clauses",
+  "level": "c1",
+  "order": 110,
+  "title": "Advanced relative clauses",
+  "titleSr": "Napredne odnosne rečenice",
+  "description": "Koristi predloge, whose, which za celu prethodnu ideju i skraćene odnosne konstrukcije.",
+  "prerequisites": [
+    "c1-07"
+  ],
+  "tags": [
+    "Napredne odnosne rečenice",
+    "program"
+  ],
+  "grammarTopics": [
+    "advanced-relative-clauses"
+  ],
+  "sections": [
+    {
+      "type": "introduction",
+      "title": "Šta ćeš naučiti",
+      "body": [
+        "Koristi predloge, whose, which za celu prethodnu ideju i skraćene odnosne konstrukcije."
+      ]
+    },
+    {
+      "type": "explanation",
+      "title": "Pravilo i značenje",
+      "body": [
+        "U formalnom stilu predlog može stajati pre whom/which. Zarez + which može komentarisati celu prethodnu rečenicu."
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "Obrazac",
+      "formula": "to whom | in which | clause, which..."
+    },
+    {
+      "type": "examples",
+      "title": "Primer u kontekstu",
+      "examples": [
+        {
+          "en": "The deadline was extended, which gave us time to retest the system.",
+          "sr": "Rok je produžen, što nam je dalo vremena da ponovo testiramo sistem."
+        }
+      ]
+    },
+    {
+      "type": "serbian-speaker-note",
+      "title": "Obrati pažnju",
+      "body": [
+        "Posle zareza, kada odnosna rečenica komentariše celu ideju, koristimo which, ne that."
+      ]
+    },
+    {
+      "type": "common-mistakes",
+      "title": "Česta greška",
+      "mistakes": [
+        {
+          "wrong": "The deadline was extended, that gave us more time.",
+          "correct": "The deadline was extended, which gave us more time.",
+          "explanation": "Posle zareza, kada odnosna rečenica komentariše celu ideju, koristimo which, ne that."
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "title": "Proveri razumevanje",
+      "questions": [
+        {
+          "id": "q1",
+          "prompt": "Izaberi pravilnu rečenicu.",
+          "options": [
+            "The deadline was extended, that gave us more time.",
+            "The deadline was extended, which gave us more time."
+          ],
+          "correctAnswer": "The deadline was extended, which gave us more time.",
+          "explanation": "Posle zareza, kada odnosna rečenica komentariše celu ideju, koristimo which, ne that."
+        },
+        {
+          "id": "q2",
+          "prompt": "Koji obrazac pripada ovoj temi?",
+          "options": [
+            "to whom | in which | clause, which...",
+            "Pogrešan obrazac: The deadline was extended, that gave us more time."
+          ],
+          "correctAnswer": "to whom | in which | clause, which...",
+          "explanation": "Za temu „Napredne odnosne rečenice” koristi se obrazac: to whom | in which | clause, which..."
+        },
+        {
+          "id": "q3",
+          "prompt": "Koje objašnjenje pravila je tačno?",
+          "options": [
+            "U formalnom stilu predlog može stajati pre whom/which. Zarez + which može komentarisati celu prethodnu rečenicu.",
+            "Ova konstrukcija se ne koristi u savremenom engleskom jeziku."
+          ],
+          "correctAnswer": "U formalnom stilu predlog može stajati pre whom/which. Zarez + which može komentarisati celu prethodnu rečenicu.",
+          "explanation": "U formalnom stilu predlog može stajati pre whom/which. Zarez + which može komentarisati celu prethodnu rečenicu."
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "title": "Zapamti",
+      "items": [
+        "U formalnom stilu predlog može stajati pre whom/which. Zarez + which može komentarisati celu prethodnu rečenicu.",
+        "to whom | in which | clause, which..."
+      ]
+    }
+  ],
+  "previousLesson": "c1-07",
+  "nextLesson": "c1-09",
+  "relatedWords": [],
+  "seo": {
+    "title": "Napredne odnosne rečenice — engleski C1",
+    "description": "Koristi predloge, whose, which za celu prethodnu ideju i skraćene odnosne konstrukcije. Jasno objašnjenje na srpskom sa prirodnim primerom, čestom greškom i kratkom "
+  },
+  "status": "published",
+  "review": {
+    "contentReviewed": true,
+    "reviewedBy": "Automatska sadržajna provera portala",
+    "reviewedAt": "2026-08-24"
+  }
+}

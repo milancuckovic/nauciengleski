@@ -1,0 +1,125 @@
+{
+  "id": "b2-01",
+  "slug": "third-conditional",
+  "level": "b2",
+  "order": 83,
+  "title": "Third Conditional",
+  "titleSr": "Treći kondicional",
+  "description": "Govori o nestvarnoj prošlosti i zamišljenoj posledici nečega što se nije dogodilo.",
+  "prerequisites": [
+    "b1-20"
+  ],
+  "tags": [
+    "Treći kondicional",
+    "program"
+  ],
+  "grammarTopics": [
+    "third-conditional"
+  ],
+  "sections": [
+    {
+      "type": "introduction",
+      "title": "Šta ćeš naučiti",
+      "body": [
+        "Govori o nestvarnoj prošlosti i zamišljenoj posledici nečega što se nije dogodilo."
+      ]
+    },
+    {
+      "type": "explanation",
+      "title": "Pravilo i značenje",
+      "body": [
+        "If deo koristi Past Perfect, a glavna rečenica would have + past participle. Oba dela govore o prošlosti koju više ne možemo promeniti."
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "Obrazac",
+      "formula": "If + had + V3, would have + V3"
+    },
+    {
+      "type": "examples",
+      "title": "Primer u kontekstu",
+      "examples": [
+        {
+          "en": "If we'd left earlier, we wouldn't have missed the train.",
+          "sr": "Da smo krenuli ranije, ne bismo propustili voz."
+        }
+      ]
+    },
+    {
+      "type": "serbian-speaker-note",
+      "title": "Obrati pažnju",
+      "body": [
+        "Za nestvaran prošli uslov potreban je Past Perfect: had left."
+      ]
+    },
+    {
+      "type": "common-mistakes",
+      "title": "Česta greška",
+      "mistakes": [
+        {
+          "wrong": "If we left earlier, we wouldn't have missed it.",
+          "correct": "If we'd left earlier, we wouldn't have missed it.",
+          "explanation": "Za nestvaran prošli uslov potreban je Past Perfect: had left."
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "title": "Proveri razumevanje",
+      "questions": [
+        {
+          "id": "q1",
+          "prompt": "Izaberi pravilnu rečenicu.",
+          "options": [
+            "If we left earlier, we wouldn't have missed it.",
+            "If we'd left earlier, we wouldn't have missed it."
+          ],
+          "correctAnswer": "If we'd left earlier, we wouldn't have missed it.",
+          "explanation": "Za nestvaran prošli uslov potreban je Past Perfect: had left."
+        },
+        {
+          "id": "q2",
+          "prompt": "Koji obrazac pripada ovoj temi?",
+          "options": [
+            "If + had + V3, would have + V3",
+            "Pogrešan obrazac: If we left earlier, we wouldn't have missed it."
+          ],
+          "correctAnswer": "If + had + V3, would have + V3",
+          "explanation": "Za temu „Treći kondicional” koristi se obrazac: If + had + V3, would have + V3"
+        },
+        {
+          "id": "q3",
+          "prompt": "Koje objašnjenje pravila je tačno?",
+          "options": [
+            "If deo koristi Past Perfect, a glavna rečenica would have + past participle. Oba dela govore o prošlosti koju više ne možemo promeniti.",
+            "Ova konstrukcija se ne koristi u savremenom engleskom jeziku."
+          ],
+          "correctAnswer": "If deo koristi Past Perfect, a glavna rečenica would have + past participle. Oba dela govore o prošlosti koju više ne možemo promeniti.",
+          "explanation": "If deo koristi Past Perfect, a glavna rečenica would have + past participle. Oba dela govore o prošlosti koju više ne možemo promeniti."
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "title": "Zapamti",
+      "items": [
+        "If deo koristi Past Perfect, a glavna rečenica would have + past participle. Oba dela govore o prošlosti koju više ne možemo promeniti.",
+        "If + had + V3, would have + V3"
+      ]
+    }
+  ],
+  "previousLesson": "b1-20",
+  "nextLesson": "b2-02",
+  "relatedWords": [],
+  "seo": {
+    "title": "Treći kondicional — engleski B2",
+    "description": "Govori o nestvarnoj prošlosti i zamišljenoj posledici nečega što se nije dogodilo. Jasno objašnjenje na srpskom sa prirodnim primerom, čestom greškom i kratkom prove"
+  },
+  "status": "published",
+  "review": {
+    "contentReviewed": true,
+    "reviewedBy": "Automatska sadržajna provera portala",
+    "reviewedAt": "2026-08-24"
+  }
+}

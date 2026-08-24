@@ -1,0 +1,19 @@
+[
+  {
+    "word": "x-rays",
+    "slug": "x-rays",
+    "level": "b1",
+    "partOfSpeech": "imenica",
+    "translations": ["rontgenove zrake"],
+    "examples": [],
+    "relatedWords": [],
+    "collocations": [],
+    "qualityStatus": "translation-source-only",
+    "usageNote": "Srpski prevod potiče iz javnodomenskog istorijskog izvora i zahteva dodatnu savremenu uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    }
+  }
+]

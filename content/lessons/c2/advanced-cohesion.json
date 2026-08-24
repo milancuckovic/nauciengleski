@@ -1,0 +1,125 @@
+{
+  "id": "c2-04",
+  "slug": "advanced-cohesion",
+  "level": "c2",
+  "order": 126,
+  "title": "Advanced cohesion",
+  "titleSr": "Napredna kohezija teksta",
+  "description": "Poveži duži tekst referencama, leksičkim lancima i logičkim prelazima bez mehaničkog ponavljanja.",
+  "prerequisites": [
+    "c2-03"
+  ],
+  "tags": [
+    "Napredna kohezija teksta",
+    "program"
+  ],
+  "grammarTopics": [
+    "advanced-cohesion"
+  ],
+  "sections": [
+    {
+      "type": "introduction",
+      "title": "Šta ćeš naučiti",
+      "body": [
+        "Poveži duži tekst referencama, leksičkim lancima i logičkim prelazima bez mehaničkog ponavljanja."
+      ]
+    },
+    {
+      "type": "explanation",
+      "title": "Pravilo i značenje",
+      "body": [
+        "Kohezija ne nastaje samo dodavanjem however i therefore. Koristi jasne referente, ponavljanje ključnih termina kada pomaže i sinonime koji čuvaju isto značenje."
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "Obrazac",
+      "formula": "jasan referent + logička veza + kontrolisana leksička varijacija"
+    },
+    {
+      "type": "examples",
+      "title": "Primer u kontekstu",
+      "examples": [
+        {
+          "en": "This limitation matters because it affects both samples; the resulting bias cannot therefore be treated as local.",
+          "sr": "Ovo ograničenje je važno jer utiče na oba uzorka; nastala pristrasnost se zato ne može smatrati lokalnom."
+        }
+      ]
+    },
+    {
+      "type": "serbian-speaker-note",
+      "title": "Obrati pažnju",
+      "body": [
+        "Veznici moraju izraziti stvaran logički odnos; gomilanje suprotnih markera ne stvara koherentan tekst."
+      ]
+    },
+    {
+      "type": "common-mistakes",
+      "title": "Česta greška",
+      "mistakes": [
+        {
+          "wrong": "This is important. However, therefore, it affects everything.",
+          "correct": "This limitation matters because it affects both samples.",
+          "explanation": "Veznici moraju izraziti stvaran logički odnos; gomilanje suprotnih markera ne stvara koherentan tekst."
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "title": "Proveri razumevanje",
+      "questions": [
+        {
+          "id": "q1",
+          "prompt": "Izaberi pravilnu rečenicu.",
+          "options": [
+            "This is important. However, therefore, it affects everything.",
+            "This limitation matters because it affects both samples."
+          ],
+          "correctAnswer": "This limitation matters because it affects both samples.",
+          "explanation": "Veznici moraju izraziti stvaran logički odnos; gomilanje suprotnih markera ne stvara koherentan tekst."
+        },
+        {
+          "id": "q2",
+          "prompt": "Koji obrazac pripada ovoj temi?",
+          "options": [
+            "jasan referent + logička veza + kontrolisana leksička varijacija",
+            "Pogrešan obrazac: This is important. However, therefore, it affects everything."
+          ],
+          "correctAnswer": "jasan referent + logička veza + kontrolisana leksička varijacija",
+          "explanation": "Za temu „Napredna kohezija teksta” koristi se obrazac: jasan referent + logička veza + kontrolisana leksička varijacija"
+        },
+        {
+          "id": "q3",
+          "prompt": "Koje objašnjenje pravila je tačno?",
+          "options": [
+            "Kohezija ne nastaje samo dodavanjem however i therefore. Koristi jasne referente, ponavljanje ključnih termina kada pomaže i sinonime koji čuvaju isto značenje.",
+            "Ova konstrukcija se ne koristi u savremenom engleskom jeziku."
+          ],
+          "correctAnswer": "Kohezija ne nastaje samo dodavanjem however i therefore. Koristi jasne referente, ponavljanje ključnih termina kada pomaže i sinonime koji čuvaju isto značenje.",
+          "explanation": "Kohezija ne nastaje samo dodavanjem however i therefore. Koristi jasne referente, ponavljanje ključnih termina kada pomaže i sinonime koji čuvaju isto značenje."
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "title": "Zapamti",
+      "items": [
+        "Kohezija ne nastaje samo dodavanjem however i therefore. Koristi jasne referente, ponavljanje ključnih termina kada pomaže i sinonime koji čuvaju isto značenje.",
+        "jasan referent + logička veza + kontrolisana leksička varijacija"
+      ]
+    }
+  ],
+  "previousLesson": "c2-03",
+  "nextLesson": "c2-05",
+  "relatedWords": [],
+  "seo": {
+    "title": "Napredna kohezija teksta — engleski C2",
+    "description": "Poveži duži tekst referencama, leksičkim lancima i logičkim prelazima bez mehaničkog ponavljanja. Jasno objašnjenje na srpskom sa prirodnim primerom, čestom greškom "
+  },
+  "status": "published",
+  "review": {
+    "contentReviewed": true,
+    "reviewedBy": "Automatska sadržajna provera portala",
+    "reviewedAt": "2026-08-24"
+  }
+}

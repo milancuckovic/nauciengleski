@@ -1,0 +1,125 @@
+{
+  "id": "a2-15",
+  "slug": "present-passive",
+  "level": "a2",
+  "order": 57,
+  "title": "Present Simple Passive",
+  "titleSr": "Pasiv u sadašnjem vremenu",
+  "description": "Istakni radnju ili rezultat kada izvršilac nije važan.",
+  "prerequisites": [
+    "a2-14"
+  ],
+  "tags": [
+    "Pasiv u sadašnjem vremenu",
+    "program"
+  ],
+  "grammarTopics": [
+    "present-passive"
+  ],
+  "sections": [
+    {
+      "type": "introduction",
+      "title": "Šta ćeš naučiti",
+      "body": [
+        "Istakni radnju ili rezultat kada izvršilac nije važan."
+      ]
+    },
+    {
+      "type": "explanation",
+      "title": "Pravilo i značenje",
+      "body": [
+        "Koristi am/is/are i past participle; izvršilac se po potrebi dodaje sa by."
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "Obrazac",
+      "formula": "S + am/is/are + past participle"
+    },
+    {
+      "type": "examples",
+      "title": "Primer u kontekstu",
+      "examples": [
+        {
+          "en": "Coffee is grown in many countries.",
+          "sr": "Kafa se uzgaja u mnogim zemljama."
+        }
+      ]
+    },
+    {
+      "type": "serbian-speaker-note",
+      "title": "Obrati pažnju",
+      "body": [
+        "Kada je kafa predmet radnje, potreban je pasiv is grown."
+      ]
+    },
+    {
+      "type": "common-mistakes",
+      "title": "Česta greška",
+      "mistakes": [
+        {
+          "wrong": "Coffee grows in many countries by farmers.",
+          "correct": "Coffee is grown in many countries.",
+          "explanation": "Kada je kafa predmet radnje, potreban je pasiv is grown."
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "title": "Proveri razumevanje",
+      "questions": [
+        {
+          "id": "q1",
+          "prompt": "Izaberi pravilnu rečenicu.",
+          "options": [
+            "Coffee grows in many countries by farmers.",
+            "Coffee is grown in many countries."
+          ],
+          "correctAnswer": "Coffee is grown in many countries.",
+          "explanation": "Kada je kafa predmet radnje, potreban je pasiv is grown."
+        },
+        {
+          "id": "q2",
+          "prompt": "Koji obrazac pripada ovoj temi?",
+          "options": [
+            "S + am/is/are + past participle",
+            "Pogrešan obrazac: Coffee grows in many countries by farmers."
+          ],
+          "correctAnswer": "S + am/is/are + past participle",
+          "explanation": "Za temu „Pasiv u sadašnjem vremenu” koristi se obrazac: S + am/is/are + past participle"
+        },
+        {
+          "id": "q3",
+          "prompt": "Koje objašnjenje pravila je tačno?",
+          "options": [
+            "Koristi am/is/are i past participle; izvršilac se po potrebi dodaje sa by.",
+            "Ova konstrukcija se ne koristi u savremenom engleskom jeziku."
+          ],
+          "correctAnswer": "Koristi am/is/are i past participle; izvršilac se po potrebi dodaje sa by.",
+          "explanation": "Koristi am/is/are i past participle; izvršilac se po potrebi dodaje sa by."
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "title": "Zapamti",
+      "items": [
+        "Koristi am/is/are i past participle; izvršilac se po potrebi dodaje sa by.",
+        "S + am/is/are + past participle"
+      ]
+    }
+  ],
+  "previousLesson": "a2-14",
+  "nextLesson": "a2-16",
+  "relatedWords": [],
+  "seo": {
+    "title": "Pasiv u sadašnjem vremenu — engleski A2",
+    "description": "Istakni radnju ili rezultat kada izvršilac nije važan. Jasno objašnjenje na srpskom sa prirodnim primerom, čestom greškom i kratkom proverom znanja."
+  },
+  "status": "published",
+  "review": {
+    "contentReviewed": true,
+    "reviewedBy": "Automatska sadržajna provera portala",
+    "reviewedAt": "2026-08-24"
+  }
+}

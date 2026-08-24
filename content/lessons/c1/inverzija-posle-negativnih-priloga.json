@@ -1,0 +1,125 @@
+{
+  "id": "c1-02",
+  "slug": "inverzija-posle-negativnih-priloga",
+  "level": "c1",
+  "order": 104,
+  "title": "Inversion after negative adverbials",
+  "titleSr": "Inverzija posle negativnih priloga",
+  "description": "Koristi formalnu inverziju posle never, rarely, not only, under no circumstances i sličnih izraza.",
+  "prerequisites": [
+    "c1-01"
+  ],
+  "tags": [
+    "Inverzija posle negativnih priloga",
+    "program"
+  ],
+  "grammarTopics": [
+    "inverzija-posle-negativnih-priloga"
+  ],
+  "sections": [
+    {
+      "type": "introduction",
+      "title": "Šta ćeš naučiti",
+      "body": [
+        "Koristi formalnu inverziju posle never, rarely, not only, under no circumstances i sličnih izraza."
+      ]
+    },
+    {
+      "type": "explanation",
+      "title": "Pravilo i značenje",
+      "body": [
+        "Kada restriktivni ili negativni izraz stoji na početku, pomoćni glagol dolazi ispred subjekta kao u pitanju."
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "Obrazac",
+      "formula": "Negative adverbial + auxiliary + S + V"
+    },
+    {
+      "type": "examples",
+      "title": "Primer u kontekstu",
+      "examples": [
+        {
+          "en": "Rarely have we seen such a rapid change.",
+          "sr": "Retko smo viđali tako brzu promenu."
+        }
+      ]
+    },
+    {
+      "type": "serbian-speaker-note",
+      "title": "Obrati pažnju",
+      "body": [
+        "Početno rarely pokreće inverziju pomoćnog glagola have i subjekta we."
+      ]
+    },
+    {
+      "type": "common-mistakes",
+      "title": "Česta greška",
+      "mistakes": [
+        {
+          "wrong": "Rarely we have seen such a change.",
+          "correct": "Rarely have we seen such a change.",
+          "explanation": "Početno rarely pokreće inverziju pomoćnog glagola have i subjekta we."
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "title": "Proveri razumevanje",
+      "questions": [
+        {
+          "id": "q1",
+          "prompt": "Izaberi pravilnu rečenicu.",
+          "options": [
+            "Rarely we have seen such a change.",
+            "Rarely have we seen such a change."
+          ],
+          "correctAnswer": "Rarely have we seen such a change.",
+          "explanation": "Početno rarely pokreće inverziju pomoćnog glagola have i subjekta we."
+        },
+        {
+          "id": "q2",
+          "prompt": "Koji obrazac pripada ovoj temi?",
+          "options": [
+            "Negative adverbial + auxiliary + S + V",
+            "Pogrešan obrazac: Rarely we have seen such a change."
+          ],
+          "correctAnswer": "Negative adverbial + auxiliary + S + V",
+          "explanation": "Za temu „Inverzija posle negativnih priloga” koristi se obrazac: Negative adverbial + auxiliary + S + V"
+        },
+        {
+          "id": "q3",
+          "prompt": "Koje objašnjenje pravila je tačno?",
+          "options": [
+            "Kada restriktivni ili negativni izraz stoji na početku, pomoćni glagol dolazi ispred subjekta kao u pitanju.",
+            "Ova konstrukcija se ne koristi u savremenom engleskom jeziku."
+          ],
+          "correctAnswer": "Kada restriktivni ili negativni izraz stoji na početku, pomoćni glagol dolazi ispred subjekta kao u pitanju.",
+          "explanation": "Kada restriktivni ili negativni izraz stoji na početku, pomoćni glagol dolazi ispred subjekta kao u pitanju."
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "title": "Zapamti",
+      "items": [
+        "Kada restriktivni ili negativni izraz stoji na početku, pomoćni glagol dolazi ispred subjekta kao u pitanju.",
+        "Negative adverbial + auxiliary + S + V"
+      ]
+    }
+  ],
+  "previousLesson": "c1-01",
+  "nextLesson": "c1-03",
+  "relatedWords": [],
+  "seo": {
+    "title": "Inverzija posle negativnih priloga — engleski C1",
+    "description": "Koristi formalnu inverziju posle never, rarely, not only, under no circumstances i sličnih izraza. Jasno objašnjenje na srpskom sa prirodnim primerom, čestom greškom"
+  },
+  "status": "published",
+  "review": {
+    "contentReviewed": true,
+    "reviewedBy": "Automatska sadržajna provera portala",
+    "reviewedAt": "2026-08-24"
+  }
+}

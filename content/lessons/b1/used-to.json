@@ -1,0 +1,125 @@
+{
+  "id": "b1-08",
+  "slug": "used-to",
+  "level": "b1",
+  "order": 70,
+  "title": "Used to",
+  "titleSr": "Prošle navike sa used to",
+  "description": "Opiši naviku ili stanje koje je postojalo ranije, ali više ne važi.",
+  "prerequisites": [
+    "b1-07"
+  ],
+  "tags": [
+    "Prošle navike sa used to",
+    "program"
+  ],
+  "grammarTopics": [
+    "used-to"
+  ],
+  "sections": [
+    {
+      "type": "introduction",
+      "title": "Šta ćeš naučiti",
+      "body": [
+        "Opiši naviku ili stanje koje je postojalo ranije, ali više ne važi."
+      ]
+    },
+    {
+      "type": "explanation",
+      "title": "Pravilo i značenje",
+      "body": [
+        "Used to + osnovni glagol govori o prošloj navici ili stanju koje se promenilo. U pitanju i negaciji standardno koristimo did + use to."
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "Obrazac",
+      "formula": "used to + V | didn't use to + V"
+    },
+    {
+      "type": "examples",
+      "title": "Primer u kontekstu",
+      "examples": [
+        {
+          "en": "I used to live near the river.",
+          "sr": "Nekada sam živeo/la blizu reke."
+        }
+      ]
+    },
+    {
+      "type": "serbian-speaker-note",
+      "title": "Obrati pažnju",
+      "body": [
+        "U potvrdnoj rečenici prošli oblik je used to, ne use to."
+      ]
+    },
+    {
+      "type": "common-mistakes",
+      "title": "Česta greška",
+      "mistakes": [
+        {
+          "wrong": "I use to live there when I was a child.",
+          "correct": "I used to live there when I was a child.",
+          "explanation": "U potvrdnoj rečenici prošli oblik je used to, ne use to."
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "title": "Proveri razumevanje",
+      "questions": [
+        {
+          "id": "q1",
+          "prompt": "Izaberi pravilnu rečenicu.",
+          "options": [
+            "I use to live there when I was a child.",
+            "I used to live there when I was a child."
+          ],
+          "correctAnswer": "I used to live there when I was a child.",
+          "explanation": "U potvrdnoj rečenici prošli oblik je used to, ne use to."
+        },
+        {
+          "id": "q2",
+          "prompt": "Koji obrazac pripada ovoj temi?",
+          "options": [
+            "used to + V | didn't use to + V",
+            "Pogrešan obrazac: I use to live there when I was a child."
+          ],
+          "correctAnswer": "used to + V | didn't use to + V",
+          "explanation": "Za temu „Prošle navike sa used to” koristi se obrazac: used to + V | didn't use to + V"
+        },
+        {
+          "id": "q3",
+          "prompt": "Koje objašnjenje pravila je tačno?",
+          "options": [
+            "Used to + osnovni glagol govori o prošloj navici ili stanju koje se promenilo. U pitanju i negaciji standardno koristimo did + use to.",
+            "Ova konstrukcija se ne koristi u savremenom engleskom jeziku."
+          ],
+          "correctAnswer": "Used to + osnovni glagol govori o prošloj navici ili stanju koje se promenilo. U pitanju i negaciji standardno koristimo did + use to.",
+          "explanation": "Used to + osnovni glagol govori o prošloj navici ili stanju koje se promenilo. U pitanju i negaciji standardno koristimo did + use to."
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "title": "Zapamti",
+      "items": [
+        "Used to + osnovni glagol govori o prošloj navici ili stanju koje se promenilo. U pitanju i negaciji standardno koristimo did + use to.",
+        "used to + V | didn't use to + V"
+      ]
+    }
+  ],
+  "previousLesson": "b1-07",
+  "nextLesson": "b1-09",
+  "relatedWords": [],
+  "seo": {
+    "title": "Prošle navike sa used to — engleski B1",
+    "description": "Opiši naviku ili stanje koje je postojalo ranije, ali više ne važi. Jasno objašnjenje na srpskom sa prirodnim primerom, čestom greškom i kratkom proverom znanja."
+  },
+  "status": "published",
+  "review": {
+    "contentReviewed": true,
+    "reviewedBy": "Automatska sadržajna provera portala",
+    "reviewedAt": "2026-08-24"
+  }
+}

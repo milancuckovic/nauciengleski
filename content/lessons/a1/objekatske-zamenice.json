@@ -1,0 +1,125 @@
+{
+  "id": "a1-12",
+  "slug": "objekatske-zamenice",
+  "level": "a1",
+  "order": 33,
+  "title": "Object pronouns",
+  "titleSr": "Objekatske zamenice",
+  "description": "Razlikuj I/me, he/him, she/her, we/us i they/them.",
+  "prerequisites": [
+    "a1-11"
+  ],
+  "tags": [
+    "Objekatske zamenice",
+    "program"
+  ],
+  "grammarTopics": [
+    "objekatske-zamenice"
+  ],
+  "sections": [
+    {
+      "type": "introduction",
+      "title": "Šta ćeš naučiti",
+      "body": [
+        "Razlikuj I/me, he/him, she/her, we/us i they/them."
+      ]
+    },
+    {
+      "type": "explanation",
+      "title": "Pravilo i značenje",
+      "body": [
+        "Posle glagola ili predloga koristi objekatski oblik zamenice."
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "Obrazac",
+      "formula": "verb/preposition + me/you/him/her/it/us/them"
+    },
+    {
+      "type": "examples",
+      "title": "Primer u kontekstu",
+      "examples": [
+        {
+          "en": "Can you help me?",
+          "sr": "Možeš li da mi pomogneš?"
+        }
+      ]
+    },
+    {
+      "type": "serbian-speaker-note",
+      "title": "Obrati pažnju",
+      "body": [
+        "Posle glagola help potreban je objekatski oblik me."
+      ]
+    },
+    {
+      "type": "common-mistakes",
+      "title": "Česta greška",
+      "mistakes": [
+        {
+          "wrong": "Can you help I?",
+          "correct": "Can you help me?",
+          "explanation": "Posle glagola help potreban je objekatski oblik me."
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "title": "Proveri razumevanje",
+      "questions": [
+        {
+          "id": "q1",
+          "prompt": "Izaberi pravilnu rečenicu.",
+          "options": [
+            "Can you help I?",
+            "Can you help me?"
+          ],
+          "correctAnswer": "Can you help me?",
+          "explanation": "Posle glagola help potreban je objekatski oblik me."
+        },
+        {
+          "id": "q2",
+          "prompt": "Koji obrazac pripada ovoj temi?",
+          "options": [
+            "verb/preposition + me/you/him/her/it/us/them",
+            "Pogrešan obrazac: Can you help I?"
+          ],
+          "correctAnswer": "verb/preposition + me/you/him/her/it/us/them",
+          "explanation": "Za temu „Objekatske zamenice” koristi se obrazac: verb/preposition + me/you/him/her/it/us/them"
+        },
+        {
+          "id": "q3",
+          "prompt": "Koje objašnjenje pravila je tačno?",
+          "options": [
+            "Posle glagola ili predloga koristi objekatski oblik zamenice.",
+            "Ova konstrukcija se ne koristi u savremenom engleskom jeziku."
+          ],
+          "correctAnswer": "Posle glagola ili predloga koristi objekatski oblik zamenice.",
+          "explanation": "Posle glagola ili predloga koristi objekatski oblik zamenice."
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "title": "Zapamti",
+      "items": [
+        "Posle glagola ili predloga koristi objekatski oblik zamenice.",
+        "verb/preposition + me/you/him/her/it/us/them"
+      ]
+    }
+  ],
+  "previousLesson": "a1-11",
+  "nextLesson": "a1-13",
+  "relatedWords": [],
+  "seo": {
+    "title": "Objekatske zamenice — engleski A1",
+    "description": "Razlikuj I/me, he/him, she/her, we/us i they/them. Jasno objašnjenje na srpskom sa prirodnim primerom, čestom greškom i kratkom proverom znanja."
+  },
+  "status": "published",
+  "review": {
+    "contentReviewed": true,
+    "reviewedBy": "Automatska sadržajna provera portala",
+    "reviewedAt": "2026-08-24"
+  }
+}

@@ -1,0 +1,125 @@
+{
+  "id": "c1-19",
+  "slug": "advanced-punctuation",
+  "level": "c1",
+  "order": 121,
+  "title": "Punctuation for complex ideas",
+  "titleSr": "Interpunkcija u složenim idejama",
+  "description": "Koristi dvotačku, tačku-zarez i crticu da pokažeš odnos ideja.",
+  "prerequisites": [
+    "c1-18"
+  ],
+  "tags": [
+    "Interpunkcija u složenim idejama",
+    "program"
+  ],
+  "grammarTopics": [
+    "advanced-punctuation"
+  ],
+  "sections": [
+    {
+      "type": "introduction",
+      "title": "Šta ćeš naučiti",
+      "body": [
+        "Koristi dvotačku, tačku-zarez i crticu da pokažeš odnos ideja."
+      ]
+    },
+    {
+      "type": "explanation",
+      "title": "Pravilo i značenje",
+      "body": [
+        "Tačka-zarez povezuje blisko povezane nezavisne rečenice; dvotačka najavljuje objašnjenje ili listu."
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "Obrazac",
+      "formula": "independent clause; related clause | statement: explanation"
+    },
+    {
+      "type": "examples",
+      "title": "Primer u kontekstu",
+      "examples": [
+        {
+          "en": "The evidence was limited; the conclusion remained tentative.",
+          "sr": "Dokazi su bili ograničeni; zaključak je ostao privremen."
+        }
+      ]
+    },
+    {
+      "type": "serbian-speaker-note",
+      "title": "Obrati pažnju",
+      "body": [
+        "Dve nezavisne rečenice ne treba spajati samo zarezom."
+      ]
+    },
+    {
+      "type": "common-mistakes",
+      "title": "Česta greška",
+      "mistakes": [
+        {
+          "wrong": "The evidence was limited, the conclusion remained tentative.",
+          "correct": "The evidence was limited; the conclusion remained tentative.",
+          "explanation": "Dve nezavisne rečenice ne treba spajati samo zarezom."
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "title": "Proveri razumevanje",
+      "questions": [
+        {
+          "id": "q1",
+          "prompt": "Izaberi pravilnu rečenicu.",
+          "options": [
+            "The evidence was limited, the conclusion remained tentative.",
+            "The evidence was limited; the conclusion remained tentative."
+          ],
+          "correctAnswer": "The evidence was limited; the conclusion remained tentative.",
+          "explanation": "Dve nezavisne rečenice ne treba spajati samo zarezom."
+        },
+        {
+          "id": "q2",
+          "prompt": "Koji obrazac pripada ovoj temi?",
+          "options": [
+            "independent clause; related clause | statement: explanation",
+            "Pogrešan obrazac: The evidence was limited, the conclusion remained tentative."
+          ],
+          "correctAnswer": "independent clause; related clause | statement: explanation",
+          "explanation": "Za temu „Interpunkcija u složenim idejama” koristi se obrazac: independent clause; related clause | statement: explanation"
+        },
+        {
+          "id": "q3",
+          "prompt": "Koje objašnjenje pravila je tačno?",
+          "options": [
+            "Tačka-zarez povezuje blisko povezane nezavisne rečenice; dvotačka najavljuje objašnjenje ili listu.",
+            "Ova konstrukcija se ne koristi u savremenom engleskom jeziku."
+          ],
+          "correctAnswer": "Tačka-zarez povezuje blisko povezane nezavisne rečenice; dvotačka najavljuje objašnjenje ili listu.",
+          "explanation": "Tačka-zarez povezuje blisko povezane nezavisne rečenice; dvotačka najavljuje objašnjenje ili listu."
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "title": "Zapamti",
+      "items": [
+        "Tačka-zarez povezuje blisko povezane nezavisne rečenice; dvotačka najavljuje objašnjenje ili listu.",
+        "independent clause; related clause | statement: explanation"
+      ]
+    }
+  ],
+  "previousLesson": "c1-18",
+  "nextLesson": "c1-20",
+  "relatedWords": [],
+  "seo": {
+    "title": "Interpunkcija u složenim idejama — engleski C1",
+    "description": "Koristi dvotačku, tačku-zarez i crticu da pokažeš odnos ideja. Jasno objašnjenje na srpskom sa prirodnim primerom, čestom greškom i kratkom proverom znanja."
+  },
+  "status": "published",
+  "review": {
+    "contentReviewed": true,
+    "reviewedBy": "Automatska sadržajna provera portala",
+    "reviewedAt": "2026-08-24"
+  }
+}

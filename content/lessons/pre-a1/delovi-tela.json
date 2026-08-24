@@ -1,0 +1,125 @@
+{
+  "id": "pre-a1-14",
+  "slug": "delovi-tela",
+  "level": "pre-a1",
+  "order": 14,
+  "title": "Parts of the body",
+  "titleSr": "Delovi tela",
+  "description": "Imenuj osnovne delove tela i opiši jednostavan problem.",
+  "prerequisites": [
+    "pre-a1-13"
+  ],
+  "tags": [
+    "Delovi tela",
+    "program"
+  ],
+  "grammarTopics": [
+    "delovi-tela"
+  ],
+  "sections": [
+    {
+      "type": "introduction",
+      "title": "Šta ćeš naučiti",
+      "body": [
+        "Imenuj osnovne delove tela i opiši jednostavan problem."
+      ]
+    },
+    {
+      "type": "explanation",
+      "title": "Pravilo i značenje",
+      "body": [
+        "Uz jedan deo koristi a/an, a uz više delova množinu; za bol možeš reći My ... hurts."
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "Obrazac",
+      "formula": "a + singular body part | plural + -s"
+    },
+    {
+      "type": "examples",
+      "title": "Primer u kontekstu",
+      "examples": [
+        {
+          "en": "My left hand hurts.",
+          "sr": "Boli me leva ruka."
+        }
+      ]
+    },
+    {
+      "type": "serbian-speaker-note",
+      "title": "Obrati pažnju",
+      "body": [
+        "Jednina hand u Present Simple dobija glagolski nastavak -s."
+      ]
+    },
+    {
+      "type": "common-mistakes",
+      "title": "Česta greška",
+      "mistakes": [
+        {
+          "wrong": "My left hand hurt.",
+          "correct": "My left hand hurts.",
+          "explanation": "Jednina hand u Present Simple dobija glagolski nastavak -s."
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "title": "Proveri razumevanje",
+      "questions": [
+        {
+          "id": "q1",
+          "prompt": "Izaberi pravilnu rečenicu.",
+          "options": [
+            "My left hand hurt.",
+            "My left hand hurts."
+          ],
+          "correctAnswer": "My left hand hurts.",
+          "explanation": "Jednina hand u Present Simple dobija glagolski nastavak -s."
+        },
+        {
+          "id": "q2",
+          "prompt": "Koji obrazac pripada ovoj temi?",
+          "options": [
+            "a + singular body part | plural + -s",
+            "Pogrešan obrazac: My left hand hurt."
+          ],
+          "correctAnswer": "a + singular body part | plural + -s",
+          "explanation": "Za temu „Delovi tela” koristi se obrazac: a + singular body part | plural + -s"
+        },
+        {
+          "id": "q3",
+          "prompt": "Koje objašnjenje pravila je tačno?",
+          "options": [
+            "Uz jedan deo koristi a/an, a uz više delova množinu; za bol možeš reći My ... hurts.",
+            "Ova konstrukcija se ne koristi u savremenom engleskom jeziku."
+          ],
+          "correctAnswer": "Uz jedan deo koristi a/an, a uz više delova množinu; za bol možeš reći My ... hurts.",
+          "explanation": "Uz jedan deo koristi a/an, a uz više delova množinu; za bol možeš reći My ... hurts."
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "title": "Zapamti",
+      "items": [
+        "Uz jedan deo koristi a/an, a uz više delova množinu; za bol možeš reći My ... hurts.",
+        "a + singular body part | plural + -s"
+      ]
+    }
+  ],
+  "previousLesson": "pre-a1-13",
+  "nextLesson": "pre-a1-15",
+  "relatedWords": [],
+  "seo": {
+    "title": "Delovi tela — engleski PRE-A1",
+    "description": "Imenuj osnovne delove tela i opiši jednostavan problem. Jasno objašnjenje na srpskom sa prirodnim primerom, čestom greškom i kratkom proverom znanja."
+  },
+  "status": "published",
+  "review": {
+    "contentReviewed": true,
+    "reviewedBy": "Automatska sadržajna provera portala",
+    "reviewedAt": "2026-08-24"
+  }
+}

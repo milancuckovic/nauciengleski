@@ -1,0 +1,125 @@
+{
+  "id": "a1-04",
+  "slug": "have-got",
+  "level": "a1",
+  "order": 25,
+  "title": "Have got",
+  "titleSr": "Glagol have got",
+  "description": "Govori o posedovanju, porodici i osobinama pomoću have got.",
+  "prerequisites": [
+    "a1-03"
+  ],
+  "tags": [
+    "Glagol have got",
+    "program"
+  ],
+  "grammarTopics": [
+    "have-got"
+  ],
+  "sections": [
+    {
+      "type": "introduction",
+      "title": "Šta ćeš naučiti",
+      "body": [
+        "Govori o posedovanju, porodici i osobinama pomoću have got."
+      ]
+    },
+    {
+      "type": "explanation",
+      "title": "Pravilo i značenje",
+      "body": [
+        "Uz I/you/we/they koristi have got, a uz he/she/it has got. U pitanju have/has dolazi ispred subjekta."
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "Obrazac",
+      "formula": "S + have/has got | Have/Has + S + got?"
+    },
+    {
+      "type": "examples",
+      "title": "Primer u kontekstu",
+      "examples": [
+        {
+          "en": "Has she got a car? — No, she hasn't.",
+          "sr": "Da li ona ima automobil? — Ne, nema."
+        }
+      ]
+    },
+    {
+      "type": "serbian-speaker-note",
+      "title": "Obrati pažnju",
+      "body": [
+        "Konstrukcija have got pravi pitanje bez pomoćnog do; ne mešamo dva obrasca."
+      ]
+    },
+    {
+      "type": "common-mistakes",
+      "title": "Česta greška",
+      "mistakes": [
+        {
+          "wrong": "Does she has got a car?",
+          "correct": "Has she got a car?",
+          "explanation": "Konstrukcija have got pravi pitanje bez pomoćnog do; ne mešamo dva obrasca."
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "title": "Proveri razumevanje",
+      "questions": [
+        {
+          "id": "q1",
+          "prompt": "Izaberi pravilnu rečenicu.",
+          "options": [
+            "Does she has got a car?",
+            "Has she got a car?"
+          ],
+          "correctAnswer": "Has she got a car?",
+          "explanation": "Konstrukcija have got pravi pitanje bez pomoćnog do; ne mešamo dva obrasca."
+        },
+        {
+          "id": "q2",
+          "prompt": "Koji obrazac pripada ovoj temi?",
+          "options": [
+            "S + have/has got | Have/Has + S + got?",
+            "Pogrešan obrazac: Does she has got a car?"
+          ],
+          "correctAnswer": "S + have/has got | Have/Has + S + got?",
+          "explanation": "Za temu „Glagol have got” koristi se obrazac: S + have/has got | Have/Has + S + got?"
+        },
+        {
+          "id": "q3",
+          "prompt": "Koje objašnjenje pravila je tačno?",
+          "options": [
+            "Uz I/you/we/they koristi have got, a uz he/she/it has got. U pitanju have/has dolazi ispred subjekta.",
+            "Ova konstrukcija se ne koristi u savremenom engleskom jeziku."
+          ],
+          "correctAnswer": "Uz I/you/we/they koristi have got, a uz he/she/it has got. U pitanju have/has dolazi ispred subjekta.",
+          "explanation": "Uz I/you/we/they koristi have got, a uz he/she/it has got. U pitanju have/has dolazi ispred subjekta."
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "title": "Zapamti",
+      "items": [
+        "Uz I/you/we/they koristi have got, a uz he/she/it has got. U pitanju have/has dolazi ispred subjekta.",
+        "S + have/has got | Have/Has + S + got?"
+      ]
+    }
+  ],
+  "previousLesson": "a1-03",
+  "nextLesson": "a1-05",
+  "relatedWords": [],
+  "seo": {
+    "title": "Glagol have got — engleski A1",
+    "description": "Govori o posedovanju, porodici i osobinama pomoću have got. Jasno objašnjenje na srpskom sa prirodnim primerom, čestom greškom i kratkom proverom znanja."
+  },
+  "status": "published",
+  "review": {
+    "contentReviewed": true,
+    "reviewedBy": "Automatska sadržajna provera portala",
+    "reviewedAt": "2026-08-24"
+  }
+}

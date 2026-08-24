@@ -1,0 +1,125 @@
+{
+  "id": "b2-16",
+  "slug": "quantifier-nuance",
+  "level": "b2",
+  "order": 98,
+  "title": "Advanced quantifiers",
+  "titleSr": "Nijanse količine",
+  "description": "Razlikuj few/a few, little/a little, fewer i less.",
+  "prerequisites": [
+    "b2-15"
+  ],
+  "tags": [
+    "Nijanse količine",
+    "program"
+  ],
+  "grammarTopics": [
+    "quantifier-nuance"
+  ],
+  "sections": [
+    {
+      "type": "introduction",
+      "title": "Šta ćeš naučiti",
+      "body": [
+        "Razlikuj few/a few, little/a little, fewer i less."
+      ]
+    },
+    {
+      "type": "explanation",
+      "title": "Pravilo i značenje",
+      "body": [
+        "Few/little naglašavaju nedovoljnost; a few/a little pozitivnu količinu; fewer ide uz brojivo, less uz nebrojivo."
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "Obrazac",
+      "formula": "few/fewer + countable | little/less + uncountable"
+    },
+    {
+      "type": "examples",
+      "title": "Primer u kontekstu",
+      "examples": [
+        {
+          "en": "We have a little time, so let's discuss it.",
+          "sr": "Imamo malo vremena, pa hajde da razgovaramo."
+        }
+      ]
+    },
+    {
+      "type": "serbian-speaker-note",
+      "title": "Obrati pažnju",
+      "body": [
+        "Time je ovde nebrojiva imenica, pa koristi a little."
+      ]
+    },
+    {
+      "type": "common-mistakes",
+      "title": "Česta greška",
+      "mistakes": [
+        {
+          "wrong": "We have a few time.",
+          "correct": "We have a little time.",
+          "explanation": "Time je ovde nebrojiva imenica, pa koristi a little."
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "title": "Proveri razumevanje",
+      "questions": [
+        {
+          "id": "q1",
+          "prompt": "Izaberi pravilnu rečenicu.",
+          "options": [
+            "We have a few time.",
+            "We have a little time."
+          ],
+          "correctAnswer": "We have a little time.",
+          "explanation": "Time je ovde nebrojiva imenica, pa koristi a little."
+        },
+        {
+          "id": "q2",
+          "prompt": "Koji obrazac pripada ovoj temi?",
+          "options": [
+            "few/fewer + countable | little/less + uncountable",
+            "Pogrešan obrazac: We have a few time."
+          ],
+          "correctAnswer": "few/fewer + countable | little/less + uncountable",
+          "explanation": "Za temu „Nijanse količine” koristi se obrazac: few/fewer + countable | little/less + uncountable"
+        },
+        {
+          "id": "q3",
+          "prompt": "Koje objašnjenje pravila je tačno?",
+          "options": [
+            "Few/little naglašavaju nedovoljnost; a few/a little pozitivnu količinu; fewer ide uz brojivo, less uz nebrojivo.",
+            "Ova konstrukcija se ne koristi u savremenom engleskom jeziku."
+          ],
+          "correctAnswer": "Few/little naglašavaju nedovoljnost; a few/a little pozitivnu količinu; fewer ide uz brojivo, less uz nebrojivo.",
+          "explanation": "Few/little naglašavaju nedovoljnost; a few/a little pozitivnu količinu; fewer ide uz brojivo, less uz nebrojivo."
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "title": "Zapamti",
+      "items": [
+        "Few/little naglašavaju nedovoljnost; a few/a little pozitivnu količinu; fewer ide uz brojivo, less uz nebrojivo.",
+        "few/fewer + countable | little/less + uncountable"
+      ]
+    }
+  ],
+  "previousLesson": "b2-15",
+  "nextLesson": "b2-17",
+  "relatedWords": [],
+  "seo": {
+    "title": "Nijanse količine — engleski B2",
+    "description": "Razlikuj few/a few, little/a little, fewer i less. Jasno objašnjenje na srpskom sa prirodnim primerom, čestom greškom i kratkom proverom znanja."
+  },
+  "status": "published",
+  "review": {
+    "contentReviewed": true,
+    "reviewedBy": "Automatska sadržajna provera portala",
+    "reviewedAt": "2026-08-24"
+  }
+}

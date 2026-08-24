@@ -1,0 +1,125 @@
+{
+  "id": "a2-11",
+  "slug": "present-perfect-uvod",
+  "level": "a2",
+  "order": 53,
+  "title": "Present Perfect basics",
+  "titleSr": "Uvod u Present Perfect",
+  "description": "Poveži prošlu radnju sa sadašnjim rezultatom.",
+  "prerequisites": [
+    "a2-10"
+  ],
+  "tags": [
+    "Uvod u Present Perfect",
+    "program"
+  ],
+  "grammarTopics": [
+    "present-perfect-uvod"
+  ],
+  "sections": [
+    {
+      "type": "introduction",
+      "title": "Šta ćeš naučiti",
+      "body": [
+        "Poveži prošlu radnju sa sadašnjim rezultatom."
+      ]
+    },
+    {
+      "type": "explanation",
+      "title": "Pravilo i značenje",
+      "body": [
+        "Koristi have/has i past participle kada je važan sadašnji rezultat, a vreme nije završeno ili navedeno."
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "Obrazac",
+      "formula": "S + have/has + past participle"
+    },
+    {
+      "type": "examples",
+      "title": "Primer u kontekstu",
+      "examples": [
+        {
+          "en": "I've lost my keys, so I can't get in.",
+          "sr": "Izgubio/la sam ključeve, pa ne mogu da uđem."
+        }
+      ]
+    },
+    {
+      "type": "serbian-speaker-note",
+      "title": "Obrati pažnju",
+      "body": [
+        "Uz završeno vreme yesterday koristi Past Simple."
+      ]
+    },
+    {
+      "type": "common-mistakes",
+      "title": "Česta greška",
+      "mistakes": [
+        {
+          "wrong": "I have lost my keys yesterday.",
+          "correct": "I lost my keys yesterday.",
+          "explanation": "Uz završeno vreme yesterday koristi Past Simple."
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "title": "Proveri razumevanje",
+      "questions": [
+        {
+          "id": "q1",
+          "prompt": "Izaberi pravilnu rečenicu.",
+          "options": [
+            "I have lost my keys yesterday.",
+            "I lost my keys yesterday."
+          ],
+          "correctAnswer": "I lost my keys yesterday.",
+          "explanation": "Uz završeno vreme yesterday koristi Past Simple."
+        },
+        {
+          "id": "q2",
+          "prompt": "Koji obrazac pripada ovoj temi?",
+          "options": [
+            "S + have/has + past participle",
+            "Pogrešan obrazac: I have lost my keys yesterday."
+          ],
+          "correctAnswer": "S + have/has + past participle",
+          "explanation": "Za temu „Uvod u Present Perfect” koristi se obrazac: S + have/has + past participle"
+        },
+        {
+          "id": "q3",
+          "prompt": "Koje objašnjenje pravila je tačno?",
+          "options": [
+            "Koristi have/has i past participle kada je važan sadašnji rezultat, a vreme nije završeno ili navedeno.",
+            "Ova konstrukcija se ne koristi u savremenom engleskom jeziku."
+          ],
+          "correctAnswer": "Koristi have/has i past participle kada je važan sadašnji rezultat, a vreme nije završeno ili navedeno.",
+          "explanation": "Koristi have/has i past participle kada je važan sadašnji rezultat, a vreme nije završeno ili navedeno."
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "title": "Zapamti",
+      "items": [
+        "Koristi have/has i past participle kada je važan sadašnji rezultat, a vreme nije završeno ili navedeno.",
+        "S + have/has + past participle"
+      ]
+    }
+  ],
+  "previousLesson": "a2-10",
+  "nextLesson": "a2-12",
+  "relatedWords": [],
+  "seo": {
+    "title": "Uvod u Present Perfect — engleski A2",
+    "description": "Poveži prošlu radnju sa sadašnjim rezultatom. Jasno objašnjenje na srpskom sa prirodnim primerom, čestom greškom i kratkom proverom znanja."
+  },
+  "status": "published",
+  "review": {
+    "contentReviewed": true,
+    "reviewedBy": "Automatska sadržajna provera portala",
+    "reviewedAt": "2026-08-24"
+  }
+}

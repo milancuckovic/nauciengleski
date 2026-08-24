@@ -1,0 +1,125 @@
+{
+  "id": "b2-18",
+  "slug": "relative-prepositions",
+  "level": "b2",
+  "order": 100,
+  "title": "Prepositions in relative clauses",
+  "titleSr": "Predlozi u odnosnim rečenicama",
+  "description": "Biraj formalni whom/which ili prirodniji predlog na kraju.",
+  "prerequisites": [
+    "b2-17"
+  ],
+  "tags": [
+    "Predlozi u odnosnim rečenicama",
+    "program"
+  ],
+  "grammarTopics": [
+    "relative-prepositions"
+  ],
+  "sections": [
+    {
+      "type": "introduction",
+      "title": "Šta ćeš naučiti",
+      "body": [
+        "Biraj formalni whom/which ili prirodniji predlog na kraju."
+      ]
+    },
+    {
+      "type": "explanation",
+      "title": "Pravilo i značenje",
+      "body": [
+        "U formalnom stilu predlog može stajati ispred whom/which; u razgovoru često ostaje na kraju."
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "Obrazac",
+      "formula": "preposition + whom/which | who/which ... preposition"
+    },
+    {
+      "type": "examples",
+      "title": "Primer u kontekstu",
+      "examples": [
+        {
+          "en": "The colleague with whom I worked was excellent.",
+          "sr": "Kolega sa kojim sam radio bio je odličan."
+        }
+      ]
+    },
+    {
+      "type": "serbian-speaker-note",
+      "title": "Obrati pažnju",
+      "body": [
+        "Posle formalno postavljenog predloga koristi whom za osobu."
+      ]
+    },
+    {
+      "type": "common-mistakes",
+      "title": "Česta greška",
+      "mistakes": [
+        {
+          "wrong": "The colleague with who I worked was excellent.",
+          "correct": "The colleague with whom I worked was excellent.",
+          "explanation": "Posle formalno postavljenog predloga koristi whom za osobu."
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "title": "Proveri razumevanje",
+      "questions": [
+        {
+          "id": "q1",
+          "prompt": "Izaberi pravilnu rečenicu.",
+          "options": [
+            "The colleague with who I worked was excellent.",
+            "The colleague with whom I worked was excellent."
+          ],
+          "correctAnswer": "The colleague with whom I worked was excellent.",
+          "explanation": "Posle formalno postavljenog predloga koristi whom za osobu."
+        },
+        {
+          "id": "q2",
+          "prompt": "Koji obrazac pripada ovoj temi?",
+          "options": [
+            "preposition + whom/which | who/which ... preposition",
+            "Pogrešan obrazac: The colleague with who I worked was excellent."
+          ],
+          "correctAnswer": "preposition + whom/which | who/which ... preposition",
+          "explanation": "Za temu „Predlozi u odnosnim rečenicama” koristi se obrazac: preposition + whom/which | who/which ... preposition"
+        },
+        {
+          "id": "q3",
+          "prompt": "Koje objašnjenje pravila je tačno?",
+          "options": [
+            "U formalnom stilu predlog može stajati ispred whom/which; u razgovoru često ostaje na kraju.",
+            "Ova konstrukcija se ne koristi u savremenom engleskom jeziku."
+          ],
+          "correctAnswer": "U formalnom stilu predlog može stajati ispred whom/which; u razgovoru često ostaje na kraju.",
+          "explanation": "U formalnom stilu predlog može stajati ispred whom/which; u razgovoru često ostaje na kraju."
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "title": "Zapamti",
+      "items": [
+        "U formalnom stilu predlog može stajati ispred whom/which; u razgovoru često ostaje na kraju.",
+        "preposition + whom/which | who/which ... preposition"
+      ]
+    }
+  ],
+  "previousLesson": "b2-17",
+  "nextLesson": "b2-19",
+  "relatedWords": [],
+  "seo": {
+    "title": "Predlozi u odnosnim rečenicama — engleski B2",
+    "description": "Biraj formalni whom/which ili prirodniji predlog na kraju. Jasno objašnjenje na srpskom sa prirodnim primerom, čestom greškom i kratkom proverom znanja."
+  },
+  "status": "published",
+  "review": {
+    "contentReviewed": true,
+    "reviewedBy": "Automatska sadržajna provera portala",
+    "reviewedAt": "2026-08-24"
+  }
+}

@@ -1,0 +1,125 @@
+{
+  "id": "b1-17",
+  "slug": "conditionals-review",
+  "level": "b1",
+  "order": 79,
+  "title": "Conditionals review",
+  "titleSr": "Pregled kondicionala",
+  "description": "Biraj kondicional prema tome da li govoriš o činjenici, mogućnosti ili zamišljenoj situaciji.",
+  "prerequisites": [
+    "b1-16"
+  ],
+  "tags": [
+    "Pregled kondicionala",
+    "program"
+  ],
+  "grammarTopics": [
+    "conditionals-review"
+  ],
+  "sections": [
+    {
+      "type": "introduction",
+      "title": "Šta ćeš naučiti",
+      "body": [
+        "Biraj kondicional prema tome da li govoriš o činjenici, mogućnosti ili zamišljenoj situaciji."
+      ]
+    },
+    {
+      "type": "explanation",
+      "title": "Pravilo i značenje",
+      "body": [
+        "Zero opisuje pravilo, first realnu buduću mogućnost, a second nerealnu sadašnjost/budućnost."
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "Obrazac",
+      "formula": "if + present/past → present/will/would"
+    },
+    {
+      "type": "examples",
+      "title": "Primer u kontekstu",
+      "examples": [
+        {
+          "en": "If I had more time, I would exercise more.",
+          "sr": "Da imam više vremena, više bih vežbao/la."
+        }
+      ]
+    },
+    {
+      "type": "serbian-speaker-note",
+      "title": "Obrati pažnju",
+      "body": [
+        "Second Conditional koristi past u if klauzi i would u rezultatu."
+      ]
+    },
+    {
+      "type": "common-mistakes",
+      "title": "Česta greška",
+      "mistakes": [
+        {
+          "wrong": "If I would have more time, I exercised more.",
+          "correct": "If I had more time, I would exercise more.",
+          "explanation": "Second Conditional koristi past u if klauzi i would u rezultatu."
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "title": "Proveri razumevanje",
+      "questions": [
+        {
+          "id": "q1",
+          "prompt": "Izaberi pravilnu rečenicu.",
+          "options": [
+            "If I would have more time, I exercised more.",
+            "If I had more time, I would exercise more."
+          ],
+          "correctAnswer": "If I had more time, I would exercise more.",
+          "explanation": "Second Conditional koristi past u if klauzi i would u rezultatu."
+        },
+        {
+          "id": "q2",
+          "prompt": "Koji obrazac pripada ovoj temi?",
+          "options": [
+            "if + present/past → present/will/would",
+            "Pogrešan obrazac: If I would have more time, I exercised more."
+          ],
+          "correctAnswer": "if + present/past → present/will/would",
+          "explanation": "Za temu „Pregled kondicionala” koristi se obrazac: if + present/past → present/will/would"
+        },
+        {
+          "id": "q3",
+          "prompt": "Koje objašnjenje pravila je tačno?",
+          "options": [
+            "Zero opisuje pravilo, first realnu buduću mogućnost, a second nerealnu sadašnjost/budućnost.",
+            "Ova konstrukcija se ne koristi u savremenom engleskom jeziku."
+          ],
+          "correctAnswer": "Zero opisuje pravilo, first realnu buduću mogućnost, a second nerealnu sadašnjost/budućnost.",
+          "explanation": "Zero opisuje pravilo, first realnu buduću mogućnost, a second nerealnu sadašnjost/budućnost."
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "title": "Zapamti",
+      "items": [
+        "Zero opisuje pravilo, first realnu buduću mogućnost, a second nerealnu sadašnjost/budućnost.",
+        "if + present/past → present/will/would"
+      ]
+    }
+  ],
+  "previousLesson": "b1-16",
+  "nextLesson": "b1-18",
+  "relatedWords": [],
+  "seo": {
+    "title": "Pregled kondicionala — engleski B1",
+    "description": "Biraj kondicional prema tome da li govoriš o činjenici, mogućnosti ili zamišljenoj situaciji. Jasno objašnjenje na srpskom sa prirodnim primerom, čestom greškom i kr"
+  },
+  "status": "published",
+  "review": {
+    "contentReviewed": true,
+    "reviewedBy": "Automatska sadržajna provera portala",
+    "reviewedAt": "2026-08-24"
+  }
+}

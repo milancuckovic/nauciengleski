@@ -1,0 +1,873 @@
+{
+  "version": 1,
+  "updatedAt": "2026-08-24",
+  "note": "Gramatički program je raspoređen kroz CEFR lekcije; posebni referentni članci dopunjuju poređenja koja prelaze jedan nivo.",
+  "levels": {
+    "pre-a1": [
+      {
+        "slug": "pozdravi-i-predstavljanje",
+        "title": "Pozdravi i predstavljanje",
+        "lessonHref": "/nivoi/pre-a1/pozdravi-i-predstavljanje/",
+        "status": "published"
+      },
+      {
+        "slug": "engleski-alfabet",
+        "title": "Engleski alfabet",
+        "lessonHref": "/nivoi/pre-a1/engleski-alfabet/",
+        "status": "published"
+      },
+      {
+        "slug": "brojevi-od-0-do-100",
+        "title": "Brojevi od 0 do 100",
+        "lessonHref": "/nivoi/pre-a1/brojevi-od-0-do-100/",
+        "status": "published"
+      },
+      {
+        "slug": "predmeti-u-ucionici",
+        "title": "Predmeti u učionici",
+        "lessonHref": "/nivoi/pre-a1/predmeti-u-ucionici/",
+        "status": "published"
+      },
+      {
+        "slug": "porodica",
+        "title": "Moja porodica",
+        "lessonHref": "/nivoi/pre-a1/porodica/",
+        "status": "published"
+      },
+      {
+        "slug": "boje-i-oblici",
+        "title": "Boje i oblici",
+        "lessonHref": "/nivoi/pre-a1/boje-i-oblici/",
+        "status": "published"
+      },
+      {
+        "slug": "dani-i-delovi-dana",
+        "title": "Dani i delovi dana",
+        "lessonHref": "/nivoi/pre-a1/dani-i-delovi-dana/",
+        "status": "published"
+      },
+      {
+        "slug": "koliko-je-sati",
+        "title": "Koliko je sati?",
+        "lessonHref": "/nivoi/pre-a1/koliko-je-sati/",
+        "status": "published"
+      },
+      {
+        "slug": "hrana-i-pice",
+        "title": "Hrana i piće",
+        "lessonHref": "/nivoi/pre-a1/hrana-i-pice/",
+        "status": "published"
+      },
+      {
+        "slug": "stvari-u-kuci",
+        "title": "Stvari u kući",
+        "lessonHref": "/nivoi/pre-a1/stvari-u-kuci/",
+        "status": "published"
+      },
+      {
+        "slug": "osnovna-uputstva",
+        "title": "Osnovna uputstva",
+        "lessonHref": "/nivoi/pre-a1/osnovna-uputstva/",
+        "status": "published"
+      },
+      {
+        "slug": "licni-podaci",
+        "title": "Lični podaci",
+        "lessonHref": "/nivoi/pre-a1/licni-podaci/",
+        "status": "published"
+      },
+      {
+        "slug": "zemlje-i-nacionalnosti",
+        "title": "Zemlje i nacionalnosti",
+        "lessonHref": "/nivoi/pre-a1/zemlje-i-nacionalnosti/",
+        "status": "published"
+      },
+      {
+        "slug": "delovi-tela",
+        "title": "Delovi tela",
+        "lessonHref": "/nivoi/pre-a1/delovi-tela/",
+        "status": "published"
+      },
+      {
+        "slug": "odeca",
+        "title": "Odeća",
+        "lessonHref": "/nivoi/pre-a1/odeca/",
+        "status": "published"
+      },
+      {
+        "slug": "vreme-napolju",
+        "title": "Osnovni izrazi za vreme",
+        "lessonHref": "/nivoi/pre-a1/vreme-napolju/",
+        "status": "published"
+      },
+      {
+        "slug": "zivotinje",
+        "title": "Životinje",
+        "lessonHref": "/nivoi/pre-a1/zivotinje/",
+        "status": "published"
+      },
+      {
+        "slug": "prevoz",
+        "title": "Prevoz",
+        "lessonHref": "/nivoi/pre-a1/prevoz/",
+        "status": "published"
+      },
+      {
+        "slug": "mesta-u-gradu",
+        "title": "Mesta u gradu",
+        "lessonHref": "/nivoi/pre-a1/mesta-u-gradu/",
+        "status": "published"
+      },
+      {
+        "slug": "svakodnevna-rutina",
+        "title": "Moja dnevna rutina",
+        "lessonHref": "/nivoi/pre-a1/svakodnevna-rutina/",
+        "status": "published"
+      },
+      {
+        "slug": "osnovna-pitanja",
+        "title": "Osnovne upitne reči",
+        "lessonHref": "/nivoi/pre-a1/osnovna-pitanja/",
+        "status": "published"
+      }
+    ],
+    "a1": [
+      {
+        "slug": "clanovi-a-an-the",
+        "title": "Članovi a, an i the",
+        "lessonHref": "/nivoi/a1/clanovi-a-an-the/",
+        "status": "published"
+      },
+      {
+        "slug": "glagol-to-be",
+        "title": "Glagol to be",
+        "lessonHref": "/nivoi/a1/glagol-to-be/",
+        "status": "published"
+      },
+      {
+        "slug": "licne-i-prisvojne-zamenice",
+        "title": "Lične i prisvojne reči",
+        "lessonHref": "/nivoi/a1/licne-i-prisvojne-zamenice/",
+        "status": "published"
+      },
+      {
+        "slug": "have-got",
+        "title": "Glagol have got",
+        "lessonHref": "/nivoi/a1/have-got/",
+        "status": "published"
+      },
+      {
+        "slug": "present-simple",
+        "title": "Present Simple vreme",
+        "lessonHref": "/nivoi/a1/present-simple/",
+        "status": "published"
+      },
+      {
+        "slug": "pitanja-sa-do",
+        "title": "Pitanja sa pomoćnim do",
+        "lessonHref": "/nivoi/a1/pitanja-sa-do/",
+        "status": "published"
+      },
+      {
+        "slug": "there-is-there-are",
+        "title": "There is i there are",
+        "lessonHref": "/nivoi/a1/there-is-there-are/",
+        "status": "published"
+      },
+      {
+        "slug": "mnozina-imenica",
+        "title": "Množina imenica",
+        "lessonHref": "/nivoi/a1/mnozina-imenica/",
+        "status": "published"
+      },
+      {
+        "slug": "can-i-cant",
+        "title": "Modalni glagol can",
+        "lessonHref": "/nivoi/a1/can-i-cant/",
+        "status": "published"
+      },
+      {
+        "slug": "brojive-i-nebrojive-imenice",
+        "title": "Brojive i nebrojive imenice",
+        "lessonHref": "/nivoi/a1/brojive-i-nebrojive-imenice/",
+        "status": "published"
+      },
+      {
+        "slug": "predlozi-mesta",
+        "title": "Predlozi mesta",
+        "lessonHref": "/nivoi/a1/predlozi-mesta/",
+        "status": "published"
+      },
+      {
+        "slug": "objekatske-zamenice",
+        "title": "Objekatske zamenice",
+        "lessonHref": "/nivoi/a1/objekatske-zamenice/",
+        "status": "published"
+      },
+      {
+        "slug": "prisvojno-s",
+        "title": "Prisvojno 's",
+        "lessonHref": "/nivoi/a1/prisvojno-s/",
+        "status": "published"
+      },
+      {
+        "slug": "imperativ",
+        "title": "Imperativ",
+        "lessonHref": "/nivoi/a1/imperativ/",
+        "status": "published"
+      },
+      {
+        "slug": "prilozi-ucestalosti",
+        "title": "Prilozi učestalosti",
+        "lessonHref": "/nivoi/a1/prilozi-ucestalosti/",
+        "status": "published"
+      },
+      {
+        "slug": "present-continuous-sada",
+        "title": "Present Continuous za radnju sada",
+        "lessonHref": "/nivoi/a1/present-continuous-sada/",
+        "status": "published"
+      },
+      {
+        "slug": "like-plus-ing",
+        "title": "Like + glagol na -ing",
+        "lessonHref": "/nivoi/a1/like-plus-ing/",
+        "status": "published"
+      },
+      {
+        "slug": "past-simple-be",
+        "title": "Prošlo vreme glagola be",
+        "lessonHref": "/nivoi/a1/past-simple-be/",
+        "status": "published"
+      },
+      {
+        "slug": "predlozi-vremena",
+        "title": "Predlozi vremena",
+        "lessonHref": "/nivoi/a1/predlozi-vremena/",
+        "status": "published"
+      },
+      {
+        "slug": "wh-pitanja",
+        "title": "Wh- pitanja",
+        "lessonHref": "/nivoi/a1/wh-pitanja/",
+        "status": "published"
+      },
+      {
+        "slug": "pokazne-zamenice",
+        "title": "This, that, these, those",
+        "lessonHref": "/nivoi/a1/pokazne-zamenice/",
+        "status": "published"
+      }
+    ],
+    "a2": [
+      {
+        "slug": "past-simple",
+        "title": "Past Simple vreme",
+        "lessonHref": "/nivoi/a2/past-simple/",
+        "status": "published"
+      },
+      {
+        "slug": "past-continuous",
+        "title": "Past Continuous vreme",
+        "lessonHref": "/nivoi/a2/past-continuous/",
+        "status": "published"
+      },
+      {
+        "slug": "going-to-planovi",
+        "title": "Planovi sa going to",
+        "lessonHref": "/nivoi/a2/going-to-planovi/",
+        "status": "published"
+      },
+      {
+        "slug": "will-odluke-i-predvidjanja",
+        "title": "Will za odluke i predviđanja",
+        "lessonHref": "/nivoi/a2/will-odluke-i-predvidjanja/",
+        "status": "published"
+      },
+      {
+        "slug": "komparativ-i-superlativ",
+        "title": "Komparativ i superlativ",
+        "lessonHref": "/nivoi/a2/komparativ-i-superlativ/",
+        "status": "published"
+      },
+      {
+        "slug": "some-any-much-many",
+        "title": "Some, any, much i many",
+        "lessonHref": "/nivoi/a2/some-any-much-many/",
+        "status": "published"
+      },
+      {
+        "slug": "present-continuous-za-dogovor",
+        "title": "Present Continuous za dogovor",
+        "lessonHref": "/nivoi/a2/present-continuous-za-dogovor/",
+        "status": "published"
+      },
+      {
+        "slug": "should-must-have-to",
+        "title": "Should, must i have to",
+        "lessonHref": "/nivoi/a2/should-must-have-to/",
+        "status": "published"
+      },
+      {
+        "slug": "first-conditional",
+        "title": "Prvi kondicional",
+        "lessonHref": "/nivoi/a2/first-conditional/",
+        "status": "published"
+      },
+      {
+        "slug": "gerund-i-infinitiv-osnove",
+        "title": "Osnove gerunda i infinitiva",
+        "lessonHref": "/nivoi/a2/gerund-i-infinitiv-osnove/",
+        "status": "published"
+      },
+      {
+        "slug": "present-perfect-uvod",
+        "title": "Uvod u Present Perfect",
+        "lessonHref": "/nivoi/a2/present-perfect-uvod/",
+        "status": "published"
+      },
+      {
+        "slug": "since-i-for",
+        "title": "Since i for",
+        "lessonHref": "/nivoi/a2/since-i-for/",
+        "status": "published"
+      },
+      {
+        "slug": "zero-conditional",
+        "title": "Nulti kondicional",
+        "lessonHref": "/nivoi/a2/zero-conditional/",
+        "status": "published"
+      },
+      {
+        "slug": "who-i-which",
+        "title": "Who i which u opisima",
+        "lessonHref": "/nivoi/a2/who-i-which/",
+        "status": "published"
+      },
+      {
+        "slug": "present-passive",
+        "title": "Pasiv u sadašnjem vremenu",
+        "lessonHref": "/nivoi/a2/present-passive/",
+        "status": "published"
+      },
+      {
+        "slug": "infinitiv-namere",
+        "title": "Infinitiv za nameru",
+        "lessonHref": "/nivoi/a2/infinitiv-namere/",
+        "status": "published"
+      },
+      {
+        "slug": "too-i-enough",
+        "title": "Too i enough",
+        "lessonHref": "/nivoi/a2/too-i-enough/",
+        "status": "published"
+      },
+      {
+        "slug": "so-i-such",
+        "title": "So i such",
+        "lessonHref": "/nivoi/a2/so-i-such/",
+        "status": "published"
+      },
+      {
+        "slug": "povratne-zamenice",
+        "title": "Povratne zamenice",
+        "lessonHref": "/nivoi/a2/povratne-zamenice/",
+        "status": "published"
+      },
+      {
+        "slug": "ljubazna-indirektna-pitanja",
+        "title": "Ljubazna indirektna pitanja",
+        "lessonHref": "/nivoi/a2/ljubazna-indirektna-pitanja/",
+        "status": "published"
+      }
+    ],
+    "b1": [
+      {
+        "slug": "present-perfect-ili-past-simple",
+        "title": "Present Perfect ili Past Simple?",
+        "lessonHref": "/nivoi/b1/present-perfect-ili-past-simple/",
+        "status": "published"
+      },
+      {
+        "slug": "present-simple-i-continuous",
+        "title": "Present Simple i Continuous",
+        "lessonHref": "/nivoi/b1/present-simple-i-continuous/",
+        "status": "published"
+      },
+      {
+        "slug": "relative-clauses",
+        "title": "Odnosne rečenice",
+        "lessonHref": "/nivoi/b1/relative-clauses/",
+        "status": "published"
+      },
+      {
+        "slug": "second-conditional",
+        "title": "Drugi kondicional",
+        "lessonHref": "/nivoi/b1/second-conditional/",
+        "status": "published"
+      },
+      {
+        "slug": "pasiv-osnove",
+        "title": "Osnove pasiva",
+        "lessonHref": "/nivoi/b1/pasiv-osnove/",
+        "status": "published"
+      },
+      {
+        "slug": "reported-speech-osnove",
+        "title": "Osnove indirektnog govora",
+        "lessonHref": "/nivoi/b1/reported-speech-osnove/",
+        "status": "published"
+      },
+      {
+        "slug": "modalni-glagoli-zakljucivanja",
+        "title": "Modalni glagoli zaključivanja",
+        "lessonHref": "/nivoi/b1/modalni-glagoli-zakljucivanja/",
+        "status": "published"
+      },
+      {
+        "slug": "used-to",
+        "title": "Prošle navike sa used to",
+        "lessonHref": "/nivoi/b1/used-to/",
+        "status": "published"
+      },
+      {
+        "slug": "gerund-i-infinitiv-promena-znacenja",
+        "title": "Gerund i infinitiv: promena značenja",
+        "lessonHref": "/nivoi/b1/gerund-i-infinitiv-promena-znacenja/",
+        "status": "published"
+      },
+      {
+        "slug": "phrasal-verbs-osnove",
+        "title": "Osnovni frazalni glagoli",
+        "lessonHref": "/nivoi/b1/phrasal-verbs-osnove/",
+        "status": "published"
+      },
+      {
+        "slug": "future-continuous",
+        "title": "Future Continuous",
+        "lessonHref": "/nivoi/b1/future-continuous/",
+        "status": "published"
+      },
+      {
+        "slug": "past-perfect",
+        "title": "Past Perfect",
+        "lessonHref": "/nivoi/b1/past-perfect/",
+        "status": "published"
+      },
+      {
+        "slug": "pasiv-kroz-vremena",
+        "title": "Pasiv kroz vremena",
+        "lessonHref": "/nivoi/b1/pasiv-kroz-vremena/",
+        "status": "published"
+      },
+      {
+        "slug": "reported-questions",
+        "title": "Indirektno prenošenje pitanja",
+        "lessonHref": "/nivoi/b1/reported-questions/",
+        "status": "published"
+      },
+      {
+        "slug": "non-defining-relative",
+        "title": "Dopunske odnosne rečenice",
+        "lessonHref": "/nivoi/b1/non-defining-relative/",
+        "status": "published"
+      },
+      {
+        "slug": "obaveza-u-proslosti",
+        "title": "Obaveza u prošlosti",
+        "lessonHref": "/nivoi/b1/obaveza-u-proslosti/",
+        "status": "published"
+      },
+      {
+        "slug": "conditionals-review",
+        "title": "Pregled kondicionala",
+        "lessonHref": "/nivoi/b1/conditionals-review/",
+        "status": "published"
+      },
+      {
+        "slug": "narrative-tenses",
+        "title": "Vremena u pripovedanju",
+        "lessonHref": "/nivoi/b1/narrative-tenses/",
+        "status": "published"
+      },
+      {
+        "slug": "generic-articles",
+        "title": "Članovi u opštem značenju",
+        "lessonHref": "/nivoi/b1/generic-articles/",
+        "status": "published"
+      },
+      {
+        "slug": "linkers-contrast",
+        "title": "Veznici suprotnosti",
+        "lessonHref": "/nivoi/b1/linkers-contrast/",
+        "status": "published"
+      }
+    ],
+    "b2": [
+      {
+        "slug": "third-conditional",
+        "title": "Treći kondicional",
+        "lessonHref": "/nivoi/b2/third-conditional/",
+        "status": "published"
+      },
+      {
+        "slug": "mixed-conditionals",
+        "title": "Mešoviti kondicionali",
+        "lessonHref": "/nivoi/b2/mixed-conditionals/",
+        "status": "published"
+      },
+      {
+        "slug": "napredni-pasiv",
+        "title": "Napredne pasivne konstrukcije",
+        "lessonHref": "/nivoi/b2/napredni-pasiv/",
+        "status": "published"
+      },
+      {
+        "slug": "reported-speech-napredno",
+        "title": "Napredni indirektni govor",
+        "lessonHref": "/nivoi/b2/reported-speech-napredno/",
+        "status": "published"
+      },
+      {
+        "slug": "wish-if-only",
+        "title": "Wish i if only",
+        "lessonHref": "/nivoi/b2/wish-if-only/",
+        "status": "published"
+      },
+      {
+        "slug": "modalni-glagoli-u-proslosti",
+        "title": "Modalni glagoli za prošlost",
+        "lessonHref": "/nivoi/b2/modalni-glagoli-u-proslosti/",
+        "status": "published"
+      },
+      {
+        "slug": "participle-clauses",
+        "title": "Participijalne rečenice",
+        "lessonHref": "/nivoi/b2/participle-clauses/",
+        "status": "published"
+      },
+      {
+        "slug": "clanovi-napredna-upotreba",
+        "title": "Napredna upotreba članova",
+        "lessonHref": "/nivoi/b2/clanovi-napredna-upotreba/",
+        "status": "published"
+      },
+      {
+        "slug": "causative-have",
+        "title": "Kauzativ have something done",
+        "lessonHref": "/nivoi/b2/causative-have/",
+        "status": "published"
+      },
+      {
+        "slug": "cleft-sentences",
+        "title": "Rascepljene rečenice za naglašavanje",
+        "lessonHref": "/nivoi/b2/cleft-sentences/",
+        "status": "published"
+      },
+      {
+        "slug": "future-perfect",
+        "title": "Future Perfect",
+        "lessonHref": "/nivoi/b2/future-perfect/",
+        "status": "published"
+      },
+      {
+        "slug": "reporting-verb-patterns",
+        "title": "Obrasci uz glagole izveštavanja",
+        "lessonHref": "/nivoi/b2/reporting-verb-patterns/",
+        "status": "published"
+      },
+      {
+        "slug": "reduced-relative-clauses",
+        "title": "Skraćene odnosne rečenice",
+        "lessonHref": "/nivoi/b2/reduced-relative-clauses/",
+        "status": "published"
+      },
+      {
+        "slug": "advanced-gerund-infinitive",
+        "title": "Napredni gerund i infinitiv",
+        "lessonHref": "/nivoi/b2/advanced-gerund-infinitive/",
+        "status": "published"
+      },
+      {
+        "slug": "discourse-markers",
+        "title": "Diskursni markeri",
+        "lessonHref": "/nivoi/b2/discourse-markers/",
+        "status": "published"
+      },
+      {
+        "slug": "quantifier-nuance",
+        "title": "Nijanse količine",
+        "lessonHref": "/nivoi/b2/quantifier-nuance/",
+        "status": "published"
+      },
+      {
+        "slug": "unreal-past",
+        "title": "Nestvarna prošlost za sadašnjost",
+        "lessonHref": "/nivoi/b2/unreal-past/",
+        "status": "published"
+      },
+      {
+        "slug": "relative-prepositions",
+        "title": "Predlozi u odnosnim rečenicama",
+        "lessonHref": "/nivoi/b2/relative-prepositions/",
+        "status": "published"
+      },
+      {
+        "slug": "dependent-prepositions",
+        "title": "Predlozi vezani za reči",
+        "lessonHref": "/nivoi/b2/dependent-prepositions/",
+        "status": "published"
+      },
+      {
+        "slug": "noun-compounds",
+        "title": "Složene imenice",
+        "lessonHref": "/nivoi/b2/noun-compounds/",
+        "status": "published"
+      }
+    ],
+    "c1": [
+      {
+        "slug": "inverzija-u-uslovnim-recenicama",
+        "title": "Inverzija u uslovnim rečenicama",
+        "lessonHref": "/nivoi/c1/inverzija-u-uslovnim-recenicama/",
+        "status": "published"
+      },
+      {
+        "slug": "inverzija-posle-negativnih-priloga",
+        "title": "Inverzija posle negativnih priloga",
+        "lessonHref": "/nivoi/c1/inverzija-posle-negativnih-priloga/",
+        "status": "published"
+      },
+      {
+        "slug": "napredne-modalne-nijanse",
+        "title": "Napredne modalne nijanse",
+        "lessonHref": "/nivoi/c1/napredne-modalne-nijanse/",
+        "status": "published"
+      },
+      {
+        "slug": "mandative-subjunctive",
+        "title": "Mandativni subjunktiv",
+        "lessonHref": "/nivoi/c1/mandative-subjunctive/",
+        "status": "published"
+      },
+      {
+        "slug": "hedging",
+        "title": "Ograđivanje i ublažavanje tvrdnji",
+        "lessonHref": "/nivoi/c1/hedging/",
+        "status": "published"
+      },
+      {
+        "slug": "nominalisation",
+        "title": "Nominalizacija u formalnom stilu",
+        "lessonHref": "/nivoi/c1/nominalisation/",
+        "status": "published"
+      },
+      {
+        "slug": "ellipsis-and-substitution",
+        "title": "Elipsa i zamena",
+        "lessonHref": "/nivoi/c1/ellipsis-and-substitution/",
+        "status": "published"
+      },
+      {
+        "slug": "advanced-relative-clauses",
+        "title": "Napredne odnosne rečenice",
+        "lessonHref": "/nivoi/c1/advanced-relative-clauses/",
+        "status": "published"
+      },
+      {
+        "slug": "emphasis-do-fronting",
+        "title": "Naglašavanje pomoću do i premeštanja",
+        "lessonHref": "/nivoi/c1/emphasis-do-fronting/",
+        "status": "published"
+      },
+      {
+        "slug": "register-and-collocation",
+        "title": "Registar i kolokacije",
+        "lessonHref": "/nivoi/c1/register-and-collocation/",
+        "status": "published"
+      },
+      {
+        "slug": "complex-prepositions",
+        "title": "Složeni predlozi",
+        "lessonHref": "/nivoi/c1/complex-prepositions/",
+        "status": "published"
+      },
+      {
+        "slug": "stance-adverbs",
+        "title": "Prilozi stava",
+        "lessonHref": "/nivoi/c1/stance-adverbs/",
+        "status": "published"
+      },
+      {
+        "slug": "concessive-clauses",
+        "title": "Napredne dopusne rečenice",
+        "lessonHref": "/nivoi/c1/concessive-clauses/",
+        "status": "published"
+      },
+      {
+        "slug": "advanced-determiners",
+        "title": "Napredni determinatori",
+        "lessonHref": "/nivoi/c1/advanced-determiners/",
+        "status": "published"
+      },
+      {
+        "slug": "advanced-backshifting",
+        "title": "Napredno pomeranje vremena",
+        "lessonHref": "/nivoi/c1/advanced-backshifting/",
+        "status": "published"
+      },
+      {
+        "slug": "passive-reporting-structures",
+        "title": "Pasivne konstrukcije izveštavanja",
+        "lessonHref": "/nivoi/c1/passive-reporting-structures/",
+        "status": "published"
+      },
+      {
+        "slug": "lexical-cohesion",
+        "title": "Leksička kohezija",
+        "lessonHref": "/nivoi/c1/lexical-cohesion/",
+        "status": "published"
+      },
+      {
+        "slug": "binomial-expressions",
+        "title": "Ustaljeni parovi reči",
+        "lessonHref": "/nivoi/c1/binomial-expressions/",
+        "status": "published"
+      },
+      {
+        "slug": "advanced-punctuation",
+        "title": "Interpunkcija u složenim idejama",
+        "lessonHref": "/nivoi/c1/advanced-punctuation/",
+        "status": "published"
+      },
+      {
+        "slug": "academic-paragraph",
+        "title": "Struktura akademskog pasusa",
+        "lessonHref": "/nivoi/c1/academic-paragraph/",
+        "status": "published"
+      }
+    ],
+    "c2": [
+      {
+        "slug": "register-shifting",
+        "title": "Prirodna promena registra",
+        "lessonHref": "/nivoi/c2/register-shifting/",
+        "status": "published"
+      },
+      {
+        "slug": "idiomatic-precision",
+        "title": "Precizna upotreba idioma",
+        "lessonHref": "/nivoi/c2/idiomatic-precision/",
+        "status": "published"
+      },
+      {
+        "slug": "fronting-and-information-flow",
+        "title": "Premeštanje i tok informacija",
+        "lessonHref": "/nivoi/c2/fronting-and-information-flow/",
+        "status": "published"
+      },
+      {
+        "slug": "advanced-cohesion",
+        "title": "Napredna kohezija teksta",
+        "lessonHref": "/nivoi/c2/advanced-cohesion/",
+        "status": "published"
+      },
+      {
+        "slug": "metaphor-and-connotation",
+        "title": "Metafora i konotacija",
+        "lessonHref": "/nivoi/c2/metaphor-and-connotation/",
+        "status": "published"
+      },
+      {
+        "slug": "pragmatic-softening",
+        "title": "Pragmatičko ublažavanje",
+        "lessonHref": "/nivoi/c2/pragmatic-softening/",
+        "status": "published"
+      },
+      {
+        "slug": "resolving-ambiguity",
+        "title": "Prepoznavanje i uklanjanje dvosmislenosti",
+        "lessonHref": "/nivoi/c2/resolving-ambiguity/",
+        "status": "published"
+      },
+      {
+        "slug": "world-englishes",
+        "title": "Britanski, američki i svetski engleski",
+        "lessonHref": "/nivoi/c2/world-englishes/",
+        "status": "published"
+      },
+      {
+        "slug": "academic-synthesis",
+        "title": "Akademska sinteza izvora",
+        "lessonHref": "/nivoi/c2/academic-synthesis/",
+        "status": "published"
+      },
+      {
+        "slug": "precision-editing",
+        "title": "Uređivanje teksta radi preciznosti",
+        "lessonHref": "/nivoi/c2/precision-editing/",
+        "status": "published"
+      },
+      {
+        "slug": "rhetorical-questions",
+        "title": "Retorička pitanja",
+        "lessonHref": "/nivoi/c2/rhetorical-questions/",
+        "status": "published"
+      },
+      {
+        "slug": "irony-understatement",
+        "title": "Ironija i ublažavanje",
+        "lessonHref": "/nivoi/c2/irony-understatement/",
+        "status": "published"
+      },
+      {
+        "slug": "archaic-formal-language",
+        "title": "Arhaični i izrazito formalni jezik",
+        "lessonHref": "/nivoi/c2/archaic-formal-language/",
+        "status": "published"
+      },
+      {
+        "slug": "legal-business-register",
+        "title": "Pravni i poslovni registar",
+        "lessonHref": "/nivoi/c2/legal-business-register/",
+        "status": "published"
+      },
+      {
+        "slug": "corpus-informed-nuance",
+        "title": "Nijanse zasnovane na korpusu",
+        "lessonHref": "/nivoi/c2/corpus-informed-nuance/",
+        "status": "published"
+      },
+      {
+        "slug": "multiword-verb-nuance",
+        "title": "Nijanse višerečnih glagola",
+        "lessonHref": "/nivoi/c2/multiword-verb-nuance/",
+        "status": "published"
+      },
+      {
+        "slug": "proverbs-allusions",
+        "title": "Poslovice i kulturne aluzije",
+        "lessonHref": "/nivoi/c2/proverbs-allusions/",
+        "status": "published"
+      },
+      {
+        "slug": "spoken-discourse-ellipsis",
+        "title": "Elipsa u govornom diskursu",
+        "lessonHref": "/nivoi/c2/spoken-discourse-ellipsis/",
+        "status": "published"
+      },
+      {
+        "slug": "translation-false-equivalence",
+        "title": "Lažna ekvivalencija u prevođenju",
+        "lessonHref": "/nivoi/c2/translation-false-equivalence/",
+        "status": "published"
+      },
+      {
+        "slug": "global-coherence-editing",
+        "title": "Uređivanje globalne koherentnosti",
+        "lessonHref": "/nivoi/c2/global-coherence-editing/",
+        "status": "published"
+      }
+    ]
+  }
+}

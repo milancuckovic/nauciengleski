@@ -1,0 +1,1165 @@
+[
+  {
+    "word": "yacht",
+    "slug": "yacht",
+    "level": "a1",
+    "partOfSpeech": "imenica",
+    "translations": ["jahta"],
+    "examples": [
+      {
+        "en": "Our yacht club has ten members.",
+        "sr": "Naš jaht klub ima deset članova.",
+        "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #23451 (CK) & #1528420 (Dimitrije)"
+      }
+    ],
+    "relatedWords": ["racing yacht"],
+    "collocations": ["our yacht", "yacht club"],
+    "definitionEn": "an expensive vessel propelled by sail or power and used for cruising or racing",
+    "qualityStatus": "source-backed-example",
+    "usageNote": "Srpski prevod potiče iz javnodomenskog istorijskog izvora i zahteva dodatnu savremenu uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    },
+    "lexicalSource": {
+      "name": "Open English WordNet 2025",
+      "url": "https://en-word.net/",
+      "license": "CC BY 4.0"
+    }
+  },
+  {
+    "word": "yacht's",
+    "slug": "yacht-possessive",
+    "level": "b1",
+    "partOfSpeech": "prisvojni oblik imenice",
+    "translations": ["jahta"],
+    "examples": [],
+    "relatedWords": ["yacht"],
+    "collocations": [],
+    "definitionEn": "An inflected form of “yacht”.",
+    "formOf": "yacht",
+    "qualityStatus": "derived-form",
+    "usageNote": "Automatski prepoznat gramatički oblik. Srpsko značenje je nasleđeno od osnovnog oblika; oblik zahteva uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    }
+  },
+  {
+    "word": "yachts",
+    "slug": "yachts",
+    "level": "b1",
+    "partOfSpeech": "množina imenice",
+    "translations": ["jahta"],
+    "examples": [],
+    "relatedWords": ["yacht"],
+    "collocations": [],
+    "definitionEn": "An inflected form of “yacht”.",
+    "formOf": "yacht",
+    "qualityStatus": "derived-form",
+    "usageNote": "Automatski prepoznat gramatički oblik. Srpsko značenje je nasleđeno od osnovnog oblika; oblik zahteva uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    }
+  },
+  {
+    "word": "yard",
+    "slug": "yard",
+    "level": "a1",
+    "partOfSpeech": "imenica",
+    "translations": ["dvor"],
+    "examples": [
+      {
+        "en": "The yard is flooded.",
+        "sr": "Dvorište je poplavljeno.",
+        "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #9165127 (CK) & #12406679 (Lebad)"
+      }
+    ],
+    "relatedWords": [
+      "grounds",
+      "curtilage",
+      "railway yard",
+      "railyard",
+      "cubic yard"
+    ],
+    "collocations": ["the yard", "yard is"],
+    "definitionEn": "an enclosure for animals (as chicken or livestock)",
+    "qualityStatus": "source-backed-example",
+    "usageNote": "Srpski prevod potiče iz javnodomenskog istorijskog izvora i zahteva dodatnu savremenu uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    },
+    "lexicalSource": {
+      "name": "Open English WordNet 2025",
+      "url": "https://en-word.net/",
+      "license": "CC BY 4.0"
+    }
+  },
+  {
+    "word": "yard's",
+    "slug": "yard-possessive",
+    "level": "b1",
+    "partOfSpeech": "prisvojni oblik imenice",
+    "translations": ["dvor"],
+    "examples": [],
+    "relatedWords": ["yard"],
+    "collocations": [],
+    "definitionEn": "An inflected form of “yard”.",
+    "formOf": "yard",
+    "qualityStatus": "derived-form",
+    "usageNote": "Automatski prepoznat gramatički oblik. Srpsko značenje je nasleđeno od osnovnog oblika; oblik zahteva uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    }
+  },
+  {
+    "word": "yards",
+    "slug": "yards",
+    "level": "b1",
+    "partOfSpeech": "množina imenice",
+    "translations": ["dvor"],
+    "examples": [],
+    "relatedWords": ["yard"],
+    "collocations": [],
+    "definitionEn": "An inflected form of “yard”.",
+    "formOf": "yard",
+    "qualityStatus": "derived-form",
+    "usageNote": "Automatski prepoznat gramatički oblik. Srpsko značenje je nasleđeno od osnovnog oblika; oblik zahteva uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    }
+  },
+  {
+    "word": "yawn",
+    "slug": "yawn",
+    "level": "a1",
+    "partOfSpeech": "imenica",
+    "translations": ["zevati", "zevanje"],
+    "examples": [
+      {
+        "en": "Cover your mouth when you cough, sneeze, or yawn.",
+        "sr": "Prekrij svoja usta dok kašlješ, kijaš ili zevaš.",
+        "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #21841 (CK) & #2263643 (Ninche)"
+      }
+    ],
+    "relatedWords": ["yawning", "oscitance", "oscitancy", "gape", "yaw"],
+    "collocations": ["or yawn"],
+    "definitionEn": "an involuntary intake of breath through a wide open mouth; usually triggered by fatigue or boredom",
+    "qualityStatus": "source-backed-example",
+    "usageNote": "Srpski prevod potiče iz javnodomenskog istorijskog izvora i zahteva dodatnu savremenu uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    },
+    "lexicalSource": {
+      "name": "Open English WordNet 2025",
+      "url": "https://en-word.net/",
+      "license": "CC BY 4.0"
+    }
+  },
+  {
+    "word": "yawn's",
+    "slug": "yawn-possessive",
+    "level": "b1",
+    "partOfSpeech": "prisvojni oblik imenice",
+    "translations": ["zevati", "zevanje"],
+    "examples": [],
+    "relatedWords": ["yawn"],
+    "collocations": [],
+    "definitionEn": "An inflected form of “yawn”.",
+    "formOf": "yawn",
+    "qualityStatus": "derived-form",
+    "usageNote": "Automatski prepoznat gramatički oblik. Srpsko značenje je nasleđeno od osnovnog oblika; oblik zahteva uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    }
+  },
+  {
+    "word": "yawns",
+    "slug": "yawns",
+    "level": "b1",
+    "partOfSpeech": "množina imenice",
+    "translations": ["zevati", "zevanje"],
+    "examples": [],
+    "relatedWords": ["yawn"],
+    "collocations": [],
+    "definitionEn": "An inflected form of “yawn”.",
+    "formOf": "yawn",
+    "qualityStatus": "derived-form",
+    "usageNote": "Automatski prepoznat gramatički oblik. Srpsko značenje je nasleđeno od osnovnog oblika; oblik zahteva uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    }
+  },
+  {
+    "word": "ye",
+    "slug": "ye",
+    "level": "a1",
+    "partOfSpeech": "zamenica",
+    "translations": ["ti", "vi"],
+    "examples": [],
+    "relatedWords": [],
+    "collocations": [],
+    "qualityStatus": "translation-source-only",
+    "source": {
+      "name": "FreeDict English–Serbian",
+      "url": "https://github.com/freedict/fd-dictionaries",
+      "license": "GPL-2.0-or-later"
+    }
+  },
+  {
+    "word": "year",
+    "slug": "year",
+    "level": "pre-a1",
+    "partOfSpeech": "imenica",
+    "translations": ["godina"],
+    "examples": [
+      {
+        "en": "Happy New Year!",
+        "sr": "Srećna Nova godina!",
+        "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #361350 (blay_paul) & #3290645 (neron)"
+      }
+    ],
+    "relatedWords": ["class", "twelvemonth", "yr"],
+    "collocations": ["new year"],
+    "definitionEn": "a body of students who graduate together",
+    "qualityStatus": "source-backed-example",
+    "source": {
+      "name": "FreeDict English–Serbian",
+      "url": "https://github.com/freedict/fd-dictionaries",
+      "license": "GPL-2.0-or-later"
+    },
+    "lexicalSource": {
+      "name": "Open English WordNet 2025",
+      "url": "https://en-word.net/",
+      "license": "CC BY 4.0"
+    }
+  },
+  {
+    "word": "year's",
+    "slug": "year-possessive",
+    "level": "b1",
+    "partOfSpeech": "prisvojni oblik imenice",
+    "translations": ["godina"],
+    "examples": [],
+    "relatedWords": ["year"],
+    "collocations": [],
+    "definitionEn": "An inflected form of “year”.",
+    "formOf": "year",
+    "qualityStatus": "derived-form",
+    "usageNote": "Automatski prepoznat gramatički oblik. Srpsko značenje je nasleđeno od osnovnog oblika; oblik zahteva uredničku proveru.",
+    "source": {
+      "name": "FreeDict English–Serbian",
+      "url": "https://github.com/freedict/fd-dictionaries",
+      "license": "GPL-2.0-or-later"
+    }
+  },
+  {
+    "word": "yearn",
+    "slug": "yearn",
+    "level": "b1",
+    "partOfSpeech": "glagol",
+    "translations": ["fudeti"],
+    "examples": [
+      {
+        "en": "She ached for a cigarette",
+        "attribution": "Open English WordNet 2025, CC BY 4.0"
+      }
+    ],
+    "relatedWords": ["ache", "yen", "pine", "languish", "hanker"],
+    "collocations": [],
+    "definitionEn": "have affection for; feel tenderness for",
+    "qualityStatus": "translation-source-only",
+    "usageNote": "Srpski prevod potiče iz javnodomenskog istorijskog izvora i zahteva dodatnu savremenu uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    },
+    "lexicalSource": {
+      "name": "Open English WordNet 2025",
+      "url": "https://en-word.net/",
+      "license": "CC BY 4.0"
+    }
+  },
+  {
+    "word": "years",
+    "slug": "years",
+    "level": "b1",
+    "partOfSpeech": "množina imenice",
+    "translations": ["godina"],
+    "examples": [
+      {
+        "en": "the monarch's last days",
+        "attribution": "Open English WordNet 2025, CC BY 4.0"
+      }
+    ],
+    "relatedWords": ["year"],
+    "collocations": [],
+    "definitionEn": "the time during which someone's life continues",
+    "formOf": "year",
+    "qualityStatus": "derived-form",
+    "usageNote": "Automatski prepoznat gramatički oblik. Srpsko značenje je nasleđeno od osnovnog oblika; oblik zahteva uredničku proveru.",
+    "source": {
+      "name": "FreeDict English–Serbian",
+      "url": "https://github.com/freedict/fd-dictionaries",
+      "license": "GPL-2.0-or-later"
+    },
+    "lexicalSource": {
+      "name": "Open English WordNet 2025",
+      "url": "https://en-word.net/",
+      "license": "CC BY 4.0"
+    }
+  },
+  {
+    "word": "yeast",
+    "slug": "yeast",
+    "level": "b1",
+    "partOfSpeech": "imenica",
+    "translations": ["kvasac"],
+    "examples": [],
+    "relatedWords": ["barm"],
+    "collocations": [],
+    "definitionEn": "any of various single-celled fungi that reproduce asexually by budding or division",
+    "qualityStatus": "translation-source-only",
+    "usageNote": "Srpski prevod potiče iz javnodomenskog istorijskog izvora i zahteva dodatnu savremenu uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    },
+    "lexicalSource": {
+      "name": "Open English WordNet 2025",
+      "url": "https://en-word.net/",
+      "license": "CC BY 4.0"
+    }
+  },
+  {
+    "word": "yell",
+    "slug": "yell",
+    "level": "a1",
+    "partOfSpeech": "imenica",
+    "translations": ["urlati", "urlanje"],
+    "examples": [
+      {
+        "en": "Don't yell.",
+        "sr": "Ne viči.",
+        "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #2111894 (CK) & #4996817 (Lebad)"
+      }
+    ],
+    "relatedWords": ["cry", "outcry", "call", "shout", "vociferation"],
+    "collocations": ["don't yell"],
+    "definitionEn": "a loud utterance; often in protest or opposition",
+    "qualityStatus": "source-backed-example",
+    "usageNote": "Srpski prevod potiče iz javnodomenskog istorijskog izvora i zahteva dodatnu savremenu uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    },
+    "lexicalSource": {
+      "name": "Open English WordNet 2025",
+      "url": "https://en-word.net/",
+      "license": "CC BY 4.0"
+    }
+  },
+  {
+    "word": "yell's",
+    "slug": "yell-possessive",
+    "level": "b1",
+    "partOfSpeech": "prisvojni oblik imenice",
+    "translations": ["urlati", "urlanje"],
+    "examples": [],
+    "relatedWords": ["yell"],
+    "collocations": [],
+    "definitionEn": "An inflected form of “yell”.",
+    "formOf": "yell",
+    "qualityStatus": "derived-form",
+    "usageNote": "Automatski prepoznat gramatički oblik. Srpsko značenje je nasleđeno od osnovnog oblika; oblik zahteva uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    }
+  },
+  {
+    "word": "yellow",
+    "slug": "yellow",
+    "level": "pre-a1",
+    "partOfSpeech": "pridev",
+    "translations": ["zut"],
+    "examples": [
+      {
+        "en": "I like yellow.",
+        "sr": "Sviđa mi se žuti.",
+        "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #4650860 (CK) & #12398446 (Lebad)"
+      }
+    ],
+    "relatedWords": [
+      "chicken",
+      "chickenhearted",
+      "lily-livered",
+      "white-livered",
+      "yellow-bellied"
+    ],
+    "collocations": ["like yellow"],
+    "definitionEn": "easily frightened",
+    "qualityStatus": "source-backed-example",
+    "usageNote": "Srpski prevod potiče iz javnodomenskog istorijskog izvora i zahteva dodatnu savremenu uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    },
+    "lexicalSource": {
+      "name": "Open English WordNet 2025",
+      "url": "https://en-word.net/",
+      "license": "CC BY 4.0"
+    }
+  },
+  {
+    "word": "yellower",
+    "slug": "yellower",
+    "level": "b1",
+    "partOfSpeech": "komparativ prideva",
+    "translations": ["zut"],
+    "examples": [],
+    "relatedWords": ["yellow"],
+    "collocations": [],
+    "definitionEn": "An inflected form of “yellow”.",
+    "formOf": "yellow",
+    "qualityStatus": "derived-form",
+    "usageNote": "Automatski prepoznat gramatički oblik. Srpsko značenje je nasleđeno od osnovnog oblika; oblik zahteva uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    }
+  },
+  {
+    "word": "yellowest",
+    "slug": "yellowest",
+    "level": "b1",
+    "partOfSpeech": "superlativ prideva",
+    "translations": ["zut"],
+    "examples": [],
+    "relatedWords": ["yellow"],
+    "collocations": [],
+    "definitionEn": "An inflected form of “yellow”.",
+    "formOf": "yellow",
+    "qualityStatus": "derived-form",
+    "usageNote": "Automatski prepoznat gramatički oblik. Srpsko značenje je nasleđeno od osnovnog oblika; oblik zahteva uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    }
+  },
+  {
+    "word": "yellowness",
+    "slug": "yellowness",
+    "level": "b1",
+    "partOfSpeech": "imenica",
+    "translations": ["zutina"],
+    "examples": [],
+    "relatedWords": ["yellow"],
+    "collocations": [],
+    "definitionEn": "yellow color or pigment; the chromatic color resembling the hue of sunflowers or ripe lemons",
+    "qualityStatus": "translation-source-only",
+    "usageNote": "Srpski prevod potiče iz javnodomenskog istorijskog izvora i zahteva dodatnu savremenu uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    },
+    "lexicalSource": {
+      "name": "Open English WordNet 2025",
+      "url": "https://en-word.net/",
+      "license": "CC BY 4.0"
+    }
+  },
+  {
+    "word": "yells",
+    "slug": "yells",
+    "level": "b1",
+    "partOfSpeech": "množina imenice",
+    "translations": ["urlati", "urlanje"],
+    "examples": [],
+    "relatedWords": ["yell"],
+    "collocations": [],
+    "definitionEn": "An inflected form of “yell”.",
+    "formOf": "yell",
+    "qualityStatus": "derived-form",
+    "usageNote": "Automatski prepoznat gramatički oblik. Srpsko značenje je nasleđeno od osnovnog oblika; oblik zahteva uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    }
+  },
+  {
+    "word": "yes",
+    "slug": "yes",
+    "level": "pre-a1",
+    "partOfSpeech": "prilog",
+    "translations": ["da", "jest"],
+    "examples": [
+      {
+        "en": "I'd say yes.",
+        "sr": "Ja bih rekao da.",
+        "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #8847795 (CK) & #8869768 (Lebad)"
+      }
+    ],
+    "relatedWords": [],
+    "collocations": ["say yes"],
+    "definitionEn": "an affirmative",
+    "qualityStatus": "source-backed-example",
+    "source": {
+      "name": "FreeDict English–Serbian",
+      "url": "https://github.com/freedict/fd-dictionaries",
+      "license": "GPL-2.0-or-later"
+    },
+    "lexicalSource": {
+      "name": "Open English WordNet 2025",
+      "url": "https://en-word.net/",
+      "license": "CC BY 4.0"
+    }
+  },
+  {
+    "word": "yet",
+    "slug": "yet",
+    "level": "pre-a1",
+    "partOfSpeech": "prilog",
+    "translations": ["veđ", "već", "jos"],
+    "examples": [
+      {
+        "en": "Don't go yet.",
+        "sr": "Ne idi još.",
+        "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #4246066 (CK) & #4246547 (Lebad)"
+      }
+    ],
+    "relatedWords": ["even", "still", "however", "nevertheless", "withal"],
+    "collocations": ["go yet"],
+    "definitionEn": "to a greater degree or extent; used with comparisons",
+    "qualityStatus": "source-backed-example",
+    "source": {
+      "name": "FreeDict English–Serbian",
+      "url": "https://github.com/freedict/fd-dictionaries",
+      "license": "GPL-2.0-or-later"
+    },
+    "lexicalSource": {
+      "name": "Open English WordNet 2025",
+      "url": "https://en-word.net/",
+      "license": "CC BY 4.0"
+    }
+  },
+  {
+    "word": "yew",
+    "slug": "yew",
+    "level": "b1",
+    "partOfSpeech": "imenica",
+    "translations": ["tis"],
+    "examples": [],
+    "relatedWords": [],
+    "collocations": [],
+    "definitionEn": "any of numerous evergreen trees or shrubs having red cup-shaped berries and flattened needlelike leaves",
+    "qualityStatus": "translation-source-only",
+    "usageNote": "Srpski prevod potiče iz javnodomenskog istorijskog izvora i zahteva dodatnu savremenu uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    },
+    "lexicalSource": {
+      "name": "Open English WordNet 2025",
+      "url": "https://en-word.net/",
+      "license": "CC BY 4.0"
+    }
+  },
+  {
+    "word": "yoke",
+    "slug": "yoke",
+    "level": "b1",
+    "partOfSpeech": "imenica",
+    "translations": ["jaram"],
+    "examples": [
+      {
+        "en": "pulled by a yoke of oxen",
+        "attribution": "Open English WordNet 2025, CC BY 4.0"
+      }
+    ],
+    "relatedWords": ["coupling", "couple", "pair", "twosome", "twain"],
+    "collocations": ["a yoke", "yoke of"],
+    "definitionEn": "stable gear that joins two draft animals at the neck so they can work together as a team",
+    "qualityStatus": "translation-source-only",
+    "usageNote": "Srpski prevod potiče iz javnodomenskog istorijskog izvora i zahteva dodatnu savremenu uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    },
+    "lexicalSource": {
+      "name": "Open English WordNet 2025",
+      "url": "https://en-word.net/",
+      "license": "CC BY 4.0"
+    }
+  },
+  {
+    "word": "yokel",
+    "slug": "yokel",
+    "level": "b1",
+    "partOfSpeech": "imenica",
+    "translations": ["seljak"],
+    "examples": [],
+    "relatedWords": ["rube", "hick", "yahoo", "hayseed", "bumpkin"],
+    "collocations": [],
+    "definitionEn": "a person who is not very intelligent or interested in culture",
+    "qualityStatus": "translation-source-only",
+    "usageNote": "Srpski prevod potiče iz javnodomenskog istorijskog izvora i zahteva dodatnu savremenu uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    },
+    "lexicalSource": {
+      "name": "Open English WordNet 2025",
+      "url": "https://en-word.net/",
+      "license": "CC BY 4.0"
+    }
+  },
+  {
+    "word": "yolk",
+    "slug": "yolk",
+    "level": "b1",
+    "partOfSpeech": "imenica",
+    "translations": ["zumance"],
+    "examples": [],
+    "relatedWords": ["vitellus", "egg yolk"],
+    "collocations": [],
+    "definitionEn": "nutritive material of an ovum stored for the nutrition of an embryo (especially the yellow mass of a bird or reptile egg)",
+    "qualityStatus": "translation-source-only",
+    "usageNote": "Srpski prevod potiče iz javnodomenskog istorijskog izvora i zahteva dodatnu savremenu uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    },
+    "lexicalSource": {
+      "name": "Open English WordNet 2025",
+      "url": "https://en-word.net/",
+      "license": "CC BY 4.0"
+    }
+  },
+  {
+    "word": "yon",
+    "slug": "yon",
+    "level": "a1",
+    "partOfSpeech": "pridev",
+    "translations": ["tamo", "tu"],
+    "examples": [
+      {
+        "en": "yonder valley",
+        "attribution": "Open English WordNet 2025, CC BY 4.0"
+      }
+    ],
+    "relatedWords": ["yonder"],
+    "collocations": [],
+    "definitionEn": "distant but within sight (‘yon’ is dialectal)",
+    "qualityStatus": "translation-source-only",
+    "source": {
+      "name": "FreeDict English–Serbian",
+      "url": "https://github.com/freedict/fd-dictionaries",
+      "license": "GPL-2.0-or-later"
+    },
+    "lexicalSource": {
+      "name": "Open English WordNet 2025",
+      "url": "https://en-word.net/",
+      "license": "CC BY 4.0"
+    }
+  },
+  {
+    "word": "yonder",
+    "slug": "yonder",
+    "level": "a1",
+    "partOfSpeech": "prilog",
+    "translations": ["tamo", "tu", "onde"],
+    "examples": [
+      {
+        "en": "yonder valley",
+        "attribution": "Open English WordNet 2025, CC BY 4.0"
+      }
+    ],
+    "relatedWords": ["yon"],
+    "collocations": ["yonder valley"],
+    "definitionEn": "distant but within sight (‘yon’ is dialectal)",
+    "qualityStatus": "translation-source-only",
+    "source": {
+      "name": "FreeDict English–Serbian",
+      "url": "https://github.com/freedict/fd-dictionaries",
+      "license": "GPL-2.0-or-later"
+    },
+    "lexicalSource": {
+      "name": "Open English WordNet 2025",
+      "url": "https://en-word.net/",
+      "license": "CC BY 4.0"
+    }
+  },
+  {
+    "word": "yoner",
+    "slug": "yoner",
+    "level": "b2",
+    "partOfSpeech": "komparativ prideva",
+    "translations": ["tamo", "tu"],
+    "examples": [],
+    "relatedWords": ["yon"],
+    "collocations": [],
+    "definitionEn": "An inflected form of “yon”.",
+    "formOf": "yon",
+    "qualityStatus": "derived-form",
+    "usageNote": "Automatski prepoznat gramatički oblik. Srpsko značenje je nasleđeno od osnovnog oblika; oblik zahteva uredničku proveru.",
+    "source": {
+      "name": "FreeDict English–Serbian",
+      "url": "https://github.com/freedict/fd-dictionaries",
+      "license": "GPL-2.0-or-later"
+    }
+  },
+  {
+    "word": "yonest",
+    "slug": "yonest",
+    "level": "b2",
+    "partOfSpeech": "superlativ prideva",
+    "translations": ["tamo", "tu"],
+    "examples": [],
+    "relatedWords": ["yon"],
+    "collocations": [],
+    "definitionEn": "An inflected form of “yon”.",
+    "formOf": "yon",
+    "qualityStatus": "derived-form",
+    "usageNote": "Automatski prepoznat gramatički oblik. Srpsko značenje je nasleđeno od osnovnog oblika; oblik zahteva uredničku proveru.",
+    "source": {
+      "name": "FreeDict English–Serbian",
+      "url": "https://github.com/freedict/fd-dictionaries",
+      "license": "GPL-2.0-or-later"
+    }
+  },
+  {
+    "word": "you",
+    "slug": "you",
+    "level": "pre-a1",
+    "partOfSpeech": "zamenica",
+    "translations": ["ti"],
+    "examples": [
+      {
+        "en": "See you.",
+        "sr": "Vidimo se.",
+        "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #1151432 (Roggy) & #8830519 (Lebad)"
+      }
+    ],
+    "relatedWords": [],
+    "collocations": ["see you"],
+    "qualityStatus": "source-backed-example",
+    "usageNote": "Srpski prevod potiče iz javnodomenskog istorijskog izvora i zahteva dodatnu savremenu uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    }
+  },
+  {
+    "word": "young",
+    "slug": "young",
+    "level": "pre-a1",
+    "partOfSpeech": "pridev",
+    "translations": ["mlad"],
+    "examples": [
+      {
+        "en": "I'm young.",
+        "sr": "Mlad sam.",
+        "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #321850 (CK) & #6905813 (dzoja)"
+      }
+    ],
+    "relatedWords": ["new", "unseasoned", "untested", "untried", "immature"],
+    "collocations": ["i'm young"],
+    "definitionEn": "(of crops) harvested at an early stage of development; before complete maturity",
+    "qualityStatus": "source-backed-example",
+    "usageNote": "Srpski prevod potiče iz javnodomenskog istorijskog izvora i zahteva dodatnu savremenu uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    },
+    "lexicalSource": {
+      "name": "Open English WordNet 2025",
+      "url": "https://en-word.net/",
+      "license": "CC BY 4.0"
+    }
+  },
+  {
+    "word": "younger",
+    "slug": "younger",
+    "level": "b1",
+    "partOfSpeech": "komparativ prideva",
+    "translations": ["mlad"],
+    "examples": [
+      {
+        "en": "John Junior",
+        "attribution": "Open English WordNet 2025, CC BY 4.0"
+      }
+    ],
+    "relatedWords": ["young"],
+    "collocations": [],
+    "definitionEn": "used of the younger of two persons of the same name especially used to distinguish a son from his father",
+    "formOf": "young",
+    "qualityStatus": "derived-form",
+    "usageNote": "Automatski prepoznat gramatički oblik. Srpsko značenje je nasleđeno od osnovnog oblika; oblik zahteva uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    },
+    "lexicalSource": {
+      "name": "Open English WordNet 2025",
+      "url": "https://en-word.net/",
+      "license": "CC BY 4.0"
+    }
+  },
+  {
+    "word": "youngest",
+    "slug": "youngest",
+    "level": "b1",
+    "partOfSpeech": "superlativ prideva",
+    "translations": ["mlad"],
+    "examples": [],
+    "relatedWords": ["young"],
+    "collocations": [],
+    "definitionEn": "An inflected form of “young”.",
+    "formOf": "young",
+    "qualityStatus": "derived-form",
+    "usageNote": "Automatski prepoznat gramatički oblik. Srpsko značenje je nasleđeno od osnovnog oblika; oblik zahteva uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    }
+  },
+  {
+    "word": "youngster",
+    "slug": "youngster",
+    "level": "b1",
+    "partOfSpeech": "imenica",
+    "translations": ["morncic"],
+    "examples": [
+      {
+        "en": "she writes books for children",
+        "attribution": "Open English WordNet 2025, CC BY 4.0"
+      }
+    ],
+    "relatedWords": ["child", "kid", "minor", "shaver", "nipper"],
+    "collocations": [],
+    "definitionEn": "a young person of either sex",
+    "qualityStatus": "translation-source-only",
+    "usageNote": "Srpski prevod potiče iz javnodomenskog istorijskog izvora i zahteva dodatnu savremenu uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    },
+    "lexicalSource": {
+      "name": "Open English WordNet 2025",
+      "url": "https://en-word.net/",
+      "license": "CC BY 4.0"
+    }
+  },
+  {
+    "word": "your",
+    "slug": "your",
+    "level": "pre-a1",
+    "partOfSpeech": "zamenica",
+    "translations": ["vas"],
+    "examples": [
+      {
+        "en": "Act your age.",
+        "sr": "Ponašaj se u skladu s godinama.",
+        "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #282154 (CK) & #8842725 (Lebad)"
+      }
+    ],
+    "relatedWords": [],
+    "collocations": ["act your", "your age"],
+    "qualityStatus": "source-backed-example",
+    "usageNote": "Srpski prevod potiče iz javnodomenskog istorijskog izvora i zahteva dodatnu savremenu uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    }
+  },
+  {
+    "word": "yourself",
+    "slug": "yourself",
+    "level": "pre-a1",
+    "partOfSpeech": "zamenica",
+    "translations": ["ti sam"],
+    "examples": [
+      {
+        "en": "Be yourself.",
+        "sr": "Budi svoj.",
+        "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #1490941 (BraveSentry) & #6535713 (Lebad)"
+      }
+    ],
+    "relatedWords": [],
+    "collocations": ["be yourself"],
+    "qualityStatus": "source-backed-example",
+    "usageNote": "Srpski prevod potiče iz javnodomenskog istorijskog izvora i zahteva dodatnu savremenu uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    }
+  },
+  {
+    "word": "youth",
+    "slug": "youth",
+    "level": "b1",
+    "partOfSpeech": "imenica",
+    "translations": ["mladost"],
+    "examples": [
+      {
+        "en": "rock music appeals to the young",
+        "attribution": "Open English WordNet 2025, CC BY 4.0"
+      }
+    ],
+    "relatedWords": [
+      "youthfulness",
+      "juvenility",
+      "young",
+      "young person",
+      "younker"
+    ],
+    "collocations": [],
+    "definitionEn": "the freshness and vitality characteristic of a young person",
+    "qualityStatus": "translation-source-only",
+    "usageNote": "Srpski prevod potiče iz javnodomenskog istorijskog izvora i zahteva dodatnu savremenu uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    },
+    "lexicalSource": {
+      "name": "Open English WordNet 2025",
+      "url": "https://en-word.net/",
+      "license": "CC BY 4.0"
+    }
+  },
+  {
+    "word": "youthful",
+    "slug": "youthful",
+    "level": "b1",
+    "partOfSpeech": "pridev",
+    "translations": ["mlad"],
+    "examples": [
+      {
+        "en": "he is young for his age",
+        "attribution": "Open English WordNet 2025, CC BY 4.0"
+      }
+    ],
+    "relatedWords": ["vernal", "young"],
+    "collocations": [],
+    "definitionEn": "suggestive of youth; vigorous and fresh",
+    "qualityStatus": "translation-source-only",
+    "usageNote": "Srpski prevod potiče iz javnodomenskog istorijskog izvora i zahteva dodatnu savremenu uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    },
+    "lexicalSource": {
+      "name": "Open English WordNet 2025",
+      "url": "https://en-word.net/",
+      "license": "CC BY 4.0"
+    }
+  },
+  {
+    "word": "yugoslav",
+    "slug": "yugoslav",
+    "level": "a1",
+    "partOfSpeech": "pridev",
+    "translations": ["jugoslaven", "jugosloven"],
+    "examples": [
+      {
+        "en": "Yugoslavian wine",
+        "attribution": "Open English WordNet 2025, CC BY 4.0"
+      }
+    ],
+    "relatedWords": ["yugoslavian", "jugoslav", "jugoslavian"],
+    "collocations": [],
+    "definitionEn": "of or relating to or characteristic of the former country of Yugoslavia or its people or languages",
+    "qualityStatus": "translation-source-only",
+    "source": {
+      "name": "FreeDict English–Serbian",
+      "url": "https://github.com/freedict/fd-dictionaries",
+      "license": "GPL-2.0-or-later"
+    },
+    "lexicalSource": {
+      "name": "Open English WordNet 2025",
+      "url": "https://en-word.net/",
+      "license": "CC BY 4.0"
+    }
+  },
+  {
+    "word": "yugoslaver",
+    "slug": "yugoslaver",
+    "level": "b1",
+    "partOfSpeech": "komparativ prideva",
+    "translations": ["jugoslaven", "jugosloven"],
+    "examples": [],
+    "relatedWords": ["yugoslav"],
+    "collocations": [],
+    "definitionEn": "An inflected form of “yugoslav”.",
+    "formOf": "yugoslav",
+    "qualityStatus": "derived-form",
+    "usageNote": "Automatski prepoznat gramatički oblik. Srpsko značenje je nasleđeno od osnovnog oblika; oblik zahteva uredničku proveru.",
+    "source": {
+      "name": "FreeDict English–Serbian",
+      "url": "https://github.com/freedict/fd-dictionaries",
+      "license": "GPL-2.0-or-later"
+    }
+  },
+  {
+    "word": "yugoslavest",
+    "slug": "yugoslavest",
+    "level": "b1",
+    "partOfSpeech": "superlativ prideva",
+    "translations": ["jugoslaven", "jugosloven"],
+    "examples": [],
+    "relatedWords": ["yugoslav"],
+    "collocations": [],
+    "definitionEn": "An inflected form of “yugoslav”.",
+    "formOf": "yugoslav",
+    "qualityStatus": "derived-form",
+    "usageNote": "Automatski prepoznat gramatički oblik. Srpsko značenje je nasleđeno od osnovnog oblika; oblik zahteva uredničku proveru.",
+    "source": {
+      "name": "FreeDict English–Serbian",
+      "url": "https://github.com/freedict/fd-dictionaries",
+      "license": "GPL-2.0-or-later"
+    }
+  },
+  {
+    "word": "yugoslavia",
+    "slug": "yugoslavia",
+    "level": "a1",
+    "partOfSpeech": "imenica",
+    "translations": ["jugoslavija"],
+    "examples": [],
+    "relatedWords": [],
+    "collocations": [],
+    "qualityStatus": "translation-source-only",
+    "source": {
+      "name": "FreeDict English–Serbian",
+      "url": "https://github.com/freedict/fd-dictionaries",
+      "license": "GPL-2.0-or-later"
+    }
+  },
+  {
+    "word": "yugoslavia's",
+    "slug": "yugoslavia-possessive",
+    "level": "b1",
+    "partOfSpeech": "prisvojni oblik imenice",
+    "translations": ["jugoslavija"],
+    "examples": [],
+    "relatedWords": ["yugoslavia"],
+    "collocations": [],
+    "definitionEn": "An inflected form of “yugoslavia”.",
+    "formOf": "yugoslavia",
+    "qualityStatus": "derived-form",
+    "usageNote": "Automatski prepoznat gramatički oblik. Srpsko značenje je nasleđeno od osnovnog oblika; oblik zahteva uredničku proveru.",
+    "source": {
+      "name": "FreeDict English–Serbian",
+      "url": "https://github.com/freedict/fd-dictionaries",
+      "license": "GPL-2.0-or-later"
+    }
+  },
+  {
+    "word": "yugoslavian",
+    "slug": "yugoslavian",
+    "level": "a1",
+    "partOfSpeech": "pridev",
+    "translations": ["jugoslaven", "jugosloven"],
+    "examples": [
+      {
+        "en": "Yugoslavian wine",
+        "attribution": "Open English WordNet 2025, CC BY 4.0"
+      }
+    ],
+    "relatedWords": ["yugoslav", "jugoslav", "jugoslavian"],
+    "collocations": ["yugoslavian wine"],
+    "definitionEn": "of or relating to or characteristic of the former country of Yugoslavia or its people or languages",
+    "qualityStatus": "translation-source-only",
+    "source": {
+      "name": "FreeDict English–Serbian",
+      "url": "https://github.com/freedict/fd-dictionaries",
+      "license": "GPL-2.0-or-later"
+    },
+    "lexicalSource": {
+      "name": "Open English WordNet 2025",
+      "url": "https://en-word.net/",
+      "license": "CC BY 4.0"
+    }
+  },
+  {
+    "word": "yugoslavias",
+    "slug": "yugoslavias",
+    "level": "b1",
+    "partOfSpeech": "množina imenice",
+    "translations": ["jugoslavija"],
+    "examples": [],
+    "relatedWords": ["yugoslavia"],
+    "collocations": [],
+    "definitionEn": "An inflected form of “yugoslavia”.",
+    "formOf": "yugoslavia",
+    "qualityStatus": "derived-form",
+    "usageNote": "Automatski prepoznat gramatički oblik. Srpsko značenje je nasleđeno od osnovnog oblika; oblik zahteva uredničku proveru.",
+    "source": {
+      "name": "FreeDict English–Serbian",
+      "url": "https://github.com/freedict/fd-dictionaries",
+      "license": "GPL-2.0-or-later"
+    }
+  },
+  {
+    "word": "yule log",
+    "slug": "yule-log",
+    "level": "b1",
+    "partOfSpeech": "imenica",
+    "translations": ["badnjak"],
+    "examples": [],
+    "relatedWords": [],
+    "collocations": [],
+    "definitionEn": "large log traditionally burned at Christmas",
+    "qualityStatus": "translation-source-only",
+    "usageNote": "Srpski prevod potiče iz javnodomenskog istorijskog izvora i zahteva dodatnu savremenu uredničku proveru.",
+    "source": {
+      "name": "Cahen English–Serbian Pocket Dictionary (1920)",
+      "url": "https://archive.org/details/serbianenglishen00caheiala",
+      "license": "Public Domain"
+    },
+    "lexicalSource": {
+      "name": "Open English WordNet 2025",
+      "url": "https://en-word.net/",
+      "license": "CC BY 4.0"
+    }
+  }
+]

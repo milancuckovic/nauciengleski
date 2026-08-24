@@ -1,0 +1,125 @@
+{
+  "id": "b2-02",
+  "slug": "mixed-conditionals",
+  "level": "b2",
+  "order": 84,
+  "title": "Mixed conditionals",
+  "titleSr": "Mešoviti kondicionali",
+  "description": "Poveži prošli uzrok sa sadašnjom posledicom ili sadašnje stanje sa prošlom posledicom.",
+  "prerequisites": [
+    "b2-01"
+  ],
+  "tags": [
+    "Mešoviti kondicionali",
+    "program"
+  ],
+  "grammarTopics": [
+    "mixed-conditionals"
+  ],
+  "sections": [
+    {
+      "type": "introduction",
+      "title": "Šta ćeš naučiti",
+      "body": [
+        "Poveži prošli uzrok sa sadašnjom posledicom ili sadašnje stanje sa prošlom posledicom."
+      ]
+    },
+    {
+      "type": "explanation",
+      "title": "Pravilo i značenje",
+      "body": [
+        "Najčešći obrazac kombinuje if + Past Perfect sa would + osnovni glagol kada prošli događaj utiče na sadašnjost."
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "Obrazac",
+      "formula": "If + had + V3, would + V sada"
+    },
+    {
+      "type": "examples",
+      "title": "Primer u kontekstu",
+      "examples": [
+        {
+          "en": "If I had accepted that job, I would live in Berlin now.",
+          "sr": "Da sam prihvatio/la taj posao, sada bih živeo/la u Berlinu."
+        }
+      ]
+    },
+    {
+      "type": "serbian-speaker-note",
+      "title": "Obrati pažnju",
+      "body": [
+        "Uzrok je u nestvarnoj prošlosti, ali posledica važi sada; vremena moraju pratiti te dve tačke."
+      ]
+    },
+    {
+      "type": "common-mistakes",
+      "title": "Česta greška",
+      "mistakes": [
+        {
+          "wrong": "If I accepted that job, I would have lived in Berlin now.",
+          "correct": "If I had accepted that job, I would live in Berlin now.",
+          "explanation": "Uzrok je u nestvarnoj prošlosti, ali posledica važi sada; vremena moraju pratiti te dve tačke."
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "title": "Proveri razumevanje",
+      "questions": [
+        {
+          "id": "q1",
+          "prompt": "Izaberi pravilnu rečenicu.",
+          "options": [
+            "If I accepted that job, I would have lived in Berlin now.",
+            "If I had accepted that job, I would live in Berlin now."
+          ],
+          "correctAnswer": "If I had accepted that job, I would live in Berlin now.",
+          "explanation": "Uzrok je u nestvarnoj prošlosti, ali posledica važi sada; vremena moraju pratiti te dve tačke."
+        },
+        {
+          "id": "q2",
+          "prompt": "Koji obrazac pripada ovoj temi?",
+          "options": [
+            "If + had + V3, would + V sada",
+            "Pogrešan obrazac: If I accepted that job, I would have lived in Berlin now."
+          ],
+          "correctAnswer": "If + had + V3, would + V sada",
+          "explanation": "Za temu „Mešoviti kondicionali” koristi se obrazac: If + had + V3, would + V sada"
+        },
+        {
+          "id": "q3",
+          "prompt": "Koje objašnjenje pravila je tačno?",
+          "options": [
+            "Najčešći obrazac kombinuje if + Past Perfect sa would + osnovni glagol kada prošli događaj utiče na sadašnjost.",
+            "Ova konstrukcija se ne koristi u savremenom engleskom jeziku."
+          ],
+          "correctAnswer": "Najčešći obrazac kombinuje if + Past Perfect sa would + osnovni glagol kada prošli događaj utiče na sadašnjost.",
+          "explanation": "Najčešći obrazac kombinuje if + Past Perfect sa would + osnovni glagol kada prošli događaj utiče na sadašnjost."
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "title": "Zapamti",
+      "items": [
+        "Najčešći obrazac kombinuje if + Past Perfect sa would + osnovni glagol kada prošli događaj utiče na sadašnjost.",
+        "If + had + V3, would + V sada"
+      ]
+    }
+  ],
+  "previousLesson": "b2-01",
+  "nextLesson": "b2-03",
+  "relatedWords": [],
+  "seo": {
+    "title": "Mešoviti kondicionali — engleski B2",
+    "description": "Poveži prošli uzrok sa sadašnjom posledicom ili sadašnje stanje sa prošlom posledicom. Jasno objašnjenje na srpskom sa prirodnim primerom, čestom greškom i kratkom p"
+  },
+  "status": "published",
+  "review": {
+    "contentReviewed": true,
+    "reviewedBy": "Automatska sadržajna provera portala",
+    "reviewedAt": "2026-08-24"
+  }
+}

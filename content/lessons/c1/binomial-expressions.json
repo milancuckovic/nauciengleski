@@ -1,0 +1,125 @@
+{
+  "id": "c1-18",
+  "slug": "binomial-expressions",
+  "level": "c1",
+  "order": 120,
+  "title": "Binomial expressions",
+  "titleSr": "Ustaljeni parovi reči",
+  "description": "Koristi prirodan red u parovima kao pros and cons, safe and sound i sooner or later.",
+  "prerequisites": [
+    "c1-17"
+  ],
+  "tags": [
+    "Ustaljeni parovi reči",
+    "program"
+  ],
+  "grammarTopics": [
+    "binomial-expressions"
+  ],
+  "sections": [
+    {
+      "type": "introduction",
+      "title": "Šta ćeš naučiti",
+      "body": [
+        "Koristi prirodan red u parovima kao pros and cons, safe and sound i sooner or later."
+      ]
+    },
+    {
+      "type": "explanation",
+      "title": "Pravilo i značenje",
+      "body": [
+        "Mnogi parovi imaju fiksan red koji se ne menja iako je značenje razumljivo."
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "Obrazac",
+      "formula": "fixed word + and/or + fixed word"
+    },
+    {
+      "type": "examples",
+      "title": "Primer u kontekstu",
+      "examples": [
+        {
+          "en": "We discussed the pros and cons of the proposal.",
+          "sr": "Razgovarali smo o prednostima i manama predloga."
+        }
+      ]
+    },
+    {
+      "type": "serbian-speaker-note",
+      "title": "Obrati pažnju",
+      "body": [
+        "Ustaljeni red izraza je pros and cons."
+      ]
+    },
+    {
+      "type": "common-mistakes",
+      "title": "Česta greška",
+      "mistakes": [
+        {
+          "wrong": "We discussed the cons and pros.",
+          "correct": "We discussed the pros and cons.",
+          "explanation": "Ustaljeni red izraza je pros and cons."
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "title": "Proveri razumevanje",
+      "questions": [
+        {
+          "id": "q1",
+          "prompt": "Izaberi pravilnu rečenicu.",
+          "options": [
+            "We discussed the cons and pros.",
+            "We discussed the pros and cons."
+          ],
+          "correctAnswer": "We discussed the pros and cons.",
+          "explanation": "Ustaljeni red izraza je pros and cons."
+        },
+        {
+          "id": "q2",
+          "prompt": "Koji obrazac pripada ovoj temi?",
+          "options": [
+            "fixed word + and/or + fixed word",
+            "Pogrešan obrazac: We discussed the cons and pros."
+          ],
+          "correctAnswer": "fixed word + and/or + fixed word",
+          "explanation": "Za temu „Ustaljeni parovi reči” koristi se obrazac: fixed word + and/or + fixed word"
+        },
+        {
+          "id": "q3",
+          "prompt": "Koje objašnjenje pravila je tačno?",
+          "options": [
+            "Mnogi parovi imaju fiksan red koji se ne menja iako je značenje razumljivo.",
+            "Ova konstrukcija se ne koristi u savremenom engleskom jeziku."
+          ],
+          "correctAnswer": "Mnogi parovi imaju fiksan red koji se ne menja iako je značenje razumljivo.",
+          "explanation": "Mnogi parovi imaju fiksan red koji se ne menja iako je značenje razumljivo."
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "title": "Zapamti",
+      "items": [
+        "Mnogi parovi imaju fiksan red koji se ne menja iako je značenje razumljivo.",
+        "fixed word + and/or + fixed word"
+      ]
+    }
+  ],
+  "previousLesson": "c1-17",
+  "nextLesson": "c1-19",
+  "relatedWords": [],
+  "seo": {
+    "title": "Ustaljeni parovi reči — engleski C1",
+    "description": "Koristi prirodan red u parovima kao pros and cons, safe and sound i sooner or later. Jasno objašnjenje na srpskom sa prirodnim primerom, čestom greškom i kratkom pro"
+  },
+  "status": "published",
+  "review": {
+    "contentReviewed": true,
+    "reviewedBy": "Automatska sadržajna provera portala",
+    "reviewedAt": "2026-08-24"
+  }
+}

@@ -1,0 +1,125 @@
+{
+  "id": "pre-a1-02",
+  "slug": "engleski-alfabet",
+  "level": "pre-a1",
+  "order": 2,
+  "title": "The English alphabet",
+  "titleSr": "Engleski alfabet",
+  "description": "Nauči nazive slova i kako da speluješ svoje ime ili imejl adresu.",
+  "prerequisites": [
+    "pre-a1-01"
+  ],
+  "tags": [
+    "Engleski alfabet",
+    "program"
+  ],
+  "grammarTopics": [
+    "engleski-alfabet"
+  ],
+  "sections": [
+    {
+      "type": "introduction",
+      "title": "Šta ćeš naučiti",
+      "body": [
+        "Nauči nazive slova i kako da speluješ svoje ime ili imejl adresu."
+      ]
+    },
+    {
+      "type": "explanation",
+      "title": "Pravilo i značenje",
+      "body": [
+        "Kada sagovornik ne razume ime ili reč, koristi pitanje How do you spell that? i izgovori svako slovo zasebno."
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "Obrazac",
+      "formula": "How do you spell ...? — A-N-A"
+    },
+    {
+      "type": "examples",
+      "title": "Primer u kontekstu",
+      "examples": [
+        {
+          "en": "How do you spell your name? — M-I-L-A-N.",
+          "sr": "Kako se speluje tvoje ime? — M-I-L-A-N."
+        }
+      ]
+    },
+    {
+      "type": "serbian-speaker-note",
+      "title": "Obrati pažnju",
+      "body": [
+        "Engleska rečenica traži subjekat I i glagol spell; imenica name sama ne može biti subjekat radnje spelovanja."
+      ]
+    },
+    {
+      "type": "common-mistakes",
+      "title": "Česta greška",
+      "mistakes": [
+        {
+          "wrong": "My name spell M-I-L-A-N.",
+          "correct": "I spell my name M-I-L-A-N.",
+          "explanation": "Engleska rečenica traži subjekat I i glagol spell; imenica name sama ne može biti subjekat radnje spelovanja."
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "title": "Proveri razumevanje",
+      "questions": [
+        {
+          "id": "q1",
+          "prompt": "Izaberi pravilnu rečenicu.",
+          "options": [
+            "My name spell M-I-L-A-N.",
+            "I spell my name M-I-L-A-N."
+          ],
+          "correctAnswer": "I spell my name M-I-L-A-N.",
+          "explanation": "Engleska rečenica traži subjekat I i glagol spell; imenica name sama ne može biti subjekat radnje spelovanja."
+        },
+        {
+          "id": "q2",
+          "prompt": "Koji obrazac pripada ovoj temi?",
+          "options": [
+            "How do you spell ...? — A-N-A",
+            "Pogrešan obrazac: My name spell M-I-L-A-N."
+          ],
+          "correctAnswer": "How do you spell ...? — A-N-A",
+          "explanation": "Za temu „Engleski alfabet” koristi se obrazac: How do you spell ...? — A-N-A"
+        },
+        {
+          "id": "q3",
+          "prompt": "Koje objašnjenje pravila je tačno?",
+          "options": [
+            "Kada sagovornik ne razume ime ili reč, koristi pitanje How do you spell that? i izgovori svako slovo zasebno.",
+            "Ova konstrukcija se ne koristi u savremenom engleskom jeziku."
+          ],
+          "correctAnswer": "Kada sagovornik ne razume ime ili reč, koristi pitanje How do you spell that? i izgovori svako slovo zasebno.",
+          "explanation": "Kada sagovornik ne razume ime ili reč, koristi pitanje How do you spell that? i izgovori svako slovo zasebno."
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "title": "Zapamti",
+      "items": [
+        "Kada sagovornik ne razume ime ili reč, koristi pitanje How do you spell that? i izgovori svako slovo zasebno.",
+        "How do you spell ...? — A-N-A"
+      ]
+    }
+  ],
+  "previousLesson": "pre-a1-01",
+  "nextLesson": "pre-a1-03",
+  "relatedWords": [],
+  "seo": {
+    "title": "Engleski alfabet — engleski PRE-A1",
+    "description": "Nauči nazive slova i kako da speluješ svoje ime ili imejl adresu. Jasno objašnjenje na srpskom sa prirodnim primerom, čestom greškom i kratkom proverom znanja."
+  },
+  "status": "published",
+  "review": {
+    "contentReviewed": true,
+    "reviewedBy": "Automatska sadržajna provera portala",
+    "reviewedAt": "2026-08-24"
+  }
+}

@@ -1,0 +1,125 @@
+{
+  "id": "a1-19",
+  "slug": "predlozi-vremena",
+  "level": "a1",
+  "order": 40,
+  "title": "Prepositions of time",
+  "titleSr": "Predlozi vremena",
+  "description": "Pravilno biraj at, on i in uz vreme i datum.",
+  "prerequisites": [
+    "a1-18"
+  ],
+  "tags": [
+    "Predlozi vremena",
+    "program"
+  ],
+  "grammarTopics": [
+    "predlozi-vremena"
+  ],
+  "sections": [
+    {
+      "type": "introduction",
+      "title": "Šta ćeš naučiti",
+      "body": [
+        "Pravilno biraj at, on i in uz vreme i datum."
+      ]
+    },
+    {
+      "type": "explanation",
+      "title": "Pravilo i značenje",
+      "body": [
+        "At ide uz sat, on uz dan ili datum, a in uz mesec, godinu i duži period."
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "Obrazac",
+      "formula": "at + time | on + day/date | in + month/year"
+    },
+    {
+      "type": "examples",
+      "title": "Primer u kontekstu",
+      "examples": [
+        {
+          "en": "The lesson starts at nine on Monday.",
+          "sr": "Lekcija počinje u devet u ponedeljak."
+        }
+      ]
+    },
+    {
+      "type": "serbian-speaker-note",
+      "title": "Obrati pažnju",
+      "body": [
+        "Uz tačno vreme na satu koristi at."
+      ]
+    },
+    {
+      "type": "common-mistakes",
+      "title": "Česta greška",
+      "mistakes": [
+        {
+          "wrong": "The lesson starts in nine.",
+          "correct": "The lesson starts at nine.",
+          "explanation": "Uz tačno vreme na satu koristi at."
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "title": "Proveri razumevanje",
+      "questions": [
+        {
+          "id": "q1",
+          "prompt": "Izaberi pravilnu rečenicu.",
+          "options": [
+            "The lesson starts in nine.",
+            "The lesson starts at nine."
+          ],
+          "correctAnswer": "The lesson starts at nine.",
+          "explanation": "Uz tačno vreme na satu koristi at."
+        },
+        {
+          "id": "q2",
+          "prompt": "Koji obrazac pripada ovoj temi?",
+          "options": [
+            "at + time | on + day/date | in + month/year",
+            "Pogrešan obrazac: The lesson starts in nine."
+          ],
+          "correctAnswer": "at + time | on + day/date | in + month/year",
+          "explanation": "Za temu „Predlozi vremena” koristi se obrazac: at + time | on + day/date | in + month/year"
+        },
+        {
+          "id": "q3",
+          "prompt": "Koje objašnjenje pravila je tačno?",
+          "options": [
+            "At ide uz sat, on uz dan ili datum, a in uz mesec, godinu i duži period.",
+            "Ova konstrukcija se ne koristi u savremenom engleskom jeziku."
+          ],
+          "correctAnswer": "At ide uz sat, on uz dan ili datum, a in uz mesec, godinu i duži period.",
+          "explanation": "At ide uz sat, on uz dan ili datum, a in uz mesec, godinu i duži period."
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "title": "Zapamti",
+      "items": [
+        "At ide uz sat, on uz dan ili datum, a in uz mesec, godinu i duži period.",
+        "at + time | on + day/date | in + month/year"
+      ]
+    }
+  ],
+  "previousLesson": "a1-18",
+  "nextLesson": "a1-20",
+  "relatedWords": [],
+  "seo": {
+    "title": "Predlozi vremena — engleski A1",
+    "description": "Pravilno biraj at, on i in uz vreme i datum. Jasno objašnjenje na srpskom sa prirodnim primerom, čestom greškom i kratkom proverom znanja."
+  },
+  "status": "published",
+  "review": {
+    "contentReviewed": true,
+    "reviewedBy": "Automatska sadržajna provera portala",
+    "reviewedAt": "2026-08-24"
+  }
+}

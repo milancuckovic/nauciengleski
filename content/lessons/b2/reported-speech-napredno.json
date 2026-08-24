@@ -1,0 +1,125 @@
+{
+  "id": "b2-04",
+  "slug": "reported-speech-napredno",
+  "level": "b2",
+  "order": 86,
+  "title": "Advanced reported speech",
+  "titleSr": "Napredni indirektni govor",
+  "description": "Prenesi pitanja, naredbe, savete i nijansirane izjave.",
+  "prerequisites": [
+    "b2-03"
+  ],
+  "tags": [
+    "Napredni indirektni govor",
+    "program"
+  ],
+  "grammarTopics": [
+    "reported-speech-napredno"
+  ],
+  "sections": [
+    {
+      "type": "introduction",
+      "title": "Šta ćeš naučiti",
+      "body": [
+        "Prenesi pitanja, naredbe, savete i nijansirane izjave."
+      ]
+    },
+    {
+      "type": "explanation",
+      "title": "Pravilo i značenje",
+      "body": [
+        "Indirektno pitanje ima red reči potvrdne rečenice. Naredbe se često prenose sa tell/ask + objekat + to-infinitive."
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "Obrazac",
+      "formula": "asked + wh-word + S + V | told + object + to V"
+    },
+    {
+      "type": "examples",
+      "title": "Primer u kontekstu",
+      "examples": [
+        {
+          "en": "She asked me why I had changed the schedule.",
+          "sr": "Pitala me je zašto sam promenio/la raspored."
+        }
+      ]
+    },
+    {
+      "type": "serbian-speaker-note",
+      "title": "Obrati pažnju",
+      "body": [
+        "U indirektnom pitanju nema inverzije; subjekat ide pre pomoćnog glagola."
+      ]
+    },
+    {
+      "type": "common-mistakes",
+      "title": "Česta greška",
+      "mistakes": [
+        {
+          "wrong": "She asked why had I changed the schedule.",
+          "correct": "She asked why I had changed the schedule.",
+          "explanation": "U indirektnom pitanju nema inverzije; subjekat ide pre pomoćnog glagola."
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "title": "Proveri razumevanje",
+      "questions": [
+        {
+          "id": "q1",
+          "prompt": "Izaberi pravilnu rečenicu.",
+          "options": [
+            "She asked why had I changed the schedule.",
+            "She asked why I had changed the schedule."
+          ],
+          "correctAnswer": "She asked why I had changed the schedule.",
+          "explanation": "U indirektnom pitanju nema inverzije; subjekat ide pre pomoćnog glagola."
+        },
+        {
+          "id": "q2",
+          "prompt": "Koji obrazac pripada ovoj temi?",
+          "options": [
+            "asked + wh-word + S + V | told + object + to V",
+            "Pogrešan obrazac: She asked why had I changed the schedule."
+          ],
+          "correctAnswer": "asked + wh-word + S + V | told + object + to V",
+          "explanation": "Za temu „Napredni indirektni govor” koristi se obrazac: asked + wh-word + S + V | told + object + to V"
+        },
+        {
+          "id": "q3",
+          "prompt": "Koje objašnjenje pravila je tačno?",
+          "options": [
+            "Indirektno pitanje ima red reči potvrdne rečenice. Naredbe se često prenose sa tell/ask + objekat + to-infinitive.",
+            "Ova konstrukcija se ne koristi u savremenom engleskom jeziku."
+          ],
+          "correctAnswer": "Indirektno pitanje ima red reči potvrdne rečenice. Naredbe se često prenose sa tell/ask + objekat + to-infinitive.",
+          "explanation": "Indirektno pitanje ima red reči potvrdne rečenice. Naredbe se često prenose sa tell/ask + objekat + to-infinitive."
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "title": "Zapamti",
+      "items": [
+        "Indirektno pitanje ima red reči potvrdne rečenice. Naredbe se često prenose sa tell/ask + objekat + to-infinitive.",
+        "asked + wh-word + S + V | told + object + to V"
+      ]
+    }
+  ],
+  "previousLesson": "b2-03",
+  "nextLesson": "b2-05",
+  "relatedWords": [],
+  "seo": {
+    "title": "Napredni indirektni govor — engleski B2",
+    "description": "Prenesi pitanja, naredbe, savete i nijansirane izjave. Jasno objašnjenje na srpskom sa prirodnim primerom, čestom greškom i kratkom proverom znanja."
+  },
+  "status": "published",
+  "review": {
+    "contentReviewed": true,
+    "reviewedBy": "Automatska sadržajna provera portala",
+    "reviewedAt": "2026-08-24"
+  }
+}

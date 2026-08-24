@@ -1,0 +1,125 @@
+{
+  "id": "pre-a1-07",
+  "slug": "dani-i-delovi-dana",
+  "level": "pre-a1",
+  "order": 7,
+  "title": "Days and parts of the day",
+  "titleSr": "Dani i delovi dana",
+  "description": "Kaži koji je dan i pozdravi nekoga u odgovarajuće doba dana.",
+  "prerequisites": [
+    "pre-a1-06"
+  ],
+  "tags": [
+    "Dani i delovi dana",
+    "program"
+  ],
+  "grammarTopics": [
+    "dani-i-delovi-dana"
+  ],
+  "sections": [
+    {
+      "type": "introduction",
+      "title": "Šta ćeš naučiti",
+      "body": [
+        "Kaži koji je dan i pozdravi nekoga u odgovarajuće doba dana."
+      ]
+    },
+    {
+      "type": "explanation",
+      "title": "Pravilo i značenje",
+      "body": [
+        "Dane pišemo velikim početnim slovom. Kažemo on Monday, ali in the morning i at night."
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "Obrazac",
+      "formula": "on + dan | in the morning | at night"
+    },
+    {
+      "type": "examples",
+      "title": "Primer u kontekstu",
+      "examples": [
+        {
+          "en": "See you on Monday morning.",
+          "sr": "Vidimo se u ponedeljak ujutru."
+        }
+      ]
+    },
+    {
+      "type": "serbian-speaker-note",
+      "title": "Obrati pažnju",
+      "body": [
+        "Uz dane u nedelji koristi se predlog on, ne in."
+      ]
+    },
+    {
+      "type": "common-mistakes",
+      "title": "Česta greška",
+      "mistakes": [
+        {
+          "wrong": "See you in Monday.",
+          "correct": "See you on Monday.",
+          "explanation": "Uz dane u nedelji koristi se predlog on, ne in."
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "title": "Proveri razumevanje",
+      "questions": [
+        {
+          "id": "q1",
+          "prompt": "Izaberi pravilnu rečenicu.",
+          "options": [
+            "See you in Monday.",
+            "See you on Monday."
+          ],
+          "correctAnswer": "See you on Monday.",
+          "explanation": "Uz dane u nedelji koristi se predlog on, ne in."
+        },
+        {
+          "id": "q2",
+          "prompt": "Koji obrazac pripada ovoj temi?",
+          "options": [
+            "on + dan | in the morning | at night",
+            "Pogrešan obrazac: See you in Monday."
+          ],
+          "correctAnswer": "on + dan | in the morning | at night",
+          "explanation": "Za temu „Dani i delovi dana” koristi se obrazac: on + dan | in the morning | at night"
+        },
+        {
+          "id": "q3",
+          "prompt": "Koje objašnjenje pravila je tačno?",
+          "options": [
+            "Dane pišemo velikim početnim slovom. Kažemo on Monday, ali in the morning i at night.",
+            "Ova konstrukcija se ne koristi u savremenom engleskom jeziku."
+          ],
+          "correctAnswer": "Dane pišemo velikim početnim slovom. Kažemo on Monday, ali in the morning i at night.",
+          "explanation": "Dane pišemo velikim početnim slovom. Kažemo on Monday, ali in the morning i at night."
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "title": "Zapamti",
+      "items": [
+        "Dane pišemo velikim početnim slovom. Kažemo on Monday, ali in the morning i at night.",
+        "on + dan | in the morning | at night"
+      ]
+    }
+  ],
+  "previousLesson": "pre-a1-06",
+  "nextLesson": "pre-a1-08",
+  "relatedWords": [],
+  "seo": {
+    "title": "Dani i delovi dana — engleski PRE-A1",
+    "description": "Kaži koji je dan i pozdravi nekoga u odgovarajuće doba dana. Jasno objašnjenje na srpskom sa prirodnim primerom, čestom greškom i kratkom proverom znanja."
+  },
+  "status": "published",
+  "review": {
+    "contentReviewed": true,
+    "reviewedBy": "Automatska sadržajna provera portala",
+    "reviewedAt": "2026-08-24"
+  }
+}

@@ -1,0 +1,125 @@
+{
+  "id": "b1-05",
+  "slug": "pasiv-osnove",
+  "level": "b1",
+  "order": 67,
+  "title": "The passive voice",
+  "titleSr": "Osnove pasiva",
+  "description": "Usmeri pažnju na radnju ili rezultat kada izvršilac nije poznat ili važan.",
+  "prerequisites": [
+    "b1-04"
+  ],
+  "tags": [
+    "Osnove pasiva",
+    "program"
+  ],
+  "grammarTopics": [
+    "pasiv-osnove"
+  ],
+  "sections": [
+    {
+      "type": "introduction",
+      "title": "Šta ćeš naučiti",
+      "body": [
+        "Usmeri pažnju na radnju ili rezultat kada izvršilac nije poznat ili važan."
+      ]
+    },
+    {
+      "type": "explanation",
+      "title": "Pravilo i značenje",
+      "body": [
+        "Pasiv se gradi odgovarajućim oblikom be + past participle. Vreme se vidi na glagolu be."
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "Obrazac",
+      "formula": "S + be u vremenu + V3"
+    },
+    {
+      "type": "examples",
+      "title": "Primer u kontekstu",
+      "examples": [
+        {
+          "en": "The package was delivered this morning.",
+          "sr": "Paket je dostavljen jutros."
+        }
+      ]
+    },
+    {
+      "type": "serbian-speaker-note",
+      "title": "Obrati pažnju",
+      "body": [
+        "Pasivu je potreban pomoćni glagol be; ovde Past Simple oblik was."
+      ]
+    },
+    {
+      "type": "common-mistakes",
+      "title": "Česta greška",
+      "mistakes": [
+        {
+          "wrong": "The package delivered this morning.",
+          "correct": "The package was delivered this morning.",
+          "explanation": "Pasivu je potreban pomoćni glagol be; ovde Past Simple oblik was."
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "title": "Proveri razumevanje",
+      "questions": [
+        {
+          "id": "q1",
+          "prompt": "Izaberi pravilnu rečenicu.",
+          "options": [
+            "The package delivered this morning.",
+            "The package was delivered this morning."
+          ],
+          "correctAnswer": "The package was delivered this morning.",
+          "explanation": "Pasivu je potreban pomoćni glagol be; ovde Past Simple oblik was."
+        },
+        {
+          "id": "q2",
+          "prompt": "Koji obrazac pripada ovoj temi?",
+          "options": [
+            "S + be u vremenu + V3",
+            "Pogrešan obrazac: The package delivered this morning."
+          ],
+          "correctAnswer": "S + be u vremenu + V3",
+          "explanation": "Za temu „Osnove pasiva” koristi se obrazac: S + be u vremenu + V3"
+        },
+        {
+          "id": "q3",
+          "prompt": "Koje objašnjenje pravila je tačno?",
+          "options": [
+            "Pasiv se gradi odgovarajućim oblikom be + past participle. Vreme se vidi na glagolu be.",
+            "Ova konstrukcija se ne koristi u savremenom engleskom jeziku."
+          ],
+          "correctAnswer": "Pasiv se gradi odgovarajućim oblikom be + past participle. Vreme se vidi na glagolu be.",
+          "explanation": "Pasiv se gradi odgovarajućim oblikom be + past participle. Vreme se vidi na glagolu be."
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "title": "Zapamti",
+      "items": [
+        "Pasiv se gradi odgovarajućim oblikom be + past participle. Vreme se vidi na glagolu be.",
+        "S + be u vremenu + V3"
+      ]
+    }
+  ],
+  "previousLesson": "b1-04",
+  "nextLesson": "b1-06",
+  "relatedWords": [],
+  "seo": {
+    "title": "Osnove pasiva — engleski B1",
+    "description": "Usmeri pažnju na radnju ili rezultat kada izvršilac nije poznat ili važan. Jasno objašnjenje na srpskom sa prirodnim primerom, čestom greškom i kratkom proverom znan"
+  },
+  "status": "published",
+  "review": {
+    "contentReviewed": true,
+    "reviewedBy": "Automatska sadržajna provera portala",
+    "reviewedAt": "2026-08-24"
+  }
+}

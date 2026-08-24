@@ -1,0 +1,125 @@
+{
+  "id": "a1-17",
+  "slug": "like-plus-ing",
+  "level": "a1",
+  "order": 38,
+  "title": "Like and -ing",
+  "titleSr": "Like + glagol na -ing",
+  "description": "Govori o aktivnostima koje voliš ili ne voliš.",
+  "prerequisites": [
+    "a1-16"
+  ],
+  "tags": [
+    "Like + glagol na -ing",
+    "program"
+  ],
+  "grammarTopics": [
+    "like-plus-ing"
+  ],
+  "sections": [
+    {
+      "type": "introduction",
+      "title": "Šta ćeš naučiti",
+      "body": [
+        "Govori o aktivnostima koje voliš ili ne voliš."
+      ]
+    },
+    {
+      "type": "explanation",
+      "title": "Pravilo i značenje",
+      "body": [
+        "Posle like, love, enjoy i hate za aktivnost često koristi glagol na -ing."
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "Obrazac",
+      "formula": "like/love/enjoy/hate + V-ing"
+    },
+    {
+      "type": "examples",
+      "title": "Primer u kontekstu",
+      "examples": [
+        {
+          "en": "She enjoys reading on the train.",
+          "sr": "Ona uživa da čita u vozu."
+        }
+      ]
+    },
+    {
+      "type": "serbian-speaker-note",
+      "title": "Obrati pažnju",
+      "body": [
+        "Enjoy standardno prati gerund, ne infinitiv sa to."
+      ]
+    },
+    {
+      "type": "common-mistakes",
+      "title": "Česta greška",
+      "mistakes": [
+        {
+          "wrong": "She enjoys to read on the train.",
+          "correct": "She enjoys reading on the train.",
+          "explanation": "Enjoy standardno prati gerund, ne infinitiv sa to."
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "title": "Proveri razumevanje",
+      "questions": [
+        {
+          "id": "q1",
+          "prompt": "Izaberi pravilnu rečenicu.",
+          "options": [
+            "She enjoys to read on the train.",
+            "She enjoys reading on the train."
+          ],
+          "correctAnswer": "She enjoys reading on the train.",
+          "explanation": "Enjoy standardno prati gerund, ne infinitiv sa to."
+        },
+        {
+          "id": "q2",
+          "prompt": "Koji obrazac pripada ovoj temi?",
+          "options": [
+            "like/love/enjoy/hate + V-ing",
+            "Pogrešan obrazac: She enjoys to read on the train."
+          ],
+          "correctAnswer": "like/love/enjoy/hate + V-ing",
+          "explanation": "Za temu „Like + glagol na -ing” koristi se obrazac: like/love/enjoy/hate + V-ing"
+        },
+        {
+          "id": "q3",
+          "prompt": "Koje objašnjenje pravila je tačno?",
+          "options": [
+            "Posle like, love, enjoy i hate za aktivnost često koristi glagol na -ing.",
+            "Ova konstrukcija se ne koristi u savremenom engleskom jeziku."
+          ],
+          "correctAnswer": "Posle like, love, enjoy i hate za aktivnost često koristi glagol na -ing.",
+          "explanation": "Posle like, love, enjoy i hate za aktivnost često koristi glagol na -ing."
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "title": "Zapamti",
+      "items": [
+        "Posle like, love, enjoy i hate za aktivnost često koristi glagol na -ing.",
+        "like/love/enjoy/hate + V-ing"
+      ]
+    }
+  ],
+  "previousLesson": "a1-16",
+  "nextLesson": "a1-18",
+  "relatedWords": [],
+  "seo": {
+    "title": "Like + glagol na -ing — engleski A1",
+    "description": "Govori o aktivnostima koje voliš ili ne voliš. Jasno objašnjenje na srpskom sa prirodnim primerom, čestom greškom i kratkom proverom znanja."
+  },
+  "status": "published",
+  "review": {
+    "contentReviewed": true,
+    "reviewedBy": "Automatska sadržajna provera portala",
+    "reviewedAt": "2026-08-24"
+  }
+}

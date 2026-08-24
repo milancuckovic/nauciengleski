@@ -1,0 +1,125 @@
+{
+  "id": "pre-a1-21",
+  "slug": "osnovna-pitanja",
+  "level": "pre-a1",
+  "order": 21,
+  "title": "Basic question words",
+  "titleSr": "Osnovne upitne reči",
+  "description": "Koristi who, what, where, when i how u kratkim pitanjima.",
+  "prerequisites": [
+    "pre-a1-20"
+  ],
+  "tags": [
+    "Osnovne upitne reči",
+    "program"
+  ],
+  "grammarTopics": [
+    "osnovna-pitanja"
+  ],
+  "sections": [
+    {
+      "type": "introduction",
+      "title": "Šta ćeš naučiti",
+      "body": [
+        "Koristi who, what, where, when i how u kratkim pitanjima."
+      ]
+    },
+    {
+      "type": "explanation",
+      "title": "Pravilo i značenje",
+      "body": [
+        "Upitna reč stoji na početku, zatim dolazi glagol be ili pomoćni glagol."
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "Obrazac",
+      "formula": "question word + be/auxiliary + subject?"
+    },
+    {
+      "type": "examples",
+      "title": "Primer u kontekstu",
+      "examples": [
+        {
+          "en": "Where is my book?",
+          "sr": "Gde je moja knjiga?"
+        }
+      ]
+    },
+    {
+      "type": "serbian-speaker-note",
+      "title": "Obrati pažnju",
+      "body": [
+        "U direktnom pitanju is dolazi ispred subjekta."
+      ]
+    },
+    {
+      "type": "common-mistakes",
+      "title": "Česta greška",
+      "mistakes": [
+        {
+          "wrong": "Where my book is?",
+          "correct": "Where is my book?",
+          "explanation": "U direktnom pitanju is dolazi ispred subjekta."
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "title": "Proveri razumevanje",
+      "questions": [
+        {
+          "id": "q1",
+          "prompt": "Izaberi pravilnu rečenicu.",
+          "options": [
+            "Where my book is?",
+            "Where is my book?"
+          ],
+          "correctAnswer": "Where is my book?",
+          "explanation": "U direktnom pitanju is dolazi ispred subjekta."
+        },
+        {
+          "id": "q2",
+          "prompt": "Koji obrazac pripada ovoj temi?",
+          "options": [
+            "question word + be/auxiliary + subject?",
+            "Pogrešan obrazac: Where my book is?"
+          ],
+          "correctAnswer": "question word + be/auxiliary + subject?",
+          "explanation": "Za temu „Osnovne upitne reči” koristi se obrazac: question word + be/auxiliary + subject?"
+        },
+        {
+          "id": "q3",
+          "prompt": "Koje objašnjenje pravila je tačno?",
+          "options": [
+            "Upitna reč stoji na početku, zatim dolazi glagol be ili pomoćni glagol.",
+            "Ova konstrukcija se ne koristi u savremenom engleskom jeziku."
+          ],
+          "correctAnswer": "Upitna reč stoji na početku, zatim dolazi glagol be ili pomoćni glagol.",
+          "explanation": "Upitna reč stoji na početku, zatim dolazi glagol be ili pomoćni glagol."
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "title": "Zapamti",
+      "items": [
+        "Upitna reč stoji na početku, zatim dolazi glagol be ili pomoćni glagol.",
+        "question word + be/auxiliary + subject?"
+      ]
+    }
+  ],
+  "previousLesson": "pre-a1-20",
+  "nextLesson": "a1-01",
+  "relatedWords": [],
+  "seo": {
+    "title": "Osnovne upitne reči — engleski PRE-A1",
+    "description": "Koristi who, what, where, when i how u kratkim pitanjima. Jasno objašnjenje na srpskom sa prirodnim primerom, čestom greškom i kratkom proverom znanja."
+  },
+  "status": "published",
+  "review": {
+    "contentReviewed": true,
+    "reviewedBy": "Automatska sadržajna provera portala",
+    "reviewedAt": "2026-08-24"
+  }
+}

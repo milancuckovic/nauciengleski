@@ -1,0 +1,125 @@
+{
+  "id": "a2-20",
+  "slug": "ljubazna-indirektna-pitanja",
+  "level": "a2",
+  "order": 62,
+  "title": "Polite indirect questions",
+  "titleSr": "Ljubazna indirektna pitanja",
+  "description": "Postavi pitanje učtivije pomoću uvodne fraze.",
+  "prerequisites": [
+    "a2-19"
+  ],
+  "tags": [
+    "Ljubazna indirektna pitanja",
+    "program"
+  ],
+  "grammarTopics": [
+    "ljubazna-indirektna-pitanja"
+  ],
+  "sections": [
+    {
+      "type": "introduction",
+      "title": "Šta ćeš naučiti",
+      "body": [
+        "Postavi pitanje učtivije pomoću uvodne fraze."
+      ]
+    },
+    {
+      "type": "explanation",
+      "title": "Pravilo i značenje",
+      "body": [
+        "Posle Could you tell me koristi potvrdni red reči, bez dodatne inverzije."
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "Obrazac",
+      "formula": "Could you tell me + wh-word + S + V?"
+    },
+    {
+      "type": "examples",
+      "title": "Primer u kontekstu",
+      "examples": [
+        {
+          "en": "Could you tell me where the station is?",
+          "sr": "Možete li mi reći gde je stanica?"
+        }
+      ]
+    },
+    {
+      "type": "serbian-speaker-note",
+      "title": "Obrati pažnju",
+      "body": [
+        "U indirektnom delu koristi potvrdni red the station is."
+      ]
+    },
+    {
+      "type": "common-mistakes",
+      "title": "Česta greška",
+      "mistakes": [
+        {
+          "wrong": "Could you tell me where is the station?",
+          "correct": "Could you tell me where the station is?",
+          "explanation": "U indirektnom delu koristi potvrdni red the station is."
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "title": "Proveri razumevanje",
+      "questions": [
+        {
+          "id": "q1",
+          "prompt": "Izaberi pravilnu rečenicu.",
+          "options": [
+            "Could you tell me where is the station?",
+            "Could you tell me where the station is?"
+          ],
+          "correctAnswer": "Could you tell me where the station is?",
+          "explanation": "U indirektnom delu koristi potvrdni red the station is."
+        },
+        {
+          "id": "q2",
+          "prompt": "Koji obrazac pripada ovoj temi?",
+          "options": [
+            "Could you tell me + wh-word + S + V?",
+            "Pogrešan obrazac: Could you tell me where is the station?"
+          ],
+          "correctAnswer": "Could you tell me + wh-word + S + V?",
+          "explanation": "Za temu „Ljubazna indirektna pitanja” koristi se obrazac: Could you tell me + wh-word + S + V?"
+        },
+        {
+          "id": "q3",
+          "prompt": "Koje objašnjenje pravila je tačno?",
+          "options": [
+            "Posle Could you tell me koristi potvrdni red reči, bez dodatne inverzije.",
+            "Ova konstrukcija se ne koristi u savremenom engleskom jeziku."
+          ],
+          "correctAnswer": "Posle Could you tell me koristi potvrdni red reči, bez dodatne inverzije.",
+          "explanation": "Posle Could you tell me koristi potvrdni red reči, bez dodatne inverzije."
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "title": "Zapamti",
+      "items": [
+        "Posle Could you tell me koristi potvrdni red reči, bez dodatne inverzije.",
+        "Could you tell me + wh-word + S + V?"
+      ]
+    }
+  ],
+  "previousLesson": "a2-19",
+  "nextLesson": "b1-01",
+  "relatedWords": [],
+  "seo": {
+    "title": "Ljubazna indirektna pitanja — engleski A2",
+    "description": "Postavi pitanje učtivije pomoću uvodne fraze. Jasno objašnjenje na srpskom sa prirodnim primerom, čestom greškom i kratkom proverom znanja."
+  },
+  "status": "published",
+  "review": {
+    "contentReviewed": true,
+    "reviewedBy": "Automatska sadržajna provera portala",
+    "reviewedAt": "2026-08-24"
+  }
+}

@@ -1,0 +1,125 @@
+{
+  "id": "c2-15",
+  "slug": "corpus-informed-nuance",
+  "level": "c2",
+  "order": 137,
+  "title": "Corpus-informed nuance",
+  "titleSr": "Nijanse zasnovane na korpusu",
+  "description": "Proceni prirodnost izraza prema kolokaciji, registru i učestalosti, ne samo gramatičkoj mogućnosti.",
+  "prerequisites": [
+    "c2-14"
+  ],
+  "tags": [
+    "Nijanse zasnovane na korpusu",
+    "program"
+  ],
+  "grammarTopics": [
+    "corpus-informed-nuance"
+  ],
+  "sections": [
+    {
+      "type": "introduction",
+      "title": "Šta ćeš naučiti",
+      "body": [
+        "Proceni prirodnost izraza prema kolokaciji, registru i učestalosti, ne samo gramatičkoj mogućnosti."
+      ]
+    },
+    {
+      "type": "explanation",
+      "title": "Pravilo i značenje",
+      "body": [
+        "Gramatički ispravan spoj može biti neuobičajen; korpus pomaže da izabereš tipičnu kolokaciju."
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "Obrazac",
+      "formula": "possible phrase → attested collocation → register check"
+    },
+    {
+      "type": "examples",
+      "title": "Primer u kontekstu",
+      "examples": [
+        {
+          "en": "The findings provide compelling evidence for the hypothesis.",
+          "sr": "Nalazi pružaju uverljive dokaze za hipotezu."
+        }
+      ]
+    },
+    {
+      "type": "serbian-speaker-note",
+      "title": "Obrati pažnju",
+      "body": [
+        "Compelling evidence je ustaljena akademska kolokacija; delicious nije semantički prikladno."
+      ]
+    },
+    {
+      "type": "common-mistakes",
+      "title": "Česta greška",
+      "mistakes": [
+        {
+          "wrong": "The findings give delicious evidence for the hypothesis.",
+          "correct": "The findings provide compelling evidence for the hypothesis.",
+          "explanation": "Compelling evidence je ustaljena akademska kolokacija; delicious nije semantički prikladno."
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "title": "Proveri razumevanje",
+      "questions": [
+        {
+          "id": "q1",
+          "prompt": "Izaberi pravilnu rečenicu.",
+          "options": [
+            "The findings give delicious evidence for the hypothesis.",
+            "The findings provide compelling evidence for the hypothesis."
+          ],
+          "correctAnswer": "The findings provide compelling evidence for the hypothesis.",
+          "explanation": "Compelling evidence je ustaljena akademska kolokacija; delicious nije semantički prikladno."
+        },
+        {
+          "id": "q2",
+          "prompt": "Koji obrazac pripada ovoj temi?",
+          "options": [
+            "possible phrase → attested collocation → register check",
+            "Pogrešan obrazac: The findings give delicious evidence for the hypothesis."
+          ],
+          "correctAnswer": "possible phrase → attested collocation → register check",
+          "explanation": "Za temu „Nijanse zasnovane na korpusu” koristi se obrazac: possible phrase → attested collocation → register check"
+        },
+        {
+          "id": "q3",
+          "prompt": "Koje objašnjenje pravila je tačno?",
+          "options": [
+            "Gramatički ispravan spoj može biti neuobičajen; korpus pomaže da izabereš tipičnu kolokaciju.",
+            "Ova konstrukcija se ne koristi u savremenom engleskom jeziku."
+          ],
+          "correctAnswer": "Gramatički ispravan spoj može biti neuobičajen; korpus pomaže da izabereš tipičnu kolokaciju.",
+          "explanation": "Gramatički ispravan spoj može biti neuobičajen; korpus pomaže da izabereš tipičnu kolokaciju."
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "title": "Zapamti",
+      "items": [
+        "Gramatički ispravan spoj može biti neuobičajen; korpus pomaže da izabereš tipičnu kolokaciju.",
+        "possible phrase → attested collocation → register check"
+      ]
+    }
+  ],
+  "previousLesson": "c2-14",
+  "nextLesson": "c2-16",
+  "relatedWords": [],
+  "seo": {
+    "title": "Nijanse zasnovane na korpusu — engleski C2",
+    "description": "Proceni prirodnost izraza prema kolokaciji, registru i učestalosti, ne samo gramatičkoj mogućnosti. Jasno objašnjenje na srpskom sa prirodnim primerom, čestom greško"
+  },
+  "status": "published",
+  "review": {
+    "contentReviewed": true,
+    "reviewedBy": "Automatska sadržajna provera portala",
+    "reviewedAt": "2026-08-24"
+  }
+}

@@ -1,0 +1,125 @@
+{
+  "id": "a1-21",
+  "slug": "pokazne-zamenice",
+  "level": "a1",
+  "order": 42,
+  "title": "This, that, these, those",
+  "titleSr": "This, that, these, those",
+  "description": "Pokaži bliske i udaljene predmete u jednini i množini.",
+  "prerequisites": [
+    "a1-20"
+  ],
+  "tags": [
+    "This, that, these, those",
+    "program"
+  ],
+  "grammarTopics": [
+    "pokazne-zamenice"
+  ],
+  "sections": [
+    {
+      "type": "introduction",
+      "title": "Šta ćeš naučiti",
+      "body": [
+        "Pokaži bliske i udaljene predmete u jednini i množini."
+      ]
+    },
+    {
+      "type": "explanation",
+      "title": "Pravilo i značenje",
+      "body": [
+        "This/these su za blizinu, that/those za udaljenost; this/that su jednina."
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "Obrazac",
+      "formula": "this/that + singular | these/those + plural"
+    },
+    {
+      "type": "examples",
+      "title": "Primer u kontekstu",
+      "examples": [
+        {
+          "en": "Those shoes are very comfortable.",
+          "sr": "One cipele su veoma udobne."
+        }
+      ]
+    },
+    {
+      "type": "serbian-speaker-note",
+      "title": "Obrati pažnju",
+      "body": [
+        "Množina shoes zahteva those, ne that."
+      ]
+    },
+    {
+      "type": "common-mistakes",
+      "title": "Česta greška",
+      "mistakes": [
+        {
+          "wrong": "That shoes are comfortable.",
+          "correct": "Those shoes are comfortable.",
+          "explanation": "Množina shoes zahteva those, ne that."
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "title": "Proveri razumevanje",
+      "questions": [
+        {
+          "id": "q1",
+          "prompt": "Izaberi pravilnu rečenicu.",
+          "options": [
+            "That shoes are comfortable.",
+            "Those shoes are comfortable."
+          ],
+          "correctAnswer": "Those shoes are comfortable.",
+          "explanation": "Množina shoes zahteva those, ne that."
+        },
+        {
+          "id": "q2",
+          "prompt": "Koji obrazac pripada ovoj temi?",
+          "options": [
+            "this/that + singular | these/those + plural",
+            "Pogrešan obrazac: That shoes are comfortable."
+          ],
+          "correctAnswer": "this/that + singular | these/those + plural",
+          "explanation": "Za temu „This, that, these, those” koristi se obrazac: this/that + singular | these/those + plural"
+        },
+        {
+          "id": "q3",
+          "prompt": "Koje objašnjenje pravila je tačno?",
+          "options": [
+            "This/these su za blizinu, that/those za udaljenost; this/that su jednina.",
+            "Ova konstrukcija se ne koristi u savremenom engleskom jeziku."
+          ],
+          "correctAnswer": "This/these su za blizinu, that/those za udaljenost; this/that su jednina.",
+          "explanation": "This/these su za blizinu, that/those za udaljenost; this/that su jednina."
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "title": "Zapamti",
+      "items": [
+        "This/these su za blizinu, that/those za udaljenost; this/that su jednina.",
+        "this/that + singular | these/those + plural"
+      ]
+    }
+  ],
+  "previousLesson": "a1-20",
+  "nextLesson": "a2-01",
+  "relatedWords": [],
+  "seo": {
+    "title": "This, that, these, those — engleski A1",
+    "description": "Pokaži bliske i udaljene predmete u jednini i množini. Jasno objašnjenje na srpskom sa prirodnim primerom, čestom greškom i kratkom proverom znanja."
+  },
+  "status": "published",
+  "review": {
+    "contentReviewed": true,
+    "reviewedBy": "Automatska sadržajna provera portala",
+    "reviewedAt": "2026-08-24"
+  }
+}

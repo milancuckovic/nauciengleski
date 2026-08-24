@@ -1,0 +1,1338 @@
+{
+  "version": 2,
+  "updatedAt": "2026-08-24",
+  "definition": {
+    "planned": "Tema je u planu.",
+    "draft": "Tekst se piše.",
+    "reviewed": "Tekst je prošao evidentiranu proveru; vrsta provere je navedena uz lekciju.",
+    "published": "Lekcija je javno dostupna i prošla je validaciju."
+  },
+  "reviewPolicy": "Automatska sadržajna provera potvrđuje strukturu i osnovnu doslednost, ali nije zamena za nezavisnu stručnu recenziju.",
+  "totals": {
+    "lessons": 142,
+    "published": 142,
+    "automatedContentChecks": 138
+  },
+  "levels": {
+    "pre-a1": {
+      "total": 21,
+      "published": 21,
+      "lessons": [
+        {
+          "id": "pre-a1-01",
+          "slug": "pozdravi-i-predstavljanje",
+          "title": "Hello! My name is...",
+          "titleSr": "Pozdravi i predstavljanje",
+          "status": "published",
+          "reviewedBy": "Urednička provera portala",
+          "reviewedAt": "2026-08-24"
+        },
+        {
+          "id": "pre-a1-02",
+          "slug": "engleski-alfabet",
+          "title": "The English alphabet",
+          "titleSr": "Engleski alfabet",
+          "status": "published",
+          "reviewedBy": "Automatska sadržajna provera portala",
+          "reviewedAt": "2026-08-24"
+        },
+        {
+          "id": "pre-a1-03",
+          "slug": "brojevi-od-0-do-100",
+          "title": "Numbers from 0 to 100",
+          "titleSr": "Brojevi od 0 do 100",
+          "status": "published",
+          "reviewedBy": "Automatska sadržajna provera portala",
+          "reviewedAt": "2026-08-24"
+        },
+        {
+          "id": "pre-a1-04",
+          "slug": "predmeti-u-ucionici",
+          "title": "Things in the classroom",
+          "titleSr": "Predmeti u učionici",
+          "status": "published",
+          "reviewedBy": "Automatska sadržajna provera portala",
+          "reviewedAt": "2026-08-24"
+        },
+        {
+          "id": "pre-a1-05",
+          "slug": "porodica",
+          "title": "My family",
+          "titleSr": "Moja porodica",
+          "status": "published",
+          "reviewedBy": "Automatska sadržajna provera portala",
+          "reviewedAt": "2026-08-24"
+        },
+        {
+          "id": "pre-a1-06",
+          "slug": "boje-i-oblici",
+          "title": "Colours and shapes",
+          "titleSr": "Boje i oblici",
+          "status": "published",
+          "reviewedBy": "Automatska sadržajna provera portala",
+          "reviewedAt": "2026-08-24"
+        },
+        {
+          "id": "pre-a1-07",
+          "slug": "dani-i-delovi-dana",
+          "title": "Days and parts of the day",
+          "titleSr": "Dani i delovi dana",
+          "status": "published",
+          "reviewedBy": "Automatska sadržajna provera portala",
+          "reviewedAt": "2026-08-24"
+        },
+        {
+          "id": "pre-a1-08",
+          "slug": "koliko-je-sati",
+          "title": "What time is it?",
+          "titleSr": "Koliko je sati?",
+          "status": "published",
+          "reviewedBy": "Automatska sadržajna provera portala",
+          "reviewedAt": "2026-08-24"
+        },
+        {
+          "id": "pre-a1-09",
+          "slug": "hrana-i-pice",
+          "title": "Food and drinks",
+          "titleSr": "Hrana i piće",
+          "status": "published",
+          "reviewedBy": "Automatska sadržajna provera portala",
+          "reviewedAt": "2026-08-24"
+        },
+        {
+          "id": "pre-a1-10",
+          "slug": "stvari-u-kuci",
+          "title": "Things at home",
+          "titleSr": "Stvari u kući",
+          "status": "published",
+          "reviewedBy": "Automatska sadržajna provera portala",
+          "reviewedAt": "2026-08-24"
+        },
+        {
+          "id": "pre-a1-11",
+          "slug": "osnovna-uputstva",
+          "title": "Simple directions",
+          "titleSr": "Osnovna uputstva",
+          "status": "published",
+          "reviewedBy": "Automatska sadržajna provera portala",
+          "reviewedAt": "2026-08-24"
+        },
+        {
+          "id": "pre-a1-12",
+          "slug": "licni-podaci",
+          "title": "Personal information",
+          "titleSr": "Lični podaci",
+          "status": "published",
+          "reviewedBy": "Automatska sadržajna provera portala",
+          "reviewedAt": "2026-08-24"
+        },
+        {
+          "id": "pre-a1-13",
+          "slug": "zemlje-i-nacionalnosti",
+          "title": "Countries and nationalities",
+          "titleSr": "Zemlje i nacionalnosti",
+          "status": "published",
+          "reviewedBy": "Automatska sadržajna provera portala",
+          "reviewedAt": "2026-08-24"
+        },
+        {
+          "id": "pre-a1-14",
+          "slug": "delovi-tela",
+          "title": "Parts of the body",
+          "titleSr": "Delovi tela",
+          "status": "published",
+          "reviewedBy": "Automatska sadržajna provera portala",
+          "reviewedAt": "2026-08-24"
+        },
+        {
+          "id": "pre-a1-15",
+          "slug": "odeca",
+          "title": "Clothes",
+          "titleSr": "Odeća",
+          "status": "published",
+          "reviewedBy": "Automatska sadržajna provera portala",
+          "reviewedAt": "2026-08-24"
+        },
+        {
+          "id": "pre-a1-16",
+          "slug": "vreme-napolju",
+          "title": "Basic weather",
+          "titleSr": "Osnovni izrazi za vreme",
+          "status": "published",
+          "reviewedBy": "Automatska sadržajna provera portala",
+          "reviewedAt": "2026-08-24"
+        },
+        {
+          "id": "pre-a1-17",
+          "slug": "zivotinje",
+          "title": "Animals",
+          "titleSr": "Životinje",
+          "status": "published",
+          "reviewedBy": "Automatska sadržajna provera portala",
+          "reviewedAt": "2026-08-24"
+        },
+        {
+          "id": "pre-a1-18",
+          "slug": "prevoz",
+          "title": "Transport",
+          "titleSr": "Prevoz",
+          "status": "published",
+          "reviewedBy": "Automatska sadržajna provera portala",
+          "reviewedAt": "2026-08-24"
+        },
+        {
+          "id": "pre-a1-19",
+          "slug": "mesta-u-gradu",
+          "title": "Places in town",
+          "titleSr": "Mesta u gradu",
+          "status": "published",
+          "reviewedBy": "Automatska sadržajna provera portala",
+          "reviewedAt": "2026-08-24"
+        },
+        {
+          "id": "pre-a1-20",
+          "slug": "svakodnevna-rutina",
+          "title": "My daily routine",
+          "titleSr": "Moja dnevna rutina",
+          "status": "published",
+          "reviewedBy": "Automatska sadržajna provera portala",
+          "reviewedAt": "2026-08-24"
+        },
+        {
+          "id": "pre-a1-21",
+          "slug": "osnovna-pitanja",
+          "title": "Basic question words",
+          "titleSr": "Osnovne upitne reči",
+          "status": "published",
+          "reviewedBy": "Automatska sadržajna provera portala",
+          "reviewedAt": "2026-08-24"
+        }
+      ]
+    },
+    "a1": {
+      "total": 21,
+      "published": 21,
+      "lessons": [
+        {
+          "id": "a1-01",
+          "slug": "clanovi-a-an-the",
+          "title": "Articles: a, an and the",
+          "titleSr": "Članovi a, an i the",
+          "status": "published",
+          "reviewedBy": "Urednička provera portala",
+          "reviewedAt": "2026-08-24"
+        },
+        {
+          "id": "a1-02",
+          "slug": "glagol-to-be",
+          "title": "The verb be",
+          "titleSr": "Glagol to be",
+          "status": "published",
+          "reviewedBy": "Automatska sadržajna provera portala",
+          "reviewedAt": "2026-08-24"
+        },
+        {
+          "id": "a1-03",
+          "slug": "licne-i-prisvojne-zamenice",
+          "title": "Subject and possessive words",
+          "titleSr": "Lične i prisvojne reči",
+          "status": "published",
+          "reviewedBy": "Automatska sadržajna provera portala",
+          "reviewedAt": "2026-08-24"
+        },
+        {
+          "id": "a1-04",
+          "slug": "have-got",
+          "title": "Have got",
+          "titleSr": "Glagol have got",
+          "status": "published",
+          "reviewedBy": "Automatska sadržajna provera portala",
+          "reviewedAt": "2026-08-24"
+        },
+        {
+          "id": "a1-05",
+          "slug": "present-simple",
+          "title": "Present Simple",
+          "titleSr": "Present Simple vreme",
+          "status": "published",
+          "reviewedBy": "Automatska sadržajna provera portala",
+          "reviewedAt": "2026-08-24"
+        },
+        {
+          "id": "a1-06",
+          "slug": "pitanja-sa-do",
+          "title": "Questions with do",
+          "titleSr": "Pitanja sa pomoćnim do",
+          "status": "published",
+          "reviewedBy": "Automatska sadržajna provera portala",
+          "reviewedAt": "2026-08-24"
+        },
+        {
+          "id": "a1-07",
+          "slug": "there-is-there-are",
+          "title": "There is and there are",
+          "titleSr": "There is i there are",
+          "status": "published",
+          "reviewedBy": "Automatska sadržajna provera portala",
+          "reviewedAt": "2026-08-24"
+        },
+        {
+          "id": "a1-08",
+          "slug": "mnozina-imenica",
+          "title": "Plural nouns",
+          "titleSr": "Množina imenica",
+          "status": "published",
+          "reviewedBy": "Automatska sadržajna provera portala",
+          "reviewedAt": "2026-08-24"
+        },
+        {
+          "id": "a1-09",
+          "slug": "can-i-cant",
+          "title": "Can and can't",
+          "titleSr": "Modalni glagol can",
+          "status": "published",
+          "reviewedBy": "Automatska sadržajna provera portala",
+          "reviewedAt": "2026-08-24"
+        },
+        {
+          "id": "a1-10",
+          "slug": "brojive-i-nebrojive-imenice",
+          "title": "Countable and uncountable nouns",
+          "titleSr": "Brojive i nebrojive imenice",
+          "status": "published",
+          "reviewedBy": "Automatska sadržajna provera portala",
+          "reviewedAt": "2026-08-24"
+        },
+        {
+          "id": "a1-11",
+          "slug": "predlozi-mesta",
+          "title": "Prepositions of place",
+          "titleSr": "Predlozi mesta",
+          "status": "published",
+          "reviewedBy": "Automatska sadržajna provera portala",
+          "reviewedAt": "2026-08-24"
+        },
+        {
+          "id": "a1-12",
+          "slug": "objekatske-zamenice",
+          "title": "Object pronouns",
+          "titleSr": "Objekatske zamenice",
+          "status": "published",
+          "reviewedBy": "Automatska sadržajna provera portala",
+          "reviewedAt": "2026-08-24"
+        },
+        {
+          "id": "a1-13",
+          "slug": "prisvojno-s",
+          "title": "Possessive 's",
+          "titleSr": "Prisvojno 's",
+          "status": "published",
+          "reviewedBy": "Automatska sadržajna provera portala",
+          "reviewedAt": "2026-08-24"
+        },
+        {
+          "id": "a1-14",
+          "slug": "imperativ",
+          "title": "Imperatives",
+          "titleSr": "Imperativ",
+          "status": "published",
+          "reviewedBy": "Automatska sadržajna provera portala",
+          "reviewedAt": "2026-08-24"
+        },
+        {
+          "id": "a1-15",
+          "slug": "prilozi-ucestalosti",
+          "title": "Adverbs of frequency",
+          "titleSr": "Prilozi učestalosti",
+          "status": "published",
+          "reviewedBy": "Automatska sadržajna provera portala",
+          "reviewedAt": "2026-08-24"
+        },
+        {
+          "id": "a1-16",
+          "slug": "present-continuous-sada",
+          "title": "Present Continuous now",
+          "titleSr": "Present Continuous za radnju sada",
+          "status": "published",
+          "reviewedBy": "Automatska sadržajna provera portala",
+          "reviewedAt": "2026-08-24"
+        },
+        {
+          "id": "a1-17",
+          "slug": "like-plus-ing",
+          "title": "Like and -ing",
+          "titleSr": "Like + glagol na -ing",
+          "status": "published",
+          "reviewedBy": "Automatska sadržajna provera portala",
+          "reviewedAt": "2026-08-24"
+        },
+        {
+          "id": "a1-18",
+          "slug": "past-simple-be",
+          "title": "Past Simple of be",
+          "titleSr": "Prošlo vreme glagola be",
+          "status": "published",
+          "reviewedBy": "Automatska sadržajna provera portala",
+          "reviewedAt": "2026-08-24"
+        },
+        {
+          "id": "a1-19",
+          "slug": "predlozi-vremena",
+          "title": "Prepositions of time",
+          "titleSr": "Predlozi vremena",
+          "status": "published",
+          "reviewedBy": "Automatska sadržajna provera portala",
+          "reviewedAt": "2026-08-24"
+        },
+        {
+          "id": "a1-20",
+          "slug": "wh-pitanja",
+          "title": "Wh- questions",
+          "titleSr": "Wh- pitanja",
+          "status": "published",
+          "reviewedBy": "Automatska sadržajna provera portala",
+          "reviewedAt": "2026-08-24"
+        },
+        {
+          "id": "a1-21",
+          "slug": "pokazne-zamenice",
+          "title": "This, that, these, those",
+          "titleSr": "This, that, these, those",
+          "status": "published",
+          "reviewedBy": "Automatska sadržajna provera portala",
+          "reviewedAt": "2026-08-24"
+        }
+      ]
+    },
+    "a2": {
+      "total": 20,
+      "published": 20,
+      "lessons": [
+        {
+          "id": "a2-01",
+          "slug": "past-simple",
+          "title": "Past Simple",
+          "titleSr": "Past Simple vreme",
+          "status": "published",
+          "reviewedBy": "Automatska sadržajna provera portala",
+          "reviewedAt": "2026-08-24"
+        },
+        {
+          "id": "a2-02",
+          "slug": "past-continuous",
+          "title": "Past Continuous",
+          "titleSr": "Past Continuous vreme",
+          "status": "published",
+          "reviewedBy": "Automatska sadržajna provera portala",
+          "reviewedAt": "2026-08-24"
+        },
+        {
+          "id": "a2-03",
+          "slug": "going-to-planovi",
+          "title": "Be going to",
+          "titleSr": "Planovi sa going to",
+          "status": "published",
+          "reviewedBy": "Automatska sadržajna provera portala",
+          "reviewedAt": "2026-08-24"
+        },
+        {
+          "id": "a2-04",
+          "slug": "will-odluke-i-predvidjanja",
+          "title": "Will for decisions and predictions",
+          "titleSr": "Will za odluke i predviđanja",
+          "status": "published",
+          "reviewedBy": "Automatska sadržajna provera portala",
+          "reviewedAt": "2026-08-24"
+        },
+        {
+          "id": "a2-05",
+          "slug": "komparativ-i-superlativ",
+          "title": "Comparatives and superlatives",
+          "titleSr": "Komparativ i superlativ",
+          "status": "published",
+          "reviewedBy": "Automatska sadržajna provera portala",
+          "reviewedAt": "2026-08-24"
+        },
+        {
+          "id": "a2-06",
+          "slug": "some-any-much-many",
+          "title": "Some, any, much and many",
+          "titleSr": "Some, any, much i many",
+          "status": "published",
+          "reviewedBy": "Automatska sadržajna provera portala",
+          "reviewedAt": "2026-08-24"
+        },
+        {
+          "id": "a2-07",
+          "slug": "present-continuous-za-dogovor",
+          "title": "Present Continuous for arrangements",
+          "titleSr": "Present Continuous za dogovor",
+          "status": "published",
+          "reviewedBy": "Automatska sadržajna provera portala",
+          "reviewedAt": "2026-08-24"
+        },
+        {
+          "id": "a2-08",
+          "slug": "should-must-have-to",
+          "title": "Should, must and have to",
+          "titleSr": "Should, must i have to",
+          "status": "published",
+          "reviewedBy": "Automatska sadržajna provera portala",
+          "reviewedAt": "2026-08-24"
+        },
+        {
+          "id": "a2-09",
+          "slug": "first-conditional",
+          "title": "First Conditional",
+          "titleSr": "Prvi kondicional",
+          "status": "published",
+          "reviewedBy": "Automatska sadržajna provera portala",
+          "reviewedAt": "2026-08-24"
+        },
+        {
+          "id": "a2-10",
+          "slug": "gerund-i-infinitiv-osnove",
+          "title": "Gerund and infinitive basics",
+          "titleSr": "Osnove gerunda i infinitiva",
+          "status": "published",
+          "reviewedBy": "Automatska sadržajna provera portala",
+          "reviewedAt": "2026-08-24"
+        },
+        {
+          "id": "a2-11",
+          "slug": "present-perfect-uvod",
+          "title": "Present Perfect basics",
+          "titleSr": "Uvod u Present Perfect",
+          "status": "published",
+          "reviewedBy": "Automatska sadržajna provera portala",
+          "reviewedAt": "2026-08-24"
+        },
+        {
+          "id": "a2-12",
+          "slug": "since-i-for",
+          "title": "Since and for",
+          "titleSr": "Since i for",
+          "status": "published",
+          "reviewedBy": "Automatska sadržajna provera portala",
+          "reviewedAt": "2026-08-24"
+        },
+        {
+          "id": "a2-13",
+          "slug": "zero-conditional",
+          "title": "Zero Conditional",
+          "titleSr": "Nulti kondicional",
+          "status": "published",
+          "reviewedBy": "Automatska sadržajna provera portala",
+          "reviewedAt": "2026-08-24"
+        },
+        {
+          "id": "a2-14",
+          "slug": "who-i-which",
+          "title": "Who and which",
+          "titleSr": "Who i which u opisima",
+          "status": "published",
+          "reviewedBy": "Automatska sadržajna provera portala",
+          "reviewedAt": "2026-08-24"
+        },
+        {
+          "id": "a2-15",
+          "slug": "present-passive",
+          "title": "Present Simple Passive",
+          "titleSr": "Pasiv u sadašnjem vremenu",
+          "status": "published",
+          "reviewedBy": "Automatska sadržajna provera portala",
+          "reviewedAt": "2026-08-24"
+        },
+        {
+          "id": "a2-16",
+          "slug": "infinitiv-namere",
+          "title": "Infinitive of purpose",
+          "titleSr": "Infinitiv za nameru",
+          "status": "published",
+          "reviewedBy": "Automatska sadržajna provera portala",
+          "reviewedAt": "2026-08-24"
+        },
+        {
+          "id": "a2-17",
+          "slug": "too-i-enough",
+          "title": "Too and enough",
+          "titleSr": "Too i enough",
+          "status": "published",
+          "reviewedBy": "Automatska sadržajna provera portala",
+          "reviewedAt": "2026-08-24"
+        },
+        {
+          "id": "a2-18",
+          "slug": "so-i-such",
+          "title": "So and such",
+          "titleSr": "So i such",
+          "status": "published",
+          "reviewedBy": "Automatska sadržajna provera portala",
+          "reviewedAt": "2026-08-24"
+        },
+        {
+          "id": "a2-19",
+          "slug": "povratne-zamenice",
+          "title": "Reflexive pronouns",
+          "titleSr": "Povratne zamenice",
+          "status": "published",
+          "reviewedBy": "Automatska sadržajna provera portala",
+          "reviewedAt": "2026-08-24"
+        },
+        {
+          "id": "a2-20",
+          "slug": "ljubazna-indirektna-pitanja",
+          "title": "Polite indirect questions",
+          "titleSr": "Ljubazna indirektna pitanja",
+          "status": "published",
+          "reviewedBy": "Automatska sadržajna provera portala",
+          "reviewedAt": "2026-08-24"
+        }
+      ]
+    },
+    "b1": {
+      "total": 20,
+      "published": 20,
+      "lessons": [
+        {
+          "id": "b1-01",
+          "slug": "present-perfect-ili-past-simple",
+          "title": "Present Perfect or Past Simple?",
+          "titleSr": "Present Perfect ili Past Simple?",
+          "status": "published",
+          "reviewedBy": "Urednička provera portala",
+          "reviewedAt": "2026-08-24"
+        },
+        {
+          "id": "b1-02",
+          "slug": "present-simple-i-continuous",
+          "title": "Present Simple vs Present Continuous",
+          "titleSr": "Present Simple i Continuous",
+          "status": "published",
+          "reviewedBy": "Automatska sadržajna provera portala",
+          "reviewedAt": "2026-08-24"
+        },
+        {
+          "id": "b1-03",
+          "slug": "relative-clauses",
+          "title": "Relative clauses",
+          "titleSr": "Odnosne rečenice",
+          "status": "published",
+          "reviewedBy": "Automatska sadržajna provera portala",
+          "reviewedAt": "2026-08-24"
+        },
+        {
+          "id": "b1-04",
+          "slug": "second-conditional",
+          "title": "Second Conditional",
+          "titleSr": "Drugi kondicional",
+          "status": "published",
+          "reviewedBy": "Automatska sadržajna provera portala",
+          "reviewedAt": "2026-08-24"
+        },
+        {
+          "id": "b1-05",
+          "slug": "pasiv-osnove",
+          "title": "The passive voice",
+          "titleSr": "Osnove pasiva",
+          "status": "published",
+          "reviewedBy": "Automatska sadržajna provera portala",
+          "reviewedAt": "2026-08-24"
+        },
+        {
+          "id": "b1-06",
+          "slug": "reported-speech-osnove",
+          "title": "Reported speech basics",
+          "titleSr": "Osnove indirektnog govora",
+          "status": "published",
+          "reviewedBy": "Automatska sadržajna provera portala",
+          "reviewedAt": "2026-08-24"
+        },
+        {
+          "id": "b1-07",
+          "slug": "modalni-glagoli-zakljucivanja",
+          "title": "Modals of deduction",
+          "titleSr": "Modalni glagoli zaključivanja",
+          "status": "published",
+          "reviewedBy": "Automatska sadržajna provera portala",
+          "reviewedAt": "2026-08-24"
+        },
+        {
+          "id": "b1-08",
+          "slug": "used-to",
+          "title": "Used to",
+          "titleSr": "Prošle navike sa used to",
+          "status": "published",
+          "reviewedBy": "Automatska sadržajna provera portala",
+          "reviewedAt": "2026-08-24"
+        },
+        {
+          "id": "b1-09",
+          "slug": "gerund-i-infinitiv-promena-znacenja",
+          "title": "Gerund or infinitive: meaning changes",
+          "titleSr": "Gerund i infinitiv: promena značenja",
+          "status": "published",
+          "reviewedBy": "Automatska sadržajna provera portala",
+          "reviewedAt": "2026-08-24"
+        },
+        {
+          "id": "b1-10",
+          "slug": "phrasal-verbs-osnove",
+          "title": "Common phrasal verbs",
+          "titleSr": "Osnovni frazalni glagoli",
+          "status": "published",
+          "reviewedBy": "Automatska sadržajna provera portala",
+          "reviewedAt": "2026-08-24"
+        },
+        {
+          "id": "b1-11",
+          "slug": "future-continuous",
+          "title": "Future Continuous",
+          "titleSr": "Future Continuous",
+          "status": "published",
+          "reviewedBy": "Automatska sadržajna provera portala",
+          "reviewedAt": "2026-08-24"
+        },
+        {
+          "id": "b1-12",
+          "slug": "past-perfect",
+          "title": "Past Perfect",
+          "titleSr": "Past Perfect",
+          "status": "published",
+          "reviewedBy": "Automatska sadržajna provera portala",
+          "reviewedAt": "2026-08-24"
+        },
+        {
+          "id": "b1-13",
+          "slug": "pasiv-kroz-vremena",
+          "title": "Passive across tenses",
+          "titleSr": "Pasiv kroz vremena",
+          "status": "published",
+          "reviewedBy": "Automatska sadržajna provera portala",
+          "reviewedAt": "2026-08-24"
+        },
+        {
+          "id": "b1-14",
+          "slug": "reported-questions",
+          "title": "Reported questions",
+          "titleSr": "Indirektno prenošenje pitanja",
+          "status": "published",
+          "reviewedBy": "Automatska sadržajna provera portala",
+          "reviewedAt": "2026-08-24"
+        },
+        {
+          "id": "b1-15",
+          "slug": "non-defining-relative",
+          "title": "Non-defining relative clauses",
+          "titleSr": "Dopunske odnosne rečenice",
+          "status": "published",
+          "reviewedBy": "Automatska sadržajna provera portala",
+          "reviewedAt": "2026-08-24"
+        },
+        {
+          "id": "b1-16",
+          "slug": "obaveza-u-proslosti",
+          "title": "Past obligation",
+          "titleSr": "Obaveza u prošlosti",
+          "status": "published",
+          "reviewedBy": "Automatska sadržajna provera portala",
+          "reviewedAt": "2026-08-24"
+        },
+        {
+          "id": "b1-17",
+          "slug": "conditionals-review",
+          "title": "Conditionals review",
+          "titleSr": "Pregled kondicionala",
+          "status": "published",
+          "reviewedBy": "Automatska sadržajna provera portala",
+          "reviewedAt": "2026-08-24"
+        },
+        {
+          "id": "b1-18",
+          "slug": "narrative-tenses",
+          "title": "Narrative tenses",
+          "titleSr": "Vremena u pripovedanju",
+          "status": "published",
+          "reviewedBy": "Automatska sadržajna provera portala",
+          "reviewedAt": "2026-08-24"
+        },
+        {
+          "id": "b1-19",
+          "slug": "generic-articles",
+          "title": "Articles for general meaning",
+          "titleSr": "Članovi u opštem značenju",
+          "status": "published",
+          "reviewedBy": "Automatska sadržajna provera portala",
+          "reviewedAt": "2026-08-24"
+        },
+        {
+          "id": "b1-20",
+          "slug": "linkers-contrast",
+          "title": "Linkers of contrast",
+          "titleSr": "Veznici suprotnosti",
+          "status": "published",
+          "reviewedBy": "Automatska sadržajna provera portala",
+          "reviewedAt": "2026-08-24"
+        }
+      ]
+    },
+    "b2": {
+      "total": 20,
+      "published": 20,
+      "lessons": [
+        {
+          "id": "b2-01",
+          "slug": "third-conditional",
+          "title": "Third Conditional",
+          "titleSr": "Treći kondicional",
+          "status": "published",
+          "reviewedBy": "Automatska sadržajna provera portala",
+          "reviewedAt": "2026-08-24"
+        },
+        {
+          "id": "b2-02",
+          "slug": "mixed-conditionals",
+          "title": "Mixed conditionals",
+          "titleSr": "Mešoviti kondicionali",
+          "status": "published",
+          "reviewedBy": "Automatska sadržajna provera portala",
+          "reviewedAt": "2026-08-24"
+        },
+        {
+          "id": "b2-03",
+          "slug": "napredni-pasiv",
+          "title": "Advanced passive structures",
+          "titleSr": "Napredne pasivne konstrukcije",
+          "status": "published",
+          "reviewedBy": "Automatska sadržajna provera portala",
+          "reviewedAt": "2026-08-24"
+        },
+        {
+          "id": "b2-04",
+          "slug": "reported-speech-napredno",
+          "title": "Advanced reported speech",
+          "titleSr": "Napredni indirektni govor",
+          "status": "published",
+          "reviewedBy": "Automatska sadržajna provera portala",
+          "reviewedAt": "2026-08-24"
+        },
+        {
+          "id": "b2-05",
+          "slug": "wish-if-only",
+          "title": "Wish and if only",
+          "titleSr": "Wish i if only",
+          "status": "published",
+          "reviewedBy": "Automatska sadržajna provera portala",
+          "reviewedAt": "2026-08-24"
+        },
+        {
+          "id": "b2-06",
+          "slug": "modalni-glagoli-u-proslosti",
+          "title": "Past modal meanings",
+          "titleSr": "Modalni glagoli za prošlost",
+          "status": "published",
+          "reviewedBy": "Automatska sadržajna provera portala",
+          "reviewedAt": "2026-08-24"
+        },
+        {
+          "id": "b2-07",
+          "slug": "participle-clauses",
+          "title": "Participle clauses",
+          "titleSr": "Participijalne rečenice",
+          "status": "published",
+          "reviewedBy": "Automatska sadržajna provera portala",
+          "reviewedAt": "2026-08-24"
+        },
+        {
+          "id": "b2-08",
+          "slug": "clanovi-napredna-upotreba",
+          "title": "Articles: advanced use",
+          "titleSr": "Napredna upotreba članova",
+          "status": "published",
+          "reviewedBy": "Automatska sadržajna provera portala",
+          "reviewedAt": "2026-08-24"
+        },
+        {
+          "id": "b2-09",
+          "slug": "causative-have",
+          "title": "Have something done",
+          "titleSr": "Kauzativ have something done",
+          "status": "published",
+          "reviewedBy": "Automatska sadržajna provera portala",
+          "reviewedAt": "2026-08-24"
+        },
+        {
+          "id": "b2-10",
+          "slug": "cleft-sentences",
+          "title": "Cleft sentences",
+          "titleSr": "Rascepljene rečenice za naglašavanje",
+          "status": "published",
+          "reviewedBy": "Automatska sadržajna provera portala",
+          "reviewedAt": "2026-08-24"
+        },
+        {
+          "id": "b2-11",
+          "slug": "future-perfect",
+          "title": "Future Perfect",
+          "titleSr": "Future Perfect",
+          "status": "published",
+          "reviewedBy": "Automatska sadržajna provera portala",
+          "reviewedAt": "2026-08-24"
+        },
+        {
+          "id": "b2-12",
+          "slug": "reporting-verb-patterns",
+          "title": "Reporting verb patterns",
+          "titleSr": "Obrasci uz glagole izveštavanja",
+          "status": "published",
+          "reviewedBy": "Automatska sadržajna provera portala",
+          "reviewedAt": "2026-08-24"
+        },
+        {
+          "id": "b2-13",
+          "slug": "reduced-relative-clauses",
+          "title": "Reduced relative clauses",
+          "titleSr": "Skraćene odnosne rečenice",
+          "status": "published",
+          "reviewedBy": "Automatska sadržajna provera portala",
+          "reviewedAt": "2026-08-24"
+        },
+        {
+          "id": "b2-14",
+          "slug": "advanced-gerund-infinitive",
+          "title": "Advanced gerund and infinitive",
+          "titleSr": "Napredni gerund i infinitiv",
+          "status": "published",
+          "reviewedBy": "Automatska sadržajna provera portala",
+          "reviewedAt": "2026-08-24"
+        },
+        {
+          "id": "b2-15",
+          "slug": "discourse-markers",
+          "title": "Discourse markers",
+          "titleSr": "Diskursni markeri",
+          "status": "published",
+          "reviewedBy": "Automatska sadržajna provera portala",
+          "reviewedAt": "2026-08-24"
+        },
+        {
+          "id": "b2-16",
+          "slug": "quantifier-nuance",
+          "title": "Advanced quantifiers",
+          "titleSr": "Nijanse količine",
+          "status": "published",
+          "reviewedBy": "Automatska sadržajna provera portala",
+          "reviewedAt": "2026-08-24"
+        },
+        {
+          "id": "b2-17",
+          "slug": "unreal-past",
+          "title": "Unreal past",
+          "titleSr": "Nestvarna prošlost za sadašnjost",
+          "status": "published",
+          "reviewedBy": "Automatska sadržajna provera portala",
+          "reviewedAt": "2026-08-24"
+        },
+        {
+          "id": "b2-18",
+          "slug": "relative-prepositions",
+          "title": "Prepositions in relative clauses",
+          "titleSr": "Predlozi u odnosnim rečenicama",
+          "status": "published",
+          "reviewedBy": "Automatska sadržajna provera portala",
+          "reviewedAt": "2026-08-24"
+        },
+        {
+          "id": "b2-19",
+          "slug": "dependent-prepositions",
+          "title": "Dependent prepositions",
+          "titleSr": "Predlozi vezani za reči",
+          "status": "published",
+          "reviewedBy": "Automatska sadržajna provera portala",
+          "reviewedAt": "2026-08-24"
+        },
+        {
+          "id": "b2-20",
+          "slug": "noun-compounds",
+          "title": "Noun compounds",
+          "titleSr": "Složene imenice",
+          "status": "published",
+          "reviewedBy": "Automatska sadržajna provera portala",
+          "reviewedAt": "2026-08-24"
+        }
+      ]
+    },
+    "c1": {
+      "total": 20,
+      "published": 20,
+      "lessons": [
+        {
+          "id": "c1-01",
+          "slug": "inverzija-u-uslovnim-recenicama",
+          "title": "Inversion in conditionals",
+          "titleSr": "Inverzija u uslovnim rečenicama",
+          "status": "published",
+          "reviewedBy": "Urednička provera portala",
+          "reviewedAt": "2026-08-24"
+        },
+        {
+          "id": "c1-02",
+          "slug": "inverzija-posle-negativnih-priloga",
+          "title": "Inversion after negative adverbials",
+          "titleSr": "Inverzija posle negativnih priloga",
+          "status": "published",
+          "reviewedBy": "Automatska sadržajna provera portala",
+          "reviewedAt": "2026-08-24"
+        },
+        {
+          "id": "c1-03",
+          "slug": "napredne-modalne-nijanse",
+          "title": "Advanced modal nuances",
+          "titleSr": "Napredne modalne nijanse",
+          "status": "published",
+          "reviewedBy": "Automatska sadržajna provera portala",
+          "reviewedAt": "2026-08-24"
+        },
+        {
+          "id": "c1-04",
+          "slug": "mandative-subjunctive",
+          "title": "The mandative subjunctive",
+          "titleSr": "Mandativni subjunktiv",
+          "status": "published",
+          "reviewedBy": "Automatska sadržajna provera portala",
+          "reviewedAt": "2026-08-24"
+        },
+        {
+          "id": "c1-05",
+          "slug": "hedging",
+          "title": "Hedging claims",
+          "titleSr": "Ograđivanje i ublažavanje tvrdnji",
+          "status": "published",
+          "reviewedBy": "Automatska sadržajna provera portala",
+          "reviewedAt": "2026-08-24"
+        },
+        {
+          "id": "c1-06",
+          "slug": "nominalisation",
+          "title": "Nominalisation",
+          "titleSr": "Nominalizacija u formalnom stilu",
+          "status": "published",
+          "reviewedBy": "Automatska sadržajna provera portala",
+          "reviewedAt": "2026-08-24"
+        },
+        {
+          "id": "c1-07",
+          "slug": "ellipsis-and-substitution",
+          "title": "Ellipsis and substitution",
+          "titleSr": "Elipsa i zamena",
+          "status": "published",
+          "reviewedBy": "Automatska sadržajna provera portala",
+          "reviewedAt": "2026-08-24"
+        },
+        {
+          "id": "c1-08",
+          "slug": "advanced-relative-clauses",
+          "title": "Advanced relative clauses",
+          "titleSr": "Napredne odnosne rečenice",
+          "status": "published",
+          "reviewedBy": "Automatska sadržajna provera portala",
+          "reviewedAt": "2026-08-24"
+        },
+        {
+          "id": "c1-09",
+          "slug": "emphasis-do-fronting",
+          "title": "Emphasis with do and fronting",
+          "titleSr": "Naglašavanje pomoću do i premeštanja",
+          "status": "published",
+          "reviewedBy": "Automatska sadržajna provera portala",
+          "reviewedAt": "2026-08-24"
+        },
+        {
+          "id": "c1-10",
+          "slug": "register-and-collocation",
+          "title": "Register and collocation",
+          "titleSr": "Registar i kolokacije",
+          "status": "published",
+          "reviewedBy": "Automatska sadržajna provera portala",
+          "reviewedAt": "2026-08-24"
+        },
+        {
+          "id": "c1-11",
+          "slug": "complex-prepositions",
+          "title": "Complex prepositions",
+          "titleSr": "Složeni predlozi",
+          "status": "published",
+          "reviewedBy": "Automatska sadržajna provera portala",
+          "reviewedAt": "2026-08-24"
+        },
+        {
+          "id": "c1-12",
+          "slug": "stance-adverbs",
+          "title": "Stance adverbs",
+          "titleSr": "Prilozi stava",
+          "status": "published",
+          "reviewedBy": "Automatska sadržajna provera portala",
+          "reviewedAt": "2026-08-24"
+        },
+        {
+          "id": "c1-13",
+          "slug": "concessive-clauses",
+          "title": "Advanced concessive clauses",
+          "titleSr": "Napredne dopusne rečenice",
+          "status": "published",
+          "reviewedBy": "Automatska sadržajna provera portala",
+          "reviewedAt": "2026-08-24"
+        },
+        {
+          "id": "c1-14",
+          "slug": "advanced-determiners",
+          "title": "Advanced determiners",
+          "titleSr": "Napredni determinatori",
+          "status": "published",
+          "reviewedBy": "Automatska sadržajna provera portala",
+          "reviewedAt": "2026-08-24"
+        },
+        {
+          "id": "c1-15",
+          "slug": "advanced-backshifting",
+          "title": "Advanced backshifting",
+          "titleSr": "Napredno pomeranje vremena",
+          "status": "published",
+          "reviewedBy": "Automatska sadržajna provera portala",
+          "reviewedAt": "2026-08-24"
+        },
+        {
+          "id": "c1-16",
+          "slug": "passive-reporting-structures",
+          "title": "Passive reporting structures",
+          "titleSr": "Pasivne konstrukcije izveštavanja",
+          "status": "published",
+          "reviewedBy": "Automatska sadržajna provera portala",
+          "reviewedAt": "2026-08-24"
+        },
+        {
+          "id": "c1-17",
+          "slug": "lexical-cohesion",
+          "title": "Lexical cohesion",
+          "titleSr": "Leksička kohezija",
+          "status": "published",
+          "reviewedBy": "Automatska sadržajna provera portala",
+          "reviewedAt": "2026-08-24"
+        },
+        {
+          "id": "c1-18",
+          "slug": "binomial-expressions",
+          "title": "Binomial expressions",
+          "titleSr": "Ustaljeni parovi reči",
+          "status": "published",
+          "reviewedBy": "Automatska sadržajna provera portala",
+          "reviewedAt": "2026-08-24"
+        },
+        {
+          "id": "c1-19",
+          "slug": "advanced-punctuation",
+          "title": "Punctuation for complex ideas",
+          "titleSr": "Interpunkcija u složenim idejama",
+          "status": "published",
+          "reviewedBy": "Automatska sadržajna provera portala",
+          "reviewedAt": "2026-08-24"
+        },
+        {
+          "id": "c1-20",
+          "slug": "academic-paragraph",
+          "title": "Academic paragraph structure",
+          "titleSr": "Struktura akademskog pasusa",
+          "status": "published",
+          "reviewedBy": "Automatska sadržajna provera portala",
+          "reviewedAt": "2026-08-24"
+        }
+      ]
+    },
+    "c2": {
+      "total": 20,
+      "published": 20,
+      "lessons": [
+        {
+          "id": "c2-01",
+          "slug": "register-shifting",
+          "title": "Shifting register naturally",
+          "titleSr": "Prirodna promena registra",
+          "status": "published",
+          "reviewedBy": "Automatska sadržajna provera portala",
+          "reviewedAt": "2026-08-24"
+        },
+        {
+          "id": "c2-02",
+          "slug": "idiomatic-precision",
+          "title": "Idiomatic precision",
+          "titleSr": "Precizna upotreba idioma",
+          "status": "published",
+          "reviewedBy": "Automatska sadržajna provera portala",
+          "reviewedAt": "2026-08-24"
+        },
+        {
+          "id": "c2-03",
+          "slug": "fronting-and-information-flow",
+          "title": "Fronting and information flow",
+          "titleSr": "Premeštanje i tok informacija",
+          "status": "published",
+          "reviewedBy": "Automatska sadržajna provera portala",
+          "reviewedAt": "2026-08-24"
+        },
+        {
+          "id": "c2-04",
+          "slug": "advanced-cohesion",
+          "title": "Advanced cohesion",
+          "titleSr": "Napredna kohezija teksta",
+          "status": "published",
+          "reviewedBy": "Automatska sadržajna provera portala",
+          "reviewedAt": "2026-08-24"
+        },
+        {
+          "id": "c2-05",
+          "slug": "metaphor-and-connotation",
+          "title": "Metaphor and connotation",
+          "titleSr": "Metafora i konotacija",
+          "status": "published",
+          "reviewedBy": "Automatska sadržajna provera portala",
+          "reviewedAt": "2026-08-24"
+        },
+        {
+          "id": "c2-06",
+          "slug": "pragmatic-softening",
+          "title": "Pragmatic softening",
+          "titleSr": "Pragmatičko ublažavanje",
+          "status": "published",
+          "reviewedBy": "Automatska sadržajna provera portala",
+          "reviewedAt": "2026-08-24"
+        },
+        {
+          "id": "c2-07",
+          "slug": "resolving-ambiguity",
+          "title": "Resolving ambiguity",
+          "titleSr": "Prepoznavanje i uklanjanje dvosmislenosti",
+          "status": "published",
+          "reviewedBy": "Automatska sadržajna provera portala",
+          "reviewedAt": "2026-08-24"
+        },
+        {
+          "id": "c2-08",
+          "slug": "world-englishes",
+          "title": "World Englishes",
+          "titleSr": "Britanski, američki i svetski engleski",
+          "status": "published",
+          "reviewedBy": "Automatska sadržajna provera portala",
+          "reviewedAt": "2026-08-24"
+        },
+        {
+          "id": "c2-09",
+          "slug": "academic-synthesis",
+          "title": "Academic synthesis",
+          "titleSr": "Akademska sinteza izvora",
+          "status": "published",
+          "reviewedBy": "Automatska sadržajna provera portala",
+          "reviewedAt": "2026-08-24"
+        },
+        {
+          "id": "c2-10",
+          "slug": "precision-editing",
+          "title": "Editing for precision",
+          "titleSr": "Uređivanje teksta radi preciznosti",
+          "status": "published",
+          "reviewedBy": "Automatska sadržajna provera portala",
+          "reviewedAt": "2026-08-24"
+        },
+        {
+          "id": "c2-11",
+          "slug": "rhetorical-questions",
+          "title": "Rhetorical questions",
+          "titleSr": "Retorička pitanja",
+          "status": "published",
+          "reviewedBy": "Automatska sadržajna provera portala",
+          "reviewedAt": "2026-08-24"
+        },
+        {
+          "id": "c2-12",
+          "slug": "irony-understatement",
+          "title": "Irony and understatement",
+          "titleSr": "Ironija i ublažavanje",
+          "status": "published",
+          "reviewedBy": "Automatska sadržajna provera portala",
+          "reviewedAt": "2026-08-24"
+        },
+        {
+          "id": "c2-13",
+          "slug": "archaic-formal-language",
+          "title": "Archaic and highly formal language",
+          "titleSr": "Arhaični i izrazito formalni jezik",
+          "status": "published",
+          "reviewedBy": "Automatska sadržajna provera portala",
+          "reviewedAt": "2026-08-24"
+        },
+        {
+          "id": "c2-14",
+          "slug": "legal-business-register",
+          "title": "Legal and business register",
+          "titleSr": "Pravni i poslovni registar",
+          "status": "published",
+          "reviewedBy": "Automatska sadržajna provera portala",
+          "reviewedAt": "2026-08-24"
+        },
+        {
+          "id": "c2-15",
+          "slug": "corpus-informed-nuance",
+          "title": "Corpus-informed nuance",
+          "titleSr": "Nijanse zasnovane na korpusu",
+          "status": "published",
+          "reviewedBy": "Automatska sadržajna provera portala",
+          "reviewedAt": "2026-08-24"
+        },
+        {
+          "id": "c2-16",
+          "slug": "multiword-verb-nuance",
+          "title": "Multi-word verb nuance",
+          "titleSr": "Nijanse višerečnih glagola",
+          "status": "published",
+          "reviewedBy": "Automatska sadržajna provera portala",
+          "reviewedAt": "2026-08-24"
+        },
+        {
+          "id": "c2-17",
+          "slug": "proverbs-allusions",
+          "title": "Proverbs and allusions",
+          "titleSr": "Poslovice i kulturne aluzije",
+          "status": "published",
+          "reviewedBy": "Automatska sadržajna provera portala",
+          "reviewedAt": "2026-08-24"
+        },
+        {
+          "id": "c2-18",
+          "slug": "spoken-discourse-ellipsis",
+          "title": "Ellipsis in spoken discourse",
+          "titleSr": "Elipsa u govornom diskursu",
+          "status": "published",
+          "reviewedBy": "Automatska sadržajna provera portala",
+          "reviewedAt": "2026-08-24"
+        },
+        {
+          "id": "c2-19",
+          "slug": "translation-false-equivalence",
+          "title": "False equivalence in translation",
+          "titleSr": "Lažna ekvivalencija u prevođenju",
+          "status": "published",
+          "reviewedBy": "Automatska sadržajna provera portala",
+          "reviewedAt": "2026-08-24"
+        },
+        {
+          "id": "c2-20",
+          "slug": "global-coherence-editing",
+          "title": "Editing for global coherence",
+          "titleSr": "Uređivanje globalne koherentnosti",
+          "status": "published",
+          "reviewedBy": "Automatska sadržajna provera portala",
+          "reviewedAt": "2026-08-24"
+        }
+      ]
+    }
+  }
+}

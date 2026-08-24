@@ -1,0 +1,125 @@
+{
+  "id": "b2-03",
+  "slug": "napredni-pasiv",
+  "level": "b2",
+  "order": 85,
+  "title": "Advanced passive structures",
+  "titleSr": "Napredne pasivne konstrukcije",
+  "description": "Koristi pasiv sa modalnim glagolima, infinitivom i izveštajnim konstrukcijama.",
+  "prerequisites": [
+    "b2-02"
+  ],
+  "tags": [
+    "Napredne pasivne konstrukcije",
+    "program"
+  ],
+  "grammarTopics": [
+    "napredni-pasiv"
+  ],
+  "sections": [
+    {
+      "type": "introduction",
+      "title": "Šta ćeš naučiti",
+      "body": [
+        "Koristi pasiv sa modalnim glagolima, infinitivom i izveštajnim konstrukcijama."
+      ]
+    },
+    {
+      "type": "explanation",
+      "title": "Pravilo i značenje",
+      "body": [
+        "Modalni pasiv je modal + be + V3; za opšte tvrdnje koristimo It is believed that... ili He is believed to..."
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "Obrazac",
+      "formula": "modal + be + V3 | S + is said to + V"
+    },
+    {
+      "type": "examples",
+      "title": "Primer u kontekstu",
+      "examples": [
+        {
+          "en": "The new policy is expected to reduce waiting times.",
+          "sr": "Očekuje se da će nova politika skratiti vreme čekanja."
+        }
+      ]
+    },
+    {
+      "type": "serbian-speaker-note",
+      "title": "Obrati pažnju",
+      "body": [
+        "Politika nije osoba koja očekuje; pasiv pokazuje da drugi imaju to očekivanje."
+      ]
+    },
+    {
+      "type": "common-mistakes",
+      "title": "Česta greška",
+      "mistakes": [
+        {
+          "wrong": "The policy expects to reduce waiting times.",
+          "correct": "The policy is expected to reduce waiting times.",
+          "explanation": "Politika nije osoba koja očekuje; pasiv pokazuje da drugi imaju to očekivanje."
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "title": "Proveri razumevanje",
+      "questions": [
+        {
+          "id": "q1",
+          "prompt": "Izaberi pravilnu rečenicu.",
+          "options": [
+            "The policy expects to reduce waiting times.",
+            "The policy is expected to reduce waiting times."
+          ],
+          "correctAnswer": "The policy is expected to reduce waiting times.",
+          "explanation": "Politika nije osoba koja očekuje; pasiv pokazuje da drugi imaju to očekivanje."
+        },
+        {
+          "id": "q2",
+          "prompt": "Koji obrazac pripada ovoj temi?",
+          "options": [
+            "modal + be + V3 | S + is said to + V",
+            "Pogrešan obrazac: The policy expects to reduce waiting times."
+          ],
+          "correctAnswer": "modal + be + V3 | S + is said to + V",
+          "explanation": "Za temu „Napredne pasivne konstrukcije” koristi se obrazac: modal + be + V3 | S + is said to + V"
+        },
+        {
+          "id": "q3",
+          "prompt": "Koje objašnjenje pravila je tačno?",
+          "options": [
+            "Modalni pasiv je modal + be + V3; za opšte tvrdnje koristimo It is believed that... ili He is believed to...",
+            "Ova konstrukcija se ne koristi u savremenom engleskom jeziku."
+          ],
+          "correctAnswer": "Modalni pasiv je modal + be + V3; za opšte tvrdnje koristimo It is believed that... ili He is believed to...",
+          "explanation": "Modalni pasiv je modal + be + V3; za opšte tvrdnje koristimo It is believed that... ili He is believed to..."
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "title": "Zapamti",
+      "items": [
+        "Modalni pasiv je modal + be + V3; za opšte tvrdnje koristimo It is believed that... ili He is believed to...",
+        "modal + be + V3 | S + is said to + V"
+      ]
+    }
+  ],
+  "previousLesson": "b2-02",
+  "nextLesson": "b2-04",
+  "relatedWords": [],
+  "seo": {
+    "title": "Napredne pasivne konstrukcije — engleski B2",
+    "description": "Koristi pasiv sa modalnim glagolima, infinitivom i izveštajnim konstrukcijama. Jasno objašnjenje na srpskom sa prirodnim primerom, čestom greškom i kratkom proverom "
+  },
+  "status": "published",
+  "review": {
+    "contentReviewed": true,
+    "reviewedBy": "Automatska sadržajna provera portala",
+    "reviewedAt": "2026-08-24"
+  }
+}
